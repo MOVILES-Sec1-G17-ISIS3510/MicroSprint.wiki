@@ -27,38 +27,56 @@ Insights of the interview:
 1.
 What?
 - In the architecture building students tend to leave "leftover" materiales on the classrooms, by culture this items are considered untouchable. However if those materials are on the floor or the tables it is asumed that they can be taken
+
 How?
 - The student (Ximena) respects this implicit social rule
+
 Why? 
 - Students respect this rules for maintaining order and avoiding conflict, however this can lead to waste accumulation because it still exists some ambiguity regarding the use of the materials
+
 Who? 
 - Architecture students in general use the public space of the C building as storage for the materials
+
 2.
+
 What?
 - Ximena uses the garbage system of her residential complex for sorting the wastes correctly. 
+
 How?
 - She has learned the correct use of the recycling system thank to her mom and a friend that reinforces her sustainable habits
+
 Why?
 - The presence of a clear and organized system at home facilitates the recycling task
+
 Who?
 - The interviewee, Ximena.
+
 3.
+
 What?
 - Ximena faces some difficulty when handling foamboard
+
 How?
 - She doesn't how to dispose the foamboard correctly and doesn't how to classify it, so she just
 ends up throwing it in what ever trash can she finds.
+
 Why?
 - There some lack of information about the handling of foamboard, also the faculty of architectura doesn't give any type of guide on garbage disposal 
+
 Who?
 - The interviewee
+
 4.
+
 What?
 - During deadline weeks, architecture students generate large amount of waste and deposit them in any available bin or space
+
 How?
 - Ximena tries to use all the available spaces for disposing the wastes, however the trash cans in the building are too small and tend to overflow because of it
+
 Why?
 - The trash cans are too small and the urgency to meet deadlines creates a collective stress that puts the careful waste management to a side
+
 Who?
 - Architecture students
 
