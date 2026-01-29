@@ -6,6 +6,7 @@
 
 
 * Juan David Cárdenas - 202221834
+
 Chosen problem: Individual Attitudes and Practices toward Sustainable Waste Management.
 
 Interview structure: The interview questions are formulated for diving into the personal relation the interviewee has towards wastes and recicling in it´s daily live. I believe this is important because this allows to deepen the understanding of how the believes and ideas of each person shape their behaviour towards the idea of living in a sustainable way. In particular, I think it's very revealing to ask questions that allow the interviewee to talk about it's personal and profesional live, for being able to understand the problematic as a whole. 
@@ -22,6 +23,7 @@ Interview structure: The interview questions are formulated for diving into the 
 - Have any of the following topics been discussed in your social circles? (Waste recycling, sustainable or circular economy ventures, environmental damage) 
 
 Insights of the interview: 
+
 1.
 What?
 - In the architecture building students tend to leave "leftover" materiales on the classrooms, by culture this items are considered untouchable. However if those materials are on the floor or the tables it is asumed that they can be taken
