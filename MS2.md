@@ -41,16 +41,16 @@ Who?
 2.
 
 What?
-- Ximena uses the garbage system of her residential complex for sorting the wastes correctly. 
+- Camilo arrives very early at the university, around 6:30 a.m., in order to find an available parking spot in the university parking lot.
 
 How?
-- She has learned the correct use of the recycling system thank to her mom and a friend that reinforces her sustainable habits
+- He does this by sacrificing sleep hours and adjusting his daily routine. He shows a resigned and stressed attitude, since even arriving early does not guarantee finding a parking spot. The experience is uncertain and generates anxiety before even arriving at the university.
 
 Why?
-- The presence of a clear and organized system at home facilitates the recycling task
+- Because there is no system that provides real-time information about parking availability. The student arrives without knowing whether there are available spots and has no alternative but to wait or leave.
 
 Who?
-- The interviewee, Ximena.
+- Students who arrive by car, other drivers leaving the parking lot, and indirectly professors and classmates affected by late arrivals.
 
 3.
 
