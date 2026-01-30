@@ -23,9 +23,9 @@ Interview structure: The interview questions are formulated for diving into the 
 - What is your perspective on minimizing waste? Why?
 - Have any of the following topics been discussed in your social circles? (Waste recycling, sustainable or circular economy ventures, environmental damage) 
 
-Insights of the interview: 
+**Insights of the interview: **
 
-1.
+**1. Individual Attitudes and Practices toward Sustainable Waste Management.**
 What?
 - In the architecture building students tend to leave "leftover" materiales on the classrooms, by culture this items are considered untouchable. However if those materials are on the floor or the tables it is asumed that they can be taken
 
@@ -38,7 +38,7 @@ Why?
 Who? 
 - Architecture students in general use the public space of the C building as storage for the materials
 
-2.
+**2. Availability in university parking lots**
 
 What?
 - Camilo arrives very early at the university, around 6:30 a.m., in order to find an available parking spot in the university parking lot.
