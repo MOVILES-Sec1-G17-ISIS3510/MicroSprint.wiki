@@ -93,4 +93,4 @@ https://1drv.ms/f/c/987eeaa0ae4c1106/IgDLy86cOGJnRoSPuhuayW0pAVFhii7hqboa7WzKyyn
 
 ### Availability in university parking lots
 
-![Find parking at the university without wasting time or missing class](images/Customer_Journey_Map_Parking.png)
+![Customer_Journey_Map_Parking.png](https://github.com/JuanXProgramador/Moviles/blob/main/images/Customer_Journey_Map_Parking.png)
