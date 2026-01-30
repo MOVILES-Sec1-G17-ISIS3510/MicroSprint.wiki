@@ -23,7 +23,7 @@ Interview structure: The interview questions are formulated for diving into the 
 - What is your perspective on minimizing waste? Why?
 - Have any of the following topics been discussed in your social circles? (Waste recycling, sustainable or circular economy ventures, environmental damage) 
 
-**Insights of the interview: **
+**Insights of the interview:**
 
 **1. Individual Attitudes and Practices toward Sustainable Waste Management.**
 What?
