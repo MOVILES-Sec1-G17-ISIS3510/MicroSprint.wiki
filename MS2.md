@@ -1,6 +1,6 @@
 ## Problematics
 1. Individual Attitudes and Practices toward Sustainable Waste Management.
-2. 
+2. Availability in university parking lots
 3. 
 4. 
 
@@ -81,4 +81,5 @@ Why?
 Who?
 - Architecture students
 
+### Full interviews with transcripts
 
