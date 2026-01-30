@@ -26,6 +26,7 @@ Interview structure: The interview questions are formulated for diving into the 
 **Insights of the interview:**
 
 **1. Individual Attitudes and Practices toward Sustainable Waste Management.**
+
 What?
 - In the architecture building students tend to leave "leftover" materiales on the classrooms, by culture this items are considered untouchable. However if those materials are on the floor or the tables it is asumed that they can be taken
 
