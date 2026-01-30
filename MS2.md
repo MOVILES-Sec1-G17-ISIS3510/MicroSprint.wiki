@@ -94,3 +94,11 @@ https://1drv.ms/f/c/987eeaa0ae4c1106/IgDLy86cOGJnRoSPuhuayW0pAVFhii7hqboa7WzKyyn
 ### Availability in university parking lots
 
 ![Customer_Journey_Map_Parking.png](https://github.com/JuanXProgramador/Moviles/blob/main/images/Customer_Journey_Map_Parking.png)
+
+## Convergence Process
+
+https://app.mural.co/invitation/team/moviles7048?code=1e762a451618472f8cc0f8033a9bce91&sender=u77bf557f0e1aca56c3b75912&returnUrl=%2Ft%2Fmoviles7048%2Fm%2Fmoviles7048%2F1769773858229%2F258bdec115f4c85875fe2d2cebee71c2ea9a50f6%3Fsender%3Du77bf557f0e1aca56c3b75912
+
+## Prototype
+
+https://www.figma.com/make/sqAAlwYi6QAbVj40d56OOA/Deportes-Universidad-App?t=qior9MD3GVSh4LWD-1
