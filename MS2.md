@@ -6,6 +6,7 @@
 
 
 * Juan David Cárdenas - 202221834
+* Manuel Santiago Prieto Hernández - 202226947
 
 Chosen problem: Individual Attitudes and Practices toward Sustainable Waste Management.
 
