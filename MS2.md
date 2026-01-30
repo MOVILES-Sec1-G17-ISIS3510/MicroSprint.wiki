@@ -89,4 +89,8 @@ https://1drv.ms/f/c/987eeaa0ae4c1106/IgCiRI15_RHKR7ckSMszTyqpAX7-AFoE8Ya207sS9V8
 
 https://1drv.ms/f/c/987eeaa0ae4c1106/IgDLy86cOGJnRoSPuhuayW0pAVFhii7hqboa7WzKyyns_mg?e=Ef6eCK
 
+## Journey Maps
 
+### Availability in university parking lots
+
+![Find parking at the university without wasting time or missing class](images/Customer_Journey_Map_Parking.png)
