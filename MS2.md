@@ -83,3 +83,10 @@ Who?
 
 ### Full interviews with transcripts
 
+https://1drv.ms/f/c/987eeaa0ae4c1106/IgCiRI15_RHKR7ckSMszTyqpAX7-AFoE8Ya207sS9V8g80o?e=pBFtxk
+
+### Interview summaries
+
+https://1drv.ms/f/c/987eeaa0ae4c1106/IgDLy86cOGJnRoSPuhuayW0pAVFhii7hqboa7WzKyyns_mg?e=Ef6eCK
+
+
