@@ -375,7 +375,7 @@ _(Same structure as Interview 2)_
 ---
 
 ### Journey Map 2 – Title (Pending)
-![Journey Map 2](path/to/image.png)
+![Journey Map 2 - Sports in uniandes](https://github.com/JuanXProgramador/Moviles/blob/main/images/Customer_Journey_Map_sports.jpeg)
 
 ---
 
