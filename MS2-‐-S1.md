@@ -489,6 +489,7 @@ A prototype was developed based on the insights gathered during the brainstormin
 https://www.figma.com/make/sqAAlwYi6QAbVj40d56OOA/Deportes-Universidad-App?t=qior9MD3GVSh4LWD-1
 
 **Video Prototype:**
+
 [![Video](https://img.youtube.com/vi/mKF__uqUAsQ/0.jpg)](https://www.youtube.com/watch?v=mKF__uqUAsQ)
 
 
