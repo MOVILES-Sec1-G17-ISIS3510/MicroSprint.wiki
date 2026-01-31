@@ -1,0 +1,1 @@
+This page documents the progress and results of Micro Sprint 2 for the Mobile Application Construction course. Our goal was to apply the Design Thinking methodology to research and define a specific problem within the university ecosystem.
