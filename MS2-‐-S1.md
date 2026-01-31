@@ -103,7 +103,7 @@ The interview focuses on both personal habits (sports practice, physical activit
 **Profile:** Systems Engineering student
 
 **Full interview / transcript:**  
-_(Link to be added)_
+https://drive.google.com/drive/folders/1jbf5D38hmZEAhD5upD0x4Bm3nAstP703
 
 ---
 
