@@ -4,6 +4,7 @@
 - **Juan David Cárdenas** – 202221834  
 - **Manuel Santiago Prieto Hernández** – 202226947  
 - **Juan Felipe Hernández** - 202310576
+- **Julián David González** - 202311757
 - **Sebastián Rodríguez Silva** - 202221424
 
 
