@@ -100,7 +100,7 @@ The interview focuses on both personal habits (sports practice, physical activit
 ---
 
 ### Interview 4 – Juan
-**Interviewer:** Andrés Felipe  
+**Interviewer:** Andres Felipe Charry
 **Profile:** Systems Engineering student
 
 The interview questions were designed to identify the administrative and logistical friction points students encounter when navigating the university's "labores ocasionales" (occasional jobs) system. This approach aims to understand how rigid institutional policies, manual communication, and academic schedules create barriers to financial opportunities for students.
