@@ -1,29 +1,26 @@
-# Micro Sprint 2: Design Thinking Process
-
-This page documents the research, analysis, and prototyping phases of **Micro Sprint 2**. Our team applied the Design Thinking methodology to identify and address a specific challenge within the university ecosystem.
+# MS2: Design Thinking Process
+**ISIS-3510: Construction of Mobile Applications** 
+This page documents the research and design phases of **Micro Sprint 2**, where we applied the Design Thinking methodology to define and solve a specific problem within the university ecosystem.
 
 ---
 
 ## 1. Selected Problems
-[cite_start]A prioritized list of the **four problems** originally selected during the research phase[cite: 51]. Each problem represents a specific pain point identified in our initial observations.
+A list and description of the **four problems** identified during our initial research phase.
 
-## 2. User Interviews
-Comprehensive documentation of our field research:
-* [cite_start]**Interview Structure:** A detailed list of questions and the specific purpose behind each one (e.g., gathering context vs. exploring pain points)[cite: 53, 54].
-* [cite_start]**Transcripts:** Complete text records of the conversations[cite: 65].
-* [cite_start]**Audio Summary:** A 5-minute audio compilation featuring the most relevant insights from our users[cite: 63, 64].
+## 2. Interview Structure and Summaries
+Documentation of the field research and direct user feedback gathered by the team:
+* **Interview Structure:** The complete set of questions used and the specific purpose for each.
+* **Audio Summary:** A 5-minute audio compilation featuring the most relevant insights from our interviews.
+* **Transcripts:** Full text records and audio files for every interview conducted.
 
 ## 3. Situation Analysis (What, How, Why)
-[cite_start]An in-depth breakdown of **four complete situations** derived from the interviews[cite: 66]. [cite_start]We utilized the **What, How, Why** methodology to move beyond surface-level observations and uncover the root causes of user frustration[cite: 67].
+An identification of **four complete situations** derived from our user research. We followed the **"What, How, and Why"** methodology to break down user behaviors and underlying motivations.
 
 ## 4. User Journey Maps
-Visual representations of the current user experience:
-* [cite_start]Includes **sketches, photos, and images** that reflect the data collected during interviews[cite: 68, 69].
-* Highlights "pain points" and emotional triggers throughout the user's interaction with the current system.
+Visual representations of the current user experience based on the data collected. This section includes **sketches, photos, and images** that illustrate the emotional journey and pain points of our users.
 
-## 5. Brainstorming & Solution
-[cite_start]A detailed description of the **ideation process**[cite: 70]. [cite_start]This section explains the creative procedure followed to filter ideas and derive the final solution(s) based on our Journey Maps and identified Situations[cite: 71, 72].
+## 5. Brainstorming and Solutions
+A detailed description of the **brainstorming procedure** used to generate and filter ideas. This section explains how our final solution was derived from the previously identified situations and journey maps.
 
 ## 6. Prototype Blueprint
-[cite_start]A **video demonstration** of our proposed solution prototype[cite: 85]. [cite_start]This blueprint serves as a manifestation of our design ideas and acts as a filter for future implementation[cite: 90].
-
+A **video demonstration** of our solution prototype. This blueprint serves as a manifestation of the design ideas developed throughout the Sprint.
