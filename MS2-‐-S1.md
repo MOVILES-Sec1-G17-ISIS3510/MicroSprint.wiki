@@ -213,7 +213,8 @@ The interview focuses on both personal and academic contexts, as parking and tra
 https://1drv.ms/f/c/987eeaa0ae4c1106/IgDLy86cOGJnRoSPuhuayW0pAVFhii7hqboa7WzKyyns_mg?e=Ef6eCK
 
 Andres charry summary: https://drive.google.com/file/d/1n4M9cMHOQHWi8vkHRMI_rbvf5SQYLtn2/view?usp=drive_link 
-Julian Gonzalez summary: https://uniandes-my.sharepoint.com/:u:/g/personal/jd_gonzalez2_uniandes_edu_co/IQBwBYhZ9slsQqocaYnYM2qRASOI1HSj-3z7QYGvLJBGF4Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=G7mtmy
+
+Julian Gonzalez summary: [Video Summary Julian Gonzalez](https://uniandes-my.sharepoint.com/:u:/g/personal/jd_gonzalez2_uniandes_edu_co/IQBwBYhZ9slsQqocaYnYM2qRASOI1HSj-3z7QYGvLJBGF4Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=G7mtmy)
 ---
 
 ## 4. Identified Situations (What / How / Why / Who)
