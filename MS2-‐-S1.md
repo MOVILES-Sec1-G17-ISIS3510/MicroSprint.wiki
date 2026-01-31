@@ -18,13 +18,18 @@
 
 ---
 
-## 2. Interview Structure
+## 2. Interviews and Evidence
 
+### Interview 1 – Ximena
+**Interviewer:** Juan David Cárdemas  
+**Profile:** Architecture student
+
+**Interview Structure**
 The interview questions were designed to explore the personal relationship that interviewees have with waste and recycling in their daily lives. This approach allows a deeper understanding of how individual beliefs, habits, and cultural norms shape sustainable (or unsustainable) behavior.
 
 The interview focuses on both personal and academic/professional contexts, as understanding waste management practices requires a holistic view of the interviewee’s lifestyle and environment.
 
-### Interview Questions
+**Interview Questions**
 
 - In your daily life, where and when do you interact the most with waste?
 - What do you do with common garbage and with elements that can be recycled?
@@ -37,14 +42,6 @@ The interview focuses on both personal and academic/professional contexts, as un
 - What is your perspective on minimizing waste? Why?
 - Have any of the following topics been discussed in your social circles?  
   (Waste recycling, sustainable or circular economy ventures, environmental damage)
-
----
-
-## 3. Interviews and Evidence
-
-### Interview 1 – Ximena (Completed)
-**Interviewer:** _(Name)_  
-**Profile:** Architecture student
 
  **Full interview / transcript:**  
 https://1drv.ms/f/c/987eeaa0ae4c1106/IgCiRI15_RHKR7ckSMszTyqpAX7-AFoE8Ya207sS9V8g80o?e=pBFtxk
@@ -88,7 +85,7 @@ _(Link to be added)_
 
 ---
 
-## 4. Interview Summary (Audio)
+## 3. Interview Summary (Audio)
 
 ### Audio Summary (Max 5 minutes)
  
@@ -96,7 +93,7 @@ https://1drv.ms/f/c/987eeaa0ae4c1106/IgDLy86cOGJnRoSPuhuayW0pAVFhii7hqboa7WzKyyn
 
 ---
 
-## 5. Identified Situations (What / How / Why / Who)
+## 4. Identified Situations (What / How / Why / Who)
 
 ### Interview 1 – Ximena (Completed)
 
@@ -239,7 +236,7 @@ _(Same structure as Interview 2)_
 
 ---
 
-## 6. Journey Maps
+## 5. Journey Maps
 
 ### Journey Map 1 – Availability in University Parking Lots
 ![Customer Journey Map – Parking](https://github.com/JuanXProgramador/Moviles/blob/main/images/Customer_Journey_Map_Parking.png)
@@ -251,7 +248,7 @@ _(Same structure as Interview 2)_
 
 ---
 
-## 7. Convergence / Brainstorming Process
+## 6. Convergence / Brainstorming Process
 
 The convergence process was conducted using Mural, where insights from interviews, situations, and journey maps were analyzed collaboratively to identify patterns and opportunities.
 
@@ -260,7 +257,7 @@ https://app.mural.co/invitation/team/moviles7048?code=1e762a451618472f8cc0f8033a
 
 ---
 
-## 8. Prototype
+## 7. Prototype
 
 A prototype was developed based on the insights gathered during the brainstorming and convergence process.
 
