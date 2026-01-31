@@ -173,7 +173,7 @@ Architecture students.
 
 ---
 
-#### Situation 4 – Struggling to Build a Consistent Sports Routine During the Academic Semester
+#### Situation 4 – Waste Overflow During Deadlines
 **What?**  
 Large waste generation during deadlines.
 
