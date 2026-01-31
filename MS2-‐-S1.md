@@ -116,16 +116,16 @@ Architecture students using shared spaces.
 
 #### Situation 2 – Parking Availability
 **What?**  
-Early arrival to secure parking.
+Camilo arrives very early at the university, around 6:30 a.m., in order to find an available parking spot in the university parking lot.
 
 **How?**  
-Sacrificing sleep and routine.
+He does this by sacrificing sleep hours and adjusting his daily routine. He shows a resigned and stressed attitude, since even arriving early does not guarantee finding a parking spot. The experience is uncertain and generates anxiety before even arriving at the university.
 
 **Why?**  
-Lack of real-time parking information.
+Because there is no system that provides real-time information about parking availability. The student arrives without knowing whether there are available spots and has no alternative but to wait or leave.
 
 **Who?**  
-Students commuting by car.
+Students who arrive by car, other drivers leaving the parking lot, and indirectly professors and classmates affected by late arrivals.
 
 ---
 
