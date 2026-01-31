@@ -293,7 +293,7 @@ Students open to meeting new people through sports but cautious about unfamiliar
 
 ---
 
-### Interview 3 – Julián David (completed)
+### Interview 3 – Julián David 
 
 #### Situation 1 – University soccer tournament
 **What?**  
@@ -358,11 +358,6 @@ University students with a high academic workload.
 ---
 
 ### Interview 4 – Andres Felipe Charry
-## 3. Situation Analysis (What, How, Why)
-
-Below are four distinct situations identified through our user research that highlight the current friction in student life at Uniandes.
-
----
 
 #### Situation 1 – The "Monitor Lockout" 
 **What?** A student monitor has a completely free Saturday or a gap during a holiday and wants to earn extra money by taking an occasional job.
