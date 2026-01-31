@@ -252,8 +252,67 @@ Students open to meeting new people through sports but cautious about unfamiliar
 
 ---
 
-### Interview 3 – Interviewee Name (Pending)
-_(Same structure as Interview 2)_
+### Interview 3 – Julián David
+
+#### Situation 1 – University soccer tournament
+**What?**  
+Trying to participate in "Copa Turing"
+
+**How?**  
+The student feels unmotivated and frustrated. First, due to the difficulty in coordinating training schedules with their teammates and, second, due to being eliminated after a single match.
+
+**Why?**  
+Frustration arises from the discrepancy between expectations (playing multiple games, having a sustained competitive experience) and reality (a single lost game). The lack of preparation due to scheduling conflicts with the university compounded the feeling of not having had a fair chance.
+
+**Who?**  
+Systems engineering students among other carrers
+
+---
+
+#### Situation 2 – The initiative to play table tennis at university
+**What?**  
+Julian wants to practice table tennis, his favorite sport, within the university.
+
+**How?**  
+Even though he’s very interested in it and sees it as a way to disconnect, he hasn’t been able to practice it at university because he doesn’t know anyone to play with.
+
+**Why?**  
+There are no visible mechanisms or established communities to help casual players of less popular sports like table tennis connect.
+
+**Who?**  
+Multiple students that share the interest of a less popular sport like table tenis. 
+
+---
+
+#### Situation 3 – Dilemma of whether training on the university campus or outside of it.
+**What?**  
+Deciding whether to use the gym at university or training outside the university.
+
+**How?**  
+He takes a pragmatic approach and prioritizes efficiency, choosing to train outside the university despite having an on-campus option
+
+**Why?**  
+He values his time and his workout routine. The university gym is inconvenient because it is far from his home and often overcrowded, which causes long waits and disrupts his training.
+
+**Who?**  
+University students with a high academic workload.
+
+---
+
+#### Situation 4 – Waste Overflow During Deadlines
+**What?**  
+Trying to integrate sports as a consistent habit during the academic semester.
+
+**How?**  
+He feels frustrated, he wants to maintain a regular workout routine, but academic demands force him to make frequent adjustments.
+
+**Why?**  
+The rigidity of institutional schedules and the lack of flexible options make it difficult to build sustainable habits, leading him to prioritize alternatives that better adapt to his personal rhythm.
+
+**Who?**  
+University students with a high academic workload.
+
+---
 
 ---
 
