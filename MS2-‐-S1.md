@@ -463,68 +463,28 @@ University students with a high academic workload.
 **Interview 6 – Juan David Pedraza**
 
 **Situation 1 – The "Ghost" Vacancy (Information Asymmetry)**
-
-* 
 **What?** The student finds an occasional job offer in a WhatsApp group, but when he applies, all spots are already taken.
-
-
-* 
 **How?** He feels frustrated and feels he wasted time preparing documents or adjusting his schedule for an expired opportunity.
-
-
-* 
 **Why?** Information circulates through informal channels, and there is no real-time update system for available vacancies.
-
-
 * **Who?** Juan David and other students who rely on informal social networks to find work.
-
+---
 **Situation 2 – The Academic-Labor Conflict**
-
-* 
 **What?** Difficulty fitting university occasional jobs into a rigid Chemical Engineering schedule.
-
-
-* 
 **How?** The student has to choose between attending a mandatory lab or taking a 4-hour job that pays well, causing stress due to the academic load.
-
-
-* 
 **Why?** University-offered jobs usually come in long time blocks that do not match the short "gaps" (huecos) between technical classes.
-
-
 * **Who?** Engineering students with extensive laboratory hours.
-
+---
 **Situation 3 – The Trust Barrier in P2P Work**
-
-* 
 **What?** Hesitation or distrust when considering jobs offered directly by other students (e.g., transcribing or pet sitting).
-
-
-* 
 **How?** Juan David analyzes security risks and the possibility of not being paid as agreed before accepting the task.
-
-
-* 
 **Why?** There is a lack of a reputation or validation system (ratings) to back the reliability of student employers.
-
-
-* **Who?** Students interested in the Peer-to-Peer (P2P) labor market.
-
+**Who?** Students interested in the Peer-to-Peer (P2P) labor market.
+---
 **Situation 4 – The Inefficient Search Routine**
-
-* 
 **What?** The student spends a disproportionate amount of time checking multiple channels (emails, WhatsApp, bulletin boards) looking for opportunities.
-
-
-* 
 **How?** He performs this search manually and repetitively during his breaks.
-
-
-* 
 **Why?** There is no centralized platform that aggregates both official university offers and student community offers.
-
-
-* **Who?** Juan David and students who need extra income but have little free time to search.
+**Who?** Juan David and students who need extra income but have little free time to search.
 
 ---
 
