@@ -357,10 +357,58 @@ University students with a high academic workload.
 
 ---
 
-### Interview 4 – Interviewee Name (Pending)
-_(Same structure as Interview 2)_
+### Interview 4 – Andres Felipe Charry
+## 3. Situation Analysis (What, How, Why)
+
+Below are four distinct situations identified through our user research that highlight the current friction in student life at Uniandes.
 
 ---
+
+#### Situation 1 – The "Monitor Lockout" 
+**What?** A student monitor has a completely free Saturday or a gap during a holiday and wants to earn extra money by taking an occasional job.
+
+**How?** They try to apply through the official university portal, but the system automatically blocks them from applying because they already hold a monitor position. This leaves them frustrated and without a way to use their free time productively.
+
+**Why?** Because current university policies link monitor hours with occasional work in a way that prevents students from doing both, even if their specific schedules do not overlap.
+
+**Who?** Juan and other student monitors who have extra availability during weekends or academic breaks.
+
+---
+
+#### Situation 2 – The Payment "Black Hole"
+**What?** After completing a task like the university Open Day, a student is left waiting for their payment.
+
+**How?** The student has to constantly check their bank account and email for weeks without receiving any official status update. They feel "at sea" because they don't know if their payment was approved, delayed, or rejected due to a document error.
+
+**Why?** The administrative process is highly manual and lacks a centralized dashboard where students can track the progress of their payments in real-time.
+
+**Who?** Any student who performs occasional tasks for the university and relies on that income for their daily expenses.
+
+---
+
+#### Situation 3 – The Last-Minute "Hueco" Match
+**What?** A student suddenly finds they have a 2-hour gap ("hueco") between classes and wants to play a quick match of tennis or football.
+
+**How?** They send multiple messages to different WhatsApp groups asking if anyone is free and wait for a reply. Often, by the time someone responds, the gap is almost over or the courts are already taken.
+
+**Why?** There is no real-time coordination tool that matches students' schedules and locations instantly, making it impossible to organize spontaneous sports activities.
+
+**Who?** Students with irregular schedules who want to stay active during their free time on campus.
+
+---
+
+#### Situation 4 – The Fragmented Tournament Management
+**What?** A student participating in a university sports tournament needs to check their next match time or the current leaderboard.
+
+**How?** They have to scroll through endless chat histories or wait for a manual email from an organizer. The information is often outdated, leading to confusion and dissatisfaction with the tournament's organization.
+
+**Why?** Tournament management is handled through fragmented communication channels rather than a dedicated, automated sports platform.
+
+**Who?** Competitive student athletes and tournament organizers who struggle with manual data entry and slow updates.
+
+
+---
+
 
 ### Interview 5 – Interviewee Name (Pending)
 _(Same structure as Interview 2)_
