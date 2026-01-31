@@ -55,6 +55,31 @@ https://1drv.ms/f/c/987eeaa0ae4c1106/IgCiRI15_RHKR7ckSMszTyqpAX7-AFoE8Ya207sS9V8
 **Interviewer:** Juan Felipe Hernández 
 **Profile:** Fitness practitioner
 
+**Interview Structure**
+The interview questions were designed to explore the personal relationship that students have with sports, fitness, and physical activity within the university environment. This approach allows a deeper understanding of how individual habits, motivations, and social interactions influence participation in sports and engagement with campus athletic resources.
+
+The interview focuses on both personal routines and community interactions, as understanding sports participation requires a holistic view of the student’s lifestyle, available resources, and social networks. By examining these aspects, we aim to identify opportunities to enhance the overall sports experience, including classes, challenges, technology, and payment systems.
+
+**Interview questions:**
+
+- What sport do you currently practice and how often?
+- Who do you usually train with: alone, with friends, with a group, or with an instructor?
+- Why do you choose to train that way instead of another?
+- What do you do when you want to learn or improve in a sport?
+- Who do you usually turn to: professors, other students, friends, or no one?
+- Why do you trust (or not trust) those people to train or learn from?
+- What do you currently do to keep track of your training sessions or matches?
+- Who do you usually compare yourself with or get motivated by: friends, teams, or apps?
+- Why does tracking your activity motivate you (or not)?
+- What do you do when you need to find an available sports field or space?
+- Who usually helps you know if there is availability or space?
+- Why does that method work for you, or why does it cause problems?
+- What processes feel most uncomfortable or annoying when you participate in sports activities?
+- Who do you manage payments, registrations, or sign-ups with?
+- Why do you think those processes work that way today?
+- Why do you think an app could—or could not—improve your sports experience?
+
+
 **Full interview / transcript:**  
 [interview](https://uniandes-my.sharepoint.com/:v:/g/personal/jf_hernandezp1_uniandes_edu_co/IQAkYRafk_4qQa_hgO-D-Wk4AcX95S4J4I1NIHVI4ZO2G94?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=V1vkgh) / [transcript](https://uniandes-my.sharepoint.com/:t:/g/personal/jf_hernandezp1_uniandes_edu_co/IQDihJio0JWoQbWuEq_npKKMAfdQJo9fEqIt93ifZG5w8Rk?e=j72LLw)
 
