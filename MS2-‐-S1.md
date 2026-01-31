@@ -14,7 +14,7 @@
 1. Individual Attitudes and Practices toward Sustainable Waste Management
 2. Availability in University Parking Lots
 3. Many university students struggle to find peers to play sports with on campus due to a lack of easy ways to connect with others who share their interests.
-4. 
+4. The current system for "labores ocasionales" is manual and opaque, causing significant payment delays, scheduling conflicts with classes, and restrictive eligibility for student monitors.
 
 **Chosen problem:**  3. Many university students struggle to find peers to play sports with on campus due to a lack of easy ways to connect with others who share their interests.
 
