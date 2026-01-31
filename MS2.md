@@ -4,7 +4,13 @@ This page documents the research and design phases of **Micro Sprint 2**, where 
 ---
 
 ## 1. Selected Problems
-A list and description of the **four problems** identified during our initial research phase.
+
+Below are the four challenges identified within the university ecosystem during our initial research:
+
+* **Occasional Jobs Management:** The current system for "labores ocasionales" is manual and opaque, causing significant payment delays, scheduling conflicts with classes, and restrictive eligibility for student monitors.
+* **Parking Scarcity:** A lack of real-time information on parking availability leads to high student stress and frequently results in students arriving late or missing academic activities entirely.
+* **Academic Material Recycling:** There is no centralized platform for students to redistribute or recycle academic resources, leading to the waste of materials that could be easily reused by other peers.
+* **Sports and Tournament Coordination:** Finding sports partners and managing tournaments both on and off campus is fragmented and disorganized, making it difficult for students to coordinate matches or track results.
 
 ## 2. Interview Structure and Summaries
 Documentation of the field research and direct user feedback gathered by the team:
