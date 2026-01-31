@@ -99,12 +99,30 @@ The interview focuses on both personal habits (sports practice, physical activit
 
 ---
 
-### Interview 4 – Felipe Paez
-**Interviewer:**  Andres Charry
+### Interview 4 – Juan
+**Interviewer:** Andrés Felipe  
 **Profile:** Systems Engineering student
 
-**Full interview / transcript:**  
-https://drive.google.com/drive/folders/1jbf5D38hmZEAhD5upD0x4Bm3nAstP703
+The interview questions were designed to identify the administrative and logistical friction points students encounter when navigating the university's "labores ocasionales" (occasional jobs) system. This approach aims to understand how rigid institutional policies, manual communication, and academic schedules create barriers to financial opportunities for students.
+
+The focus was on uncovering the "hidden" frustrations of the current process—such as payment uncertainty and scheduling conflicts—while also gauging student interest in a decentralized, Peer-to-Peer (P2P) labor marketplace within the campus.
+
+**Interview Structure**
+
+| Question | Purpose |
+| :--- | :--- |
+| 1. Would you mind if I record this meeting? | **Ethics & Consent:** To ensure the participant is comfortable and provides permission for data collection. |
+| 2. How has your experience been performing these occasional jobs so far? | **General Context:** To understand the user's history with the system and establish a baseline for their experience. |
+| 3. What are you studying, and how does your current schedule affect your ability to take on these jobs? | **User Profile:** To identify the relationship between academic workload, schedule gaps ("huecos"), and the need for flexible work. |
+| 4. How would you rate the overall experience, from application to payment? | **Problem Identification:** To uncover specific friction points in the existing manual process and administrative delays. |
+| 5. When you have a gap in your schedule or need extra cash, what alternatives do you consider? | **Alternative Exploration:** To see if students use other platforms or if the university is their only source of occasional work. |
+| 6. What is the part that feels the most tedious or time-consuming when looking for these jobs? | **Deep Dive into Pain Points:** To pinpoint the exact moment in the user journey where the most frustration occurs. |
+| 7. If another student offered you a job (e.g., pet sitting, transcribing), what would you think before accepting? | **P2P Interest Testing:** To evaluate the openness of students toward a Peer-to-Peer (P2P) labor market within the campus. |
+| 8. How often does it happen that you see job info too late or the spot is already filled? | **Validation of Timeliness:** To confirm if slow communication is a frequent and significant issue. |
+| 9. How would a single mobile app for university and student offers change the way you organize your week? | **Value Proposition Validation:** To gauge the potential impact and utility of the proposed solution on the user's life. |
+| 10. Does a tool like this cause you any concern or conflict? | **Barrier Identification:** To understand potential adoption hurdles, such as trust in informal payments or platform security. |
+
+**Full interview / transcript:** https://drive.google.com/drive/folders/1jbf5D38hmZEAhD5upD0x4Bm3nAstP703
 
 ---
 
@@ -161,8 +179,7 @@ The interview focuses on both personal and academic contexts, as parking and tra
  
 https://1drv.ms/f/c/987eeaa0ae4c1106/IgDLy86cOGJnRoSPuhuayW0pAVFhii7hqboa7WzKyyns_mg?e=Ef6eCK
 
-Andres charry summary: 
-https://drive.google.com/file/d/1n4M9cMHOQHWi8vkHRMI_rbvf5SQYLtn2/view?usp=drive_link 
+Andres charry summary: https://drive.google.com/file/d/1n4M9cMHOQHWi8vkHRMI_rbvf5SQYLtn2/view?usp=drive_link 
 ---
 
 ## 4. Identified Situations (What / How / Why / Who)
