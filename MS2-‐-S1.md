@@ -299,7 +299,7 @@ University students with a high academic workload.
 
 ---
 
-#### Situation 4 – Waste Overflow During Deadlines
+#### Situation 4 – Struggling to Build a Consistent Sports Routine During the Academic Semester
 **What?**  
 Trying to integrate sports as a consistent habit during the academic semester.
 
