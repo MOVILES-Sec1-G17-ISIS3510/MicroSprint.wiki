@@ -470,6 +470,7 @@ University students with a high academic workload.
 **Why?** Information circulates through informal channels, and there is no real-time update system for available vacancies.
 
 **Who?** Juan David and other students who rely on informal social networks to find work.
+
 ---
 **Situation 2 – The Academic-Labor Conflict**
 **What?** Difficulty fitting university occasional jobs into a rigid Chemical Engineering schedule.
@@ -479,6 +480,7 @@ University students with a high academic workload.
 **Why?** University-offered jobs usually come in long time blocks that do not match the short "gaps" (huecos) between technical classes.
 
 **Who?** Engineering students with extensive laboratory hours.
+
 ---
 **Situation 3 – The Trust Barrier in P2P Work**
 **What?** Hesitation or distrust when considering jobs offered directly by other students (e.g., transcribing or pet sitting).
@@ -488,6 +490,7 @@ University students with a high academic workload.
 **Why?** There is a lack of a reputation or validation system (ratings) to back the reliability of student employers.
 
 **Who?** Students interested in the Peer-to-Peer (P2P) labor market.
+
 ---
 **Situation 4 – The Inefficient Search Routine**
 **What?** The student spends a disproportionate amount of time checking multiple channels (emails, WhatsApp, bulletin boards) looking for opportunities.
