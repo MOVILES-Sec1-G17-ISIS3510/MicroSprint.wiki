@@ -111,6 +111,44 @@ https://drive.google.com/drive/folders/1jbf5D38hmZEAhD5upD0x4Bm3nAstP703
 **Interviewer: Camilo Puerto**  
 **Profile: Systems engineering student**  
 
+The interview questions were designed to explore the personal experience that the interviewee has with parking availability and mobility in his daily academic life. This approach allows a deeper understanding of how limited parking resources, time constraints, and transportation alternatives affect students’ routines, stress levels, and academic performance.
+
+The interview focuses on both personal and academic contexts, as parking and transportation decisions directly impact class attendance, punctuality, financial expenses, and overall university experience. Understanding these aspects provides a holistic view of the mobility challenges faced by students who commute by car.
+
+**Interview Questions:**
+
+- What program are you currently studying and what semester are you in?
+
+- What is your usual mode of transportation to the university (car, motorcycle, bicycle, public transport)?
+
+- How often do you use the university parking lots?
+
+- Which parking lot do you usually use and why?
+
+- At what times do you usually arrive at the university to try to find parking?
+
+- How would you describe your experience when looking for parking on campus?
+
+- Have you ever had to wait outside the university because no parking spots were available?
+
+- Have you ever missed or arrived late to a class due to parking issues?
+
+- How stressful do you consider the parking situation on a scale from 1 to 5? Why?
+
+- At what point during the semester do you think the parking problem becomes more severe?
+
+- Do you have any strategies to increase your chances of finding parking?
+
+- Because of parking difficulties, have you ever decided not to use your car and choose another transportation option?
+
+- How do the costs of alternative transportation (such as Uber) compare to parking costs?
+
+- What do you think about the idea of having real-time parking availability information before arriving on campus?
+
+- Would you be willing to use or download a mobile application that allows you to see availability or reserve a parking spot?
+
+- What additional features do you think such an application should include?
+
 **Full interview / transcript:**  
 [interview](https://1drv.ms/u/c/987eeaa0ae4c1106/IQCJCG4ZGj-OTZFdPvvO1LNQASv5aVZGFvkmX0Sy0SYdVjc?e=bgInfW) / [transcript](https://1drv.ms/w/c/987eeaa0ae4c1106/IQBp13uDjXcRS5LmzmWtBekJAQ3PhTTgJ5cfIuwt9m5jgAo?e=ww1tin)
 
