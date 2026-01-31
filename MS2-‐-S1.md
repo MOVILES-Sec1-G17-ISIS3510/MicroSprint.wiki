@@ -36,7 +36,7 @@ The interview focuses on both personal and academic/professional contexts, as un
 
 - In your daily life, where and when do you interact the most with waste?
 - What do you do with common garbage and with elements that can be recycled?
-- What type of waste do you find most difficult to manage or recycle? How do you do it?
+- What type of waste do you find most difficult to manage or recycle? How do you do5 it?
 - During your studies, do they give you any kind of training on waste management or material recycling?
 - Normally, what do you do to dispose of the waste accumulated from your classes and projects?
 - Have you ever bought second-hand products? Where? How did you find out about the opportunity?
@@ -161,6 +161,8 @@ The interview focuses on both personal and academic contexts, as parking and tra
  
 https://1drv.ms/f/c/987eeaa0ae4c1106/IgDLy86cOGJnRoSPuhuayW0pAVFhii7hqboa7WzKyyns_mg?e=Ef6eCK
 
+Andres charry summary: 
+https://drive.google.com/file/d/1n4M9cMHOQHWi8vkHRMI_rbvf5SQYLtn2/view?usp=drive_link 
 ---
 
 ## 4. Identified Situations (What / How / Why / Who)
