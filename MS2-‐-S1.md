@@ -16,7 +16,7 @@
 3. Many university students struggle to find peers to play sports with on campus due to a lack of easy ways to connect with others who share their interests.
 4. 
 
-**Chosen problem:**  
+**Chosen problem:**  3. Many university students struggle to find peers to play sports with on campus due to a lack of easy ways to connect with others who share their interests.
 
 ---
 
