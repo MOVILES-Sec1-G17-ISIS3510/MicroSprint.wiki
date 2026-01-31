@@ -1,5 +1,4 @@
 # Micro Sprint 2: Design Thinking Process
-[cite_start]**ISIS-3510: Construction of Mobile Applications** [cite: 7, 43]
 
 This page documents the research, analysis, and prototyping phases of **Micro Sprint 2**. Our team applied the Design Thinking methodology to identify and address a specific challenge within the university ecosystem.
 
