@@ -70,9 +70,9 @@ _(Link to be added)_
 
 ---
 
-### Interview 4 – Interviewee Name (Pending)
-**Interviewer:**  
-**Profile:**  
+### Interview 4 – Felipe Paez
+**Interviewer:**  Andres Charry
+**Profile:** Systems Engineering student
 
 **Full interview / transcript:**  
 _(Link to be added)_
