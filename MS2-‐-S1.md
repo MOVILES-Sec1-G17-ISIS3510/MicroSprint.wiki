@@ -215,6 +215,9 @@ https://1drv.ms/f/c/987eeaa0ae4c1106/IgDLy86cOGJnRoSPuhuayW0pAVFhii7hqboa7WzKyyn
 Andres charry summary: https://drive.google.com/file/d/1n4M9cMHOQHWi8vkHRMI_rbvf5SQYLtn2/view?usp=drive_link 
 
 Julian Gonzalez summary: [Video Summary Julian Gonzalez](https://uniandes-my.sharepoint.com/:u:/g/personal/jd_gonzalez2_uniandes_edu_co/IQBwBYhZ9slsQqocaYnYM2qRASOI1HSj-3z7QYGvLJBGF4Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=G7mtmy)
+
+Juan Felipe Hernández: [summary](https://uniandes-my.sharepoint.com/:u:/g/personal/jf_hernandezp1_uniandes_edu_co/IQB2SSXyT8gNSKnL7ttMKsuzAbe34qHA3fYaE-7i0l6LkUo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=gP7ROq)
+
 ---
 
 ## 4. Identified Situations (What / How / Why / Who)
