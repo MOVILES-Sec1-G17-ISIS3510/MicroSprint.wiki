@@ -59,10 +59,11 @@ https://1drv.ms/f/c/987eeaa0ae4c1106/IgCiRI15_RHKR7ckSMszTyqpAX7-AFoE8Ya207sS9V8
 
 
 ---
+### Interview 3 – Julián David Contreras
 
-### Interview 3 – Interviewee Name (Pending)
-**Interviewer:**  
-**Profile:**  
+**Interviewer:** Sebastián Rodríguez Silva 
+
+**Profile:** Systems Engineering and Economics student
 
 **Full interview / transcript:**  
 _(Link to be added)_
