@@ -252,11 +252,11 @@ Students open to meeting new people through sports but cautious about unfamiliar
 
 ---
 
-### Interview 3 – Julián David
+### Interview 3 – Julián David (completed)
 
 #### Situation 1 – University soccer tournament
 **What?**  
-Trying to participate in "Copa Turing"
+Trying to participate in "Copa Turing".
 
 **How?**  
 The student feels unmotivated and frustrated. First, due to the difficulty in coordinating training schedules with their teammates and, second, due to being eliminated after a single match.
@@ -265,7 +265,7 @@ The student feels unmotivated and frustrated. First, due to the difficulty in co
 Frustration arises from the discrepancy between expectations (playing multiple games, having a sustained competitive experience) and reality (a single lost game). The lack of preparation due to scheduling conflicts with the university compounded the feeling of not having had a fair chance.
 
 **Who?**  
-Systems engineering students among other carrers
+Systems engineering students among other carrers.
 
 ---
 
