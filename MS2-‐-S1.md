@@ -476,7 +476,7 @@ _(Same structure as Interview 2)_
 
 The convergence process was conducted using Mural, where insights from interviews, situations, and journey maps were analyzed collaboratively to identify patterns and opportunities.
 
-🔗  
+  
 https://app.mural.co/invitation/team/moviles7048?code=1e762a451618472f8cc0f8033a9bce91
 
 ---
@@ -485,7 +485,7 @@ https://app.mural.co/invitation/team/moviles7048?code=1e762a451618472f8cc0f8033a
 
 A prototype was developed based on the insights gathered during the brainstorming and convergence process.
 
-🔗 **Figma Prototype:**  
+ **Figma Prototype:**  
 https://www.figma.com/make/sqAAlwYi6QAbVj40d56OOA/Deportes-Universidad-App?t=qior9MD3GVSh4LWD-1
 
 ### Team Contributions
