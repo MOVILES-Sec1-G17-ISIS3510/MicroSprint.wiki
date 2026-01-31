@@ -173,6 +173,14 @@ The interview focuses on both personal and academic contexts, as parking and tra
 
 ---
 
+### Interview 6 – Juan David Pedraza
+**Interviewer:**  Julian David Gonzalez
+**Profile:** Chemical Engineering student
+
+**Full interview / transcript:**  
+[interview](https://uniandes-my.sharepoint.com/:v:/g/personal/jd_gonzalez2_uniandes_edu_co/IQB153UNM4pLT4zWi5d9QwZUATG7QY98ZPh4iReuAuswEpY?e=BpzuAN) / [transcript](https://uniandes-my.sharepoint.com/:w:/g/personal/jd_gonzalez2_uniandes_edu_co/IQCz6VEmqDnaQJXmbBUe8uXkAXzPN6JpKMgMBE4pfjNTVjs?e=l22rpp)
+
+---
 ## 3. Interview Summary (Audio)
 
 ### Audio Summary (Max 5 minutes)
