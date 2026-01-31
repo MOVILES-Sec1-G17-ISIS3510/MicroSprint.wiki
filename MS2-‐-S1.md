@@ -51,12 +51,13 @@ https://1drv.ms/f/c/987eeaa0ae4c1106/IgCiRI15_RHKR7ckSMszTyqpAX7-AFoE8Ya207sS9V8
 
 ---
 
-### Interview 2 – Interviewee Name (Pending)
-**Interviewer:**  
-**Profile:**  
+### Interview 2 – David Elias
+**Interviewer:** Juan Felipe Hernández 
+**Profile:** Fitness practitioner
 
 **Full interview / transcript:**  
-_(Link to be added)_
+[interview](https://uniandes-my.sharepoint.com/:v:/g/personal/jf_hernandezp1_uniandes_edu_co/IQAkYRafk_4qQa_hgO-D-Wk4AcX95S4J4I1NIHVI4ZO2G94?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=V1vkgh) / [transcript](https://uniandes-my.sharepoint.com/:t:/g/personal/jf_hernandezp1_uniandes_edu_co/IQDihJio0JWoQbWuEq_npKKMAfdQJo9fEqIt93ifZG5w8Rk?e=j72LLw)
+
 
 ---
 
@@ -159,31 +160,67 @@ Architecture students.
 
 ---
 
-### Interview 2 – Interviewee Name (Pending)
 
-#### Situation 1
+### Interview 2 – David (Completed)
+
+#### Situation 1 – Preference for Structured Training Over Group Activities
 **What?**  
-_(To be completed)_
+The student usually trains alone or with a personal trainer rather than in groups.
 
 **How?**  
-_(To be completed)_
+He prioritizes professional guidance and flexible scheduling when choosing how to train.
 
 **Why?**  
-_(To be completed)_
+Because a personal trainer adapts better to his availability, even though group training feels more motivating.
 
 **Who?**  
-_(To be completed)_
+University students who practice sports regularly but have limited time flexibility.
 
 ---
 
-#### Situation 2
-_(Repeat structure)_
+#### Situation 2 – Difficulty Finding Sports Partners on Short Notice
+**What?**  
+The student finds it hard to find people to play sports with on the same day.
 
-#### Situation 3
-_(Repeat structure)_
+**How?**  
+He contacts classmates or friends through messaging apps, often without success.
 
-#### Situation 4
-_(Repeat structure)_
+**Why?**  
+Because students have tight schedules and short breaks between classes, making coordination difficult.
+
+**Who?**  
+Students who want to practice sports casually without long-term planning.
+
+---
+
+#### Situation 3 – Lack of Training Progress Tracking
+**What?**  
+The student does not keep a record of his workouts or performance.
+
+**How?**  
+He relies on personal perception and occasional feedback instead of tracking tools.
+
+**Why?**  
+Although he understands the benefits of tracking progress, it is not part of his routine.
+
+**Who?**  
+Students who exercise consistently but do not use digital tools to monitor improvement.
+
+---
+
+#### Situation 4 – Interest but Insecurity in Playing with Strangers
+**What?**  
+The student is interested in using an app to connect with others for sports activities.
+
+**How?**  
+He shows enthusiasm for the idea but hesitates due to interacting with unknown people.
+
+**Why?**  
+Because of concerns related to trust, safety, and social discomfort.
+
+**Who?**  
+Students open to meeting new people through sports but cautious about unfamiliar interactions.
+
 
 ---
 
