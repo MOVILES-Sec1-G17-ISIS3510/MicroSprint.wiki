@@ -65,8 +65,36 @@ https://1drv.ms/f/c/987eeaa0ae4c1106/IgCiRI15_RHKR7ckSMszTyqpAX7-AFoE8Ya207sS9V8
 
 **Profile:** Systems Engineering and Economics student
 
-**Full interview / transcript:**  
-_(Link to be added)_
+The interview questions were designed to explore the personal experiences that university students have when practicing sports within the university context. This approach allows for a deeper understanding of how individual motivations, academic workload, availability, social dynamics, and institutional structures influence participation in sports activities.
+
+The interview focuses on both personal habits (sports practice, physical activity, motivation) and academic context (schedule constraints, tournaments, institutional support), as understanding the challenges of practicing sports at university requires a holistic view of the student’s lifestyle and environment.
+
+**Interview Questions:**
+
+- Can you tell me about the last time you tried to practice a sport at the university or with people from the university?
+
+- What happened from the moment the idea came up until the experience ended?
+
+- During that experience, what was the easiest part and what was the most difficult?
+
+- How easy or difficult was it to find and coordinate people to practice or compete with?
+
+- What were the main obstacles related to time, schedules, or available spaces?
+
+- Did you feel frustrated or demotivated at any point? What caused those feelings?
+
+- Was this feeling shared with other people involved?
+
+- Have you participated in university-organized sports tournaments? How was that experience?
+
+- Would you consider participating? Why or why not?
+
+- Have you been able to practice that sport (table tennis) within the university? Why or why not?
+
+- To make sure I understood correctly: would you say that the main problem is not a lack of interest in sports, but rather the difficulty of coordinating people, time, and available spaces?
+
+
+**Full interview / transcript:**  https://uniandes-my.sharepoint.com/:f:/r/personal/s_rodriguezs234_uniandes_edu_co/Documents/Evidence%20Interview?csf=1&web=1&e=f2txU8
 
 ---
 
