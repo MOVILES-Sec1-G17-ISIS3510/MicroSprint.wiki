@@ -49,7 +49,7 @@ Clearly describe the final problem selected for the semester project.
 
 > Five empathy maps were created using the official course template, each representing a different prospective user.
 
-### 3.1 Empathy Map – Juan Felipe Hernández
+### 3.1 Empathy Map – User 1
 - **User profile:** A highly skilled athlete who wants to start giving classes in her sport.
 
 
@@ -63,23 +63,6 @@ Clearly describe the final problem selected for the semester project.
 ### 3.2 Empathy Map – User 2
 - **User profile:**
 
-**Says**
-- ...
-
-**Thinks**
-- ...
-
-**Does**
-- ...
-
-**Feels**
-- ...
-
-**Pains**
-- ...
-
-**Gains**
-- ...
 
 ![Empathy Map 2](images/empathy_2.png)
 
@@ -88,23 +71,6 @@ Clearly describe the final problem selected for the semester project.
 ### 3.3 Empathy Map – User 3
 - **User profile:**
 
-**Says**
-- ...
-
-**Thinks**
-- ...
-
-**Does**
-- ...
-
-**Feels**
-- ...
-
-**Pains**
-- ...
-
-**Gains**
-- ...
 
 ![Empathy Map 3](images/empathy_3.png)
 
@@ -113,23 +79,7 @@ Clearly describe the final problem selected for the semester project.
 ### 3.4 Empathy Map – User 4
 - **User profile:**
 
-**Says**
-- ...
 
-**Thinks**
-- ...
-
-**Does**
-- ...
-
-**Feels**
-- ...
-
-**Pains**
-- ...
-
-**Gains**
-- ...
 
 ![Empathy Map 4](images/empathy_4.png)
 
@@ -138,23 +88,7 @@ Clearly describe the final problem selected for the semester project.
 ### 3.5 Empathy Map – User 5
 - **User profile:**
 
-**Says**
-- ...
 
-**Thinks**
-- ...
-
-**Does**
-- ...
-
-**Feels**
-- ...
-
-**Pains**
-- ...
-
-**Gains**
-- ...
 
 ![Empathy Map 5](images/empathy_5.png)
 
