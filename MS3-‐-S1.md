@@ -61,7 +61,7 @@ Clearly describe the final problem selected for the semester project.
 ---
 
 ### 3.2 Empathy Map – User 2
-- **User profile:** An event organizer
+- **User profile:** A university event organizer
 
 
 <p align="center">
