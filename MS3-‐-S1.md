@@ -61,12 +61,13 @@ Clearly describe the final problem selected for the semester project.
 ---
 
 ### 3.2 Empathy Map – User 2
-- **User profile:**
+- **User profile:** An event organizer
 
 
-![Empathy Map 2](images/empathy_2.png)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6db7301d-4a10-49a1-92b2-6325462fb0a7" width="600" alt="image">
+</p>
 
----
 
 ### 3.3 Empathy Map – User 3
 - **User profile:**
@@ -157,4 +158,3 @@ Explain how the solution addresses the selected problem and user needs.
 
 ## 6. Final Remarks
 Brief reflection on the relevance of the solution and next steps.
-
