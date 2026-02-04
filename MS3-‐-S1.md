@@ -53,7 +53,9 @@ Clearly describe the final problem selected for the semester project.
 - **User profile:** A highly skilled athlete who wants to start giving classes in her sport.
 
 
-<img width="3196" height="2775" alt="image" src="https://github.com/user-attachments/assets/fa9b593a-947c-4521-b5e0-6ba9f802ed4f" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fa9b593a-947c-4521-b5e0-6ba9f802ed4f" width="600" alt="image">
+</p>
 
 
 ---
