@@ -521,7 +521,7 @@ University students with a high academic workload.
 The convergence process was conducted using Mural, where insights from interviews, situations, and journey maps were analyzed collaboratively to identify patterns and opportunities.
 
   
-https://app.mural.co/invitation/team/moviles7048?code=1e762a451618472f8cc0f8033a9bce91
+https://app.mural.co/t/moviles7048/m/moviles7048/1769773858229/258bdec115f4c85875fe2d2cebee71c2ea9a50f6?sender=u77bf557f0e1aca56c3b75912
 
 ---
 
