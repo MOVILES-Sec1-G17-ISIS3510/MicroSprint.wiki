@@ -5,7 +5,7 @@
 ### 1.1 Methodology
 Describe how the brainstorming process was conducted.
 
-Technique: The team used Iterative Round Robin, a process in which the ideas proposed by one team member were then expanded collaboratively applying the "yes and...".  
+Technique: The team used Iterative Round Robin, a process in which the ideas proposed by one team member are then expanded collaboratively applying the "yes and...".  
 
 Tools: Mural post-its and cronometer
 
