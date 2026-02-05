@@ -14,19 +14,7 @@ List all the ideas generated during brainstorming.
 
 - Availability in univeristy parking lots: Check parking prices, Waiting line, Reserve parking, View parking lots on map, Use NFC to register entry, Register arrival with photo or location, Being able to pay through the app, Google Maps for location.
 
-- Barriers between student for finding sport peers and organizing sport events: Arrange open classes or off-campus training sessions between students, Being able to rate and comment on teachers, Calendar for organizing match times, Students who can become instructors, Being able to contact teachers and see their schedule availability, Being able to create communities, clans, channels, Link it to WhatsApp so people can get in touch, Link it to an app to find out the probability of rain, Being able to create community challenges, Esports.
-
-Connect Strava
-
-Match history
-
-Dice (accelerometer) to choose side of the court, who starts, ...
-
-Pedometer for recording things for challenges
-
-AI for dietary advice
-
-Use the camera to record the matches in the case of tournaments
+- Barriers between student for finding sport peers and organizing sport events: Arrange open classes or off-campus training sessions between students, Being able to rate and comment on teachers, Calendar for organizing match times, Students who can become instructors, Being able to contact teachers and see their schedule availability, Being able to create communities, clans, channels, Link it to WhatsApp so people can get in touch, Link it to an app to find out the probability of rain, Being able to create community challenges, Esports, Connect Strava, Match history, Dice (accelerometer) to choose side of the court, who starts, Pedometer for recording things for challenges, AI for dietary advice, Use the camera to record the matches in the case of tournaments.
 
 ### 1.3 Evidence
 Provide evidence of the brainstorming process.
