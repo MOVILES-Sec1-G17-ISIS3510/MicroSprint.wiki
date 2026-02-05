@@ -12,17 +12,30 @@ Tools: Mural post-its and cronometer
 ### 1.2 Generated Ideas
 List all the ideas generated during brainstorming.
 
-- Idea 1:
-- Idea 2:
-- Idea 3:
-- Idea 4:
-- Idea 5:
+- Availability in univeristy parking lots: Check parking prices, Waiting line, Reserve parking, View parking lots on map, Use NFC to register entry, Register arrival with photo or location, Being able to pay through the app, Google Maps for location.
+
+- : Arrange open classes or off-campus training sessions between students, Being able to rate and comment on teachers, Calendar for organizing match times, Students who can become instructors, Being able to contact teachers and see their schedule availability, Being able to create communities, clans, channels, Link it to WhatsApp so people can get in touch, Link it to an app to find out the probability of rain, Being able to create community challenges, Esports.
+
+Connect Strava
+
+Match history
+
+Dice (accelerometer) to choose side of the court, who starts, ...
+
+Pedometer for recording things for challenges
+
+AI for dietary advice
+
+Use the camera to record the matches in the case of tournaments
 
 ### 1.3 Evidence
 Provide evidence of the brainstorming process.
 
 ![Brainstorming Evidence 1](images/brainstorming_1.png)
 ![Brainstorming Evidence 2](images/brainstorming_2.png)
+<img width="1333" height="879" alt="image" src="https://github.com/user-attachments/assets/85e85d59-9c17-4cae-879b-b79b2cf3e604" />
+
+<img width="1056" height="1079" alt="image" src="https://github.com/user-attachments/assets/283db182-16b1-48bf-9465-fc6b3ed956e1" />
 
 ---
 
@@ -31,9 +44,10 @@ Provide evidence of the brainstorming process.
 ### 2.1 Identified Problems
 Describe the main problems identified.
 
-- Problem 1
-- Problem 2
-- Problem 3
+- Individual Attitudes and Practices toward Sustainable Waste Management
+- Availability in University Parking Lots
+- Barriers between student for finding sport peers and organizing sport events
+- Inefficiency and Opacity in the 'Labores Ocasionales' Management System"
 
 ### 2.2 Convergence and Decision-Making
 
@@ -45,7 +59,7 @@ Describe the main problems identified.
 ### 2.3 Selected Problem
 Clearly describe the final problem selected for the semester project.
 
-After going through the decission process the team decided to work on the solution of the 
+After going through the decission process the team decided to work on a solution for the *Barriers between student for finding sport peers and organizing sport events*. 
 
 ## 3. Empathy Maps (XY)
 
