@@ -74,7 +74,10 @@ After going through the decission process the team decided to work on a solution
 
 
 ### 3.3 Empathy Map – User 3
-- **User profile:**
+- **User profile:** Frustated student that struggles to find time and peers for practicing sports
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/b3fa86d0-d7ef-43ee-a50d-13354593317d" />
+
 
 
 ![Empathy Map 3](images/empathy_3.png)
