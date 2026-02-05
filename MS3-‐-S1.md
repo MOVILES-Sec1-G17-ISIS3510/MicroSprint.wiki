@@ -4,9 +4,10 @@
 
 ### 1.1 Methodology
 Describe how the brainstorming process was conducted.
-- Techniques used (e.g., Crazy 8s, Brainwriting, SCAMPER, etc.)
-- Participants (6 team members)
-- Duration and tools used
+
+Technique: The team used Iterative Round Robin, a process in which the ideas proposed by one team member were then expanded collaboratively applying the "yes and...".  
+
+Tools: Mural post-its and cronometer
 
 ### 1.2 Generated Ideas
 List all the ideas generated during brainstorming.
@@ -35,15 +36,16 @@ Describe the main problems identified.
 - Problem 3
 
 ### 2.2 Convergence and Decision-Making
-Explain the technique used to converge to a single problem.
-- Divergence strategy
-- Convergence strategy
-- Decision criteria
+
+- Previous work: Before the brainstorming process all the team members performed one interview related with one of the set of problems that we considered were relevant and urgent for the university, minimum one interview per problem was conducted. The idea was to gather relevant insights from each interview  and to develop some journey maps for identifying the pain points of students.  
+- Convergece: The team chose the two most relevant problems analyzing the information gathered in the prevoius work. Then during a time horizon of 20 minutes the team started proposing solution ideas in posits in Mural and expanding them through mutual reinforcement ("yes and ..."). We used different colors for recognizing the problem related to each idea.
+- Divergence: In the selection phase the team classified during 15 minutes the ideas into one of these four categories: The Rational Choice, The Most Likely, The Darling and The Long Shot. Through this process the team was able to identify the most relevant and feasible ideas for consolidating the first idea of a prototype. 
+- Selecting the problem: After the divergence stage the team decided one of the two worked ideas taking into account the analysis of each problem and the generated and classified ideas that would help us develop the first idea of a prototype. 
 
 ### 2.3 Selected Problem
 Clearly describe the final problem selected for the semester project.
 
----
+After going through the decission process the team decided to work on the solution of the 
 
 ## 3. Empathy Maps (XY)
 
