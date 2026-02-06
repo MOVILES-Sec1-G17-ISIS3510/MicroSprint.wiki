@@ -109,14 +109,7 @@ After going through the decission process the team decided to work on a solution
 > Three personas were created following the C2 workshop guidelines and the official template.
 
 ### 4.1 Persona 1
-- **Name:**
-- **Age:**
-- **Occupation:**
-- **Context:**
-- **Goals:**
-- **Frustrations:**
-- **Motivations:**
-- **Technology Usage:**
+
 
 ![WhatsApp Image 2026-02-06 at 6 22 58 PM](https://github.com/user-attachments/assets/8c221e8e-92ae-4abe-920c-74ab2f82515e)
 
