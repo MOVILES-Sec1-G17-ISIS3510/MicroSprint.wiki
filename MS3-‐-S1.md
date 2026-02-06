@@ -152,15 +152,15 @@ After going through the decission process the team decided to work on a solution
 ## 5. Solution Description
 
 ### 5.1 Solution Overview
-The proposed app 
+The proposed app brings downs the barriers between students by connecting them through different dynamics that encourages the creation of community and helps to integrate the students more with the sports infrastructure offered by the university. 
 
 ### 5.2 Problem-Solution Fit
-Explain how the solution addresses the selected problem and user needs.
+The app allows students to create communities dedicated to a particular sports or activities and communicate through them, allows students to propose their servers as teachers and students ...
 
 ### 5.3 Key Features
-- Feature 1
-- Feature 2
-- Feature 3
+- Clans (Sport communities)
+- Challenges
+- Teachers (Can be high ranking students or 
 
 ---
 
