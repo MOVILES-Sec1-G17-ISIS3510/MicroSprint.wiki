@@ -162,7 +162,8 @@ After going through the decission process the team decided to work on a solution
 - **Motivations:**
 - **Technology Usage:**
 
-![Persona 3](images/persona_3.png)
+![persona 3](https://github.com/user-attachments/assets/ec4c8856-ba90-4fb9-8895-2ece26ff4481)
+
 
 ---
 
