@@ -155,12 +155,12 @@ After going through the decission process the team decided to work on a solution
 The proposed app brings downs the barriers between students by connecting them through different dynamics that encourages the creation of community and helps to integrate the students more with the sports infrastructure offered by the university. 
 
 ### 5.2 Problem-Solution Fit
-The app allows students to create communities dedicated to a particular sports or activities and communicate through them, allows students to propose their servers as teachers and students ...
+The app allows students to create communities dedicated to a particular sport or activity and communicate through them, allows students to propose their service as teachers and students to request the services of other students or particular teachers for improving their level, it helps students in finding sport events and matches that are proposed by the community and that appear in the users feed. Also, the app is designed for ranking students and facilitate match making between students of the same level for avoiding frustration and augment the community-drive for practicing the sport they love in a competitive environment. 
 
 ### 5.3 Key Features
 - Clans (Sport communities)
 - Challenges
-- Teachers (Can be high ranking students or 
+- Teachers (Can be high ranking students or particular teachers linked with the university)
 
 ---
 
