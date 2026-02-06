@@ -85,11 +85,11 @@ After going through the decission process the team decided to work on a solution
 ---
 
 ### 3.4 Empathy Map – User 4
-- **User profile:**
+- **User profile:** Bored student looking to do sports in his free time.
 
 
 
-![Empathy Map 4](images/empathy_4.png)
+![Empathy Map 4](https://github.com/JuanXProgramador/Moviles/blob/main/images/Empathy_map_bored.png)
 
 ---
 
