@@ -122,16 +122,16 @@ After going through the decission process the team decided to work on a solution
 ---
 
 ### 4.2 Persona 2
-- **Name:**
-- **Age:**
-- **Occupation:**
-- **Context:**
-- **Goals:**
-- **Frustrations:**
-- **Motivations:**
-- **Technology Usage:**
+- **Name:** Daniel Torres
+- **Age:** 22 years old
+- **Occupation:** Undergraduate student and student sports instructor
+- **Context:** Daniel is a university student at Universidad de los Andes who is passionate about sports and enjoys teaching others. He often organizes informal training sessions with classmates but struggles to find consistent participants and tools to manage activities efficiently.
+- **Goals:** Share his sports knowledge and help others improve, Stay active and avoid boredom during free time, Build a community around sports, Gain leadership and teaching experience
+- **Frustrations:** Difficulty finding students interested in learning, Participants cancel or show low commitment, Hard to coordinate schedules and organize sessions, Lack of a platform to promote his skills
+- **Motivations:** Enjoys teaching and mentoring others, Wants recognition for his abilities, Likes social interaction and teamwork, Feels fulfilled when helping others improve
+- **Technology Usage:** Frequently uses mobile apps and social media, Uses messaging apps like WhatsApp to organize activities, Comfortable using scheduling and event planning tools, Uses smartphone as main device and laptop for planning
 
-![Persona 2](images/persona_2.png)
+![Persona 2](https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/PersonaMap.instructor.png)
 
 ---
 
