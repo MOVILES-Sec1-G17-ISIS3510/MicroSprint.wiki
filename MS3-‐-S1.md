@@ -72,8 +72,9 @@ After going through the decission process the team decided to work on a solution
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/6db7301d-4a10-49a1-92b2-6325462fb0a7" width="600" alt="image">
+  <img src="https://github.com/user-attachments/assets/e9d58ed9-01b6-48b7-ad15-a00d64c20e1d" width="600" alt="image">
 </p>
+
 
 
 ### 3.3 Empathy Map – User 3
