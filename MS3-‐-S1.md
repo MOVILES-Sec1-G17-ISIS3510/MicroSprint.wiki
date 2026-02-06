@@ -118,7 +118,9 @@ After going through the decission process the team decided to work on a solution
 - **Motivations:**
 - **Technology Usage:**
 
-![Persona 1](images/persona_1.png)
+![WhatsApp Image 2026-02-06 at 6 22 58 PM](https://github.com/user-attachments/assets/8c221e8e-92ae-4abe-920c-74ab2f82515e)
+
+
 
 ---
 
