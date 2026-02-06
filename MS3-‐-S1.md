@@ -114,7 +114,7 @@ After going through the decission process the team decided to work on a solution
 - **Name:** Julian Martinez
 - **Age:** 22 years old
 - **Occupation:** Systems Engineering Student
-- **Context:** Julian is a student living in Chapinero, Bogotá. He loves technology and uses sports to relax after long days of studying code. He tries to play soccer or tennis often, but he gets frustrated because it is very hard to coordinate schedules with his friends on WhatsApp. He hates chasing people to pay their share via Nequi.
+- **Context:** Julian is a student living in Chapinero, Bogotá. He loves technology and uses sports to relax after long days of studying code. He tries to play soccer or tennis often, but he gets frustrated because it is very hard to coordinate schedules with his friends on WhatsApp.
 - **Goals:** - Play sports at least twice a week to stay calm and healthy.
   - Improve his tennis skills (especially his backhand) so he doesn't look like a beginner.
   - Find a group of reliable friends who don't cancel plans.
