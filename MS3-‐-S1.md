@@ -96,7 +96,7 @@ After going through the decission process the team decided to work on a solution
 ---
 
 ### 3.5 Empathy Map – User 5
-- **User profile:**
+- ** Specific situation:** A student who has recently joined the university tennis team and is currently in a preparation phase, trying to train consistently, coordinate practice sessions, and improve her level while balancing academic responsibilities and the pressure of being ready for their first official competition.
 
 
 
