@@ -110,6 +110,27 @@ After going through the decission process the team decided to work on a solution
 
 ### 4.1 Persona 1
 
+### 4.1 Persona 1
+- **Name:** Julian Martinez
+- **Age:** 22 years old
+- **Occupation:** Systems Engineering Student
+- **Context:** Julian is a student living in Chapinero, Bogotá. He loves technology and uses sports to relax after long days of studying code. He tries to play soccer or tennis often, but he gets frustrated because it is very hard to coordinate schedules with his friends on WhatsApp. He hates chasing people to pay their share via Nequi.
+- **Goals:** - Play sports at least twice a week to stay calm and healthy.
+  - Improve his tennis skills (especially his backhand) so he doesn't look like a beginner.
+  - Find a group of reliable friends who don't cancel plans.
+  - Find affordable coaches without joining an expensive club.
+- **Frustrations:** - Friends cancelling matches at the last minute.
+  - The stress of organizing 9 other people and collecting money.
+  - Feeling embarrassed when playing with strangers because he isn't very good yet.
+  - He doesn't know where to find good, cheap instructors; the info is hard to find.
+- **Motivations:** - He needs a break from university stress.
+  - He wants to feel confident and proud of his skills.
+  - He likes meeting new people outside of his classes.
+  - He just wants things to work easily without hassle.
+- **Technology Usage:** - Always has his smartphone in his hand.
+  - Uses Nequi or DaviPlata for everything; never carries cash.
+  - Uses WhatsApp to talk to everyone and Instagram to find things.
+  - If an app is slow or confusing, he stops using it immediately.
 
 ![WhatsApp Image 2026-02-06 at 6 22 58 PM](https://github.com/user-attachments/assets/8c221e8e-92ae-4abe-920c-74ab2f82515e)
 
