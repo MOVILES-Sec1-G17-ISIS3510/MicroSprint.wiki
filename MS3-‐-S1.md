@@ -152,7 +152,7 @@ After going through the decission process the team decided to work on a solution
 ## 5. Solution Description
 
 ### 5.1 Solution Overview
-Provide a high-level description of the proposed solution.
+The proposed app 
 
 ### 5.2 Problem-Solution Fit
 Explain how the solution addresses the selected problem and user needs.
