@@ -57,7 +57,8 @@ After going through the decission process the team decided to work on a solution
 > Five empathy maps were created using the official course template, each representing a different prospective user.
 
 ### 3.1 Empathy Map – User 1
-- **User profile:** A highly skilled athlete who wants to start giving classes in her sport.
+- **User profile:** She is an athlete who gives sports classes using WhatsApp and Instagram, but her messages often get lost in group chats. She spends extra time repeating information and managing everything manually, which causes frustration and stress while trying to balance teaching with her own training.
+
 
 
 <p align="center">
