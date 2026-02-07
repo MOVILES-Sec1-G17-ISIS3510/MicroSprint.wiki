@@ -61,7 +61,7 @@ After going through the decission process the team decided to work on a solution
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/fa9b593a-947c-4521-b5e0-6ba9f802ed4f" width="600" alt="image">
+  <img src="https://github.com/user-attachments/assets/06eacd07-8f2b-4588-8cf0-8a4c1fb913be" width="600" alt="image">
 </p>
 
 
