@@ -68,7 +68,7 @@ After going through the decission process the team decided to work on a solution
 ---
 
 ### 3.2 Empathy Map – User 2
-- **User profile:** A university event organizer
+- **User profile:** A university event organizer who is overwhelmed by managing many registrations and the sheer scale of creating a tournament.
 
 
 <p align="center">
