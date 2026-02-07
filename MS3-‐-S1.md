@@ -98,9 +98,12 @@ After going through the decission process the team decided to work on a solution
 ### 3.5 Empathy Map – User 5
 - ** Specific situation:** A student who has recently joined the university tennis team and is currently in a preparation phase, trying to train consistently, coordinate practice sessions, and improve her level while balancing academic responsibilities and the pressure of being ready for their first official competition.
 
+<img width="6794" height="5646" alt="Empathy_map_Hig_performance_student" src="https://github.com/user-attachments/assets/1f6aa368-0287-4aab-b360-17ae5646f749" />
 
 
-![Empathy Map 5](images/empathy_5.png)
+
+
+
 
 ---
 
