@@ -186,6 +186,3 @@ The app allows students to create communities dedicated to a particular sport or
 - Teachers (Can be high ranking students or particular teachers linked with the university)
 
 ---
-
-## 6. Final Remarks
-Brief reflection on the relevance of the solution and next steps.
