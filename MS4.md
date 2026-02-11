@@ -26,16 +26,20 @@ The proposed solution is a mobile application that brings down the barriers betw
 
 *> Debe ser diferente a un usuario perspectiva. Seguir lineamientos del Capítulo 3 del libro.*
 
-**Nombre del Persona:**
+**Analytics Persona Name:**
 
-* **Rol/Descripción:**
-* **Necesidades de Analítica:**
-* *(Incluir imagen o ficha del persona aquí)*
+* **Role/Description:** Sports Event Coordinator / Tournament Organizer
+* **Analytics Needs:**
+  * **Registration Visualization:** Monitor the number of registrants per sport and category in real-time.
+  * **Capacity Management:** Identify peak demand hours to optimize court and resource allocation.
+  * **Participation Analysis:** Track the show-up rate vs. registration rate to improve planning.
+  * **Challenge Engagement:** Measure the popularity and completion rate of proposed challenges to adjust difficulty and rewards.
+* *(Include persona image or card here)*
 
-* **Features**: Eventos creados por estudiantes, eventos creados por coordinación,
+* **Relevant Features**: Tournament Management, Challenge Creation, Participation Dashboards.
 
-* **Deportes**: Futbol, running y calistenia
-* **Smart Features**: Recomendación de dieta (general); Recomendación de alineaciones (futbol); Revisión de postura y técnica con fotos (calistenia); Recomendación de challenges (general); ;
+* **Focus Sports**: Soccer, Running, Calisthenics.
+* **Smart Features to Monitor**: Diet Recommendation; Lineup Recommendation; Technique Review; Challenge Recommendation.
 
 ---
 
@@ -102,6 +106,7 @@ The proposed solution is a mobile application that brings down the barriers betw
 
 ### ✅ Checklist de Calidad
 
-- [ ] **Formato Consistente:** Mantener el mismo formato en todas las secciones.
+* [ ] **Formato Consistente:** Mantener el mismo formato en todas las secciones.
+
 * [ ] **Imágenes Claras:** No subir imágenes pixeladas o ilegibles.
 * [ ] **Fuentes de Datos:** Verificadas como obtenibles o públicas.
