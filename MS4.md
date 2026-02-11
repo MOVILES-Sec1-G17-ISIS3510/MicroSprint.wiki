@@ -1,0 +1,87 @@
+# MS4: Mobile Apps Analytics & Problem Definition
+
+| Información | Detalle |
+| :--- | :--- |
+| **Fecha Límite** | February 14th, 5:00 am |
+| **Entregable** | Wiki MS4 page |
+| **Puntos Posibles** | 10 puntos |
+
+---
+
+## 1. Problem & Solution Overview (Mandatory)
+*> **Importante:** Estas descripciones son obligatorias para que el entregable sea calificado. *
+
+### Selected Problem Description
+*Breve descripción del problema seleccionado.*
+
+### Proposed Solution Description
+*Breve descripción de la solución propuesta.*
+
+---
+
+## 2. Analytics Persona
+*> Debe ser diferente a un usuario perspectiva. Seguir lineamientos del Capítulo 3 del libro. *
+
+**Nombre del Persona:**
+* **Rol/Descripción:**
+* **Necesidades de Analítica:**
+* *(Incluir imagen o ficha del persona aquí)*
+
+---
+
+## 3. PAS Diagram (Problems-Alternative-Solutions)
+*> El diagrama debe seguir los lineamientos de los slides/libro. *
+*> **Requisito de cantidad (YX):** Grupos de 6 (12 PAS), Grupos de 5 (10 PAS), Grupos de 4 (8 PAS), Grupos de 3 (6 PAS). *
+
+| Problem | Alternative | Solution |
+| :--- | :--- | :--- |
+| P1 | A1 | S1 |
+| ... | ... | ... |
+
+*(O insertar la imagen clara del diagrama PAS aquí)*
+
+---
+
+## 4. Context Canvas
+*> Seguir especificaciones de clase/slides/libro para el problema seleccionado. *
+
+*(Insertar imagen del Context Canvas aquí. Asegurar que no esté pixelada )*
+
+---
+
+## 5. Business Questions (10 Total)
+*> Se deben entregar exactamente 10 preguntas distribuidas por tipo. *
+
+### Type 1 (1 Pregunta)
+1. 
+
+### Type 2 (4 Preguntas)
+1. 
+2. 
+3. 
+4. 
+
+### Type 3 (3 Preguntas)
+1. 
+2. 
+3. 
+
+### Type 4 (1 Pregunta)
+1. 
+
+### Type 5 (1 Pregunta)
+1. 
+
+---
+
+## 6. VD Map (Value-Driven Map)
+*> Debe mostrar las 10 preguntas de negocio definidas arriba. Las fuentes de datos deben ser obtenibles mediante la solución o ser públicas. *
+
+*(Insertar imagen del VD Map aquí)*
+
+---
+
+### ✅ Checklist de Calidad
+- [ ] **Formato Consistente:** Mantener el mismo formato en todas las secciones. 
+- [ ] **Imágenes Claras:** No subir imágenes pixeladas o ilegibles. 
+- [ ] **Fuentes de Datos:** Verificadas como obtenibles o públicas.
