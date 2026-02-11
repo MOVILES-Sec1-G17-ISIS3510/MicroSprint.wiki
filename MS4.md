@@ -27,6 +27,10 @@
 * **Necesidades de Analítica:**
 * *(Incluir imagen o ficha del persona aquí)*
 
+* **Deportes**: Futbol, running y calistenia
+* **Smart Features**:
+
+
 ---
 
 ## 3. PAS Diagram (Problems-Alternative-Solutions)
