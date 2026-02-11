@@ -28,18 +28,8 @@ The proposed solution is a mobile application that brings down the barriers betw
 
 **Analytics Persona Name:**
 
-* **Role/Description:** Sports Event Coordinator / Tournament Organizer
-* **Analytics Needs:**
-  * **Registration Visualization:** Monitor the number of registrants per sport and category in real-time.
-  * **Capacity Management:** Identify peak demand hours to optimize court and resource allocation.
-  * **Participation Analysis:** Track the show-up rate vs. registration rate to improve planning.
-  * **Challenge Engagement:** Measure the popularity and completion rate of proposed challenges to adjust difficulty and rewards.
-* *(Include persona image or card here)*
+<img width="1521" height="1636" alt="image" src="https://github.com/user-attachments/assets/6a29614a-840a-4c8c-83ac-021b115bd5ad" />
 
-* **Relevant Features**: Tournament Management, Challenge Creation, Participation Dashboards.
-
-* **Focus Sports**: Soccer, Running, Calisthenics.
-* **Smart Features to Monitor**: Diet Recommendation; Lineup Recommendation; Technique Review; Challenge Recommendation.
 
 ---
 
