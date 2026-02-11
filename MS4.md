@@ -27,8 +27,11 @@
 * **Necesidades de Analítica:**
 * *(Incluir imagen o ficha del persona aquí)*
 
+* **Features**: Eventos creados por estudiantes, eventos creados por coordinación, 
+
 * **Deportes**: Futbol, running y calistenia
-* **Smart Features**:
+* **Smart Features**: Recomendación de dieta (general); Recomendación de alineaciones (futbol); Revisión de postura y técnica con fotos (calistenia); Recomendación de challenges (general); ; 
+
 
 
 ---
