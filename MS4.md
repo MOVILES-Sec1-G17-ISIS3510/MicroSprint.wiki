@@ -24,11 +24,8 @@ The proposed solution is a mobile application that brings down the barriers betw
 
 ## 2. Analytics Persona
 
-*> Debe ser diferente a un usuario perspectiva. Seguir lineamientos del Capítulo 3 del libro.*
 
-**Analytics Persona Name:**
-
-<img width="1521" height="1636" alt="image" src="https://github.com/user-attachments/assets/6a29614a-840a-4c8c-83ac-021b115bd5ad" />
+<img width="847" height="908" alt="image" src="https://github.com/user-attachments/assets/94f4edbe-53e8-49c3-a299-47e9a0c6bd63" />
 
 
 ---
