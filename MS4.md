@@ -50,8 +50,10 @@ The proposed solution is a mobile application that brings down the barriers betw
 
 | Problem | Alternative | Solution |
 | :--- | :--- | :--- |
-| P1 | A1 | S1 |
-| ... | ... | ... |
+| **P1: Communication Chaos** - Important class information gets lost in chaotic WhatsApp groups, and the instructor is overwhelmed by answering the same questions repeatedly via DMs. | **A1: Manual Chat Management** - Instructor creates separate WhatsApp groups for each class, pins messages, or answers students one-by-one in personal DMs. | **S1: Dedicated Clan Feeds** - A centralized communication channel within the app for sports communities (Clans) where announcements are pinned, schedules are clear, and Q&A is public, separating teaching from personal chats. |
+| **P2: Low Commitment & Coordination** - Instructor struggles to find reliable participants; students sign up but don't show up (high churn), and coordinating time slots across multiple individual schedules is a logistical nightmare. | **A2: Broadcasts & Spreadsheets** - Promoting classes on Instagram Stories (limited reach) and managing registrations/attendance manually in Excel/paper or simple broadcast lists. | **S2: Class Management & Matchmaking** - A feature to publish class slots where students sign up officially. The app handles reminders, tracks attendance, and allows the instructor to showcase their profile to a broader, interested audience. |
+|||
+|||
 
 *(O insertar la imagen clara del diagrama PAS aquí)*
 
@@ -69,13 +71,13 @@ The proposed solution is a mobile application that brings down the barriers betw
 
 *> Se deben entregar exactamente 10 preguntas distribuidas por tipo.*
 
-### Type 1 (1 Pregunta)
+### Type 1 (1 Question)
 
-1.
+1. **Daily Active Users (DAU) by Sport:** What is the daily count of unique users interacting with each specific sport category (Soccer, Running, etc.)?
 
-### Type 2 (4 Preguntas)
+### Type 2 (4 Questions)
 
-1.
+1. **Registration Funnel Drop-off:** At which step of the tournament registration process do users abandon the flow most frequently?
 2.
 3.
 4.
