@@ -77,7 +77,7 @@ The proposed solution is a mobile application that brings down the barriers betw
 
 ### Type 2 (4 Questions)
 
-1. **Registration Funnel Drop-off:** At which step of the tournament registration process do users abandon the flow most frequently?
+1. **Coaching Booking Efficiency:** How many clicks does it take on average for a student to successfully book a coaching session from the home screen? (Goal: Streamline the booking workflow)
 2.
 3.
 4.
