@@ -62,15 +62,21 @@ The proposed solution is a mobile application that brings down the barriers betw
 ### Type 1 (1 Question)
 
 1. **Daily Active Users (DAU) by Sport:** What is the daily count of unique users interacting with each specific sport category (Soccer, Running, etc.)?
+
 **Justification**:
 
 ### Type 2 (4 Questions)
 
 1. **Coaching Booking Efficiency:** How many clicks does it take on average for a student to successfully book a coaching session from the home screen? (Goal: Streamline the booking workflow)
+
 **Justification**:
+
 2. Does the UI help the user connecting with other users with ease and finding useful information about sport events? 
-**Justification**: 
+
+**Justification**:
+ 
 3. Which factors during a football match (number of participants, duration, location, or skill level) are associated with higher post-match satisfaction ratings? 
+
 **Justification**:
 This question is classified as Type 2 because it focuses directly on improving the user experience rather than measuring technical performance or business growth. To answer it, the app would collect data such as match characteristics (number of participants, duration, location, skill level) and user satisfaction ratings after the match. By analyzing the relationship between these variables, the team can identify which conditions lead to better user experiences. The purpose of this question is not to create new features or predict long-term business metrics, but to refine how matches are organized and recommended in order to increase user satisfaction. Therefore, it is strictly oriented toward enhancing the quality of the user experience, which defines it as Type 2.
 
@@ -79,20 +85,27 @@ This question is classified as Type 2 because it focuses directly on improving t
 ### Type 3 (3 Preguntas)
 
 1. Are there any core funcionalities that can be expanded for improving the user's scope within the app?
+
 **Justification**:
+
 2.
+
 **Justification**:
+
 3.
+
 **Justification**:
 
 ### Type 4 (1 Pregunta)
 
 1.
+
 **Justification**:
 
 ### Type 5 (1 Pregunta)
 
 1. How often do users who join a running session participate again within the same week?
+
 **Justification**:
 This question is classified as Type 5 because it combines multiple analytical dimensions. First, it requires telemetry data (Type 1), such as user IDs, timestamps of participation, and session records, in order to measure frequency and recurrence. Second, it relates to direct user experience improvement (Type 2), since recurring participation indicates that users found value and satisfaction in the running session. If participation does not repeat, it may signal issues in the experience that need improvement. Finally, it provides strategic business insight (Type 4), as repeated participation is directly linked to user retention and long-term engagement, which are essential for the sustainability of the app. Because it integrates telemetry, UX evaluation, and retention analysis, this question is a combination of types and is therefore classified as Type 5.
 
