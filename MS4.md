@@ -92,7 +92,7 @@ This question is classified as Type 2 because it focuses directly on improving t
 
 **Justification**:
 
-3.
+3. Users that can propose or participate in sport events and challenges of sports different from those included in the app (i.e football, running, calisthenics) tend to use more those features?
 
 **Justification**:
 
@@ -100,7 +100,7 @@ This question is classified as Type 2 because it focuses directly on improving t
 
 1. How does app usage vary across the university faculties?
 
-**Justification**:
+**Justification**: This question can be classified as Type 4 (Benefits from data) because it goes beyond simply measuring usage and enables strategic decision making based on behavioral patterns across faculties. By analyzing how app usage varies, the university can identify participation gaps, detect inequities in engagement and uncover opportunities for targeted interventions, ensuring that sports initiatives are aligned with actual demand and institutional goals such as equity and student well-being.
 
 ### Type 5 (1 Pregunta)
 
