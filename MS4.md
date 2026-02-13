@@ -64,13 +64,13 @@ The proposed solution is a mobile application that brings down the barriers betw
 ### Type 2 (4 Questions)
 
 1. **Coaching Booking Efficiency:** How many clicks does it take on average for a student to successfully book a coaching session from the home screen? (Goal: Streamline the booking workflow)
-2.
+2. Does the UI help the user connecting with other users with ease and finding useful information about sport events?  
 3.
 4.
 
 ### Type 3 (3 Preguntas)
 
-1.
+1. Are there any core funcionalities that can be expanded for improving the user's scope within the app?
 2.
 3.
 
