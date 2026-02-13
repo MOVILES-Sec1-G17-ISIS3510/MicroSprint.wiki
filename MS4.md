@@ -73,7 +73,7 @@ The proposed solution is a mobile application that brings down the barriers betw
 
 2. How many sport event reccomendations are opened by the users weekly?
 
-**Justification**:
+**Justification**: This question is classified as Type 2 (Direct user experience improvement) because it focuses on how users interact with a specific feature of the app (event recommendations) and helps evaluate its effectiveness in engaging users. By measuring how often recommendations are opened, we can see if the feature is relevant and attractive and make improvements to enhance personalization, visibility, or content quality, improving the user experience.
  
 3. Which factors during a football match (number of participants, duration, location, or skill level) are associated with higher post-match satisfaction ratings? 
 
