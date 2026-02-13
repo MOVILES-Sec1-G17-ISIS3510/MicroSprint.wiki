@@ -71,7 +71,7 @@ The proposed solution is a mobile application that brings down the barriers betw
 
 **Justification**:
 
-2. Does the UI help the user connecting with other users with ease and finding useful information about sport events? 
+2. How many sport event reccomendations are opened by the users weekly?
 
 **Justification**:
  
