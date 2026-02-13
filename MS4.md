@@ -90,7 +90,7 @@ This question is classified as Type 2 because it focuses directly on improving t
 
 2. Do users who receive performance-based recommendations (lineup suggestions, running pair suggestions, calisthenics feedback) participate in more sport activities than those who do not?
 
-**Justification**:
+**Justification**: This question is classified as Type 3 (New or updated features) because it evaluates the impact of a specific feature (performance-based recommendations). It helps determine whether this functionality increases participation in sports activities, providing evidence to decide whether the feature should be maintained, improved, scaled, or potentially redesigned based on its measurable effect on engagement.
 
 3. Users that can propose or participate in sport events and challenges of sports different from those included in the app (i.e football, running, calisthenics) tend to use more those features?
 
