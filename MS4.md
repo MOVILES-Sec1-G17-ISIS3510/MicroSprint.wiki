@@ -53,7 +53,7 @@ The proposed solution is a mobile application that brings down the barriers betw
 
 *> Seguir especificaciones de clase/slides/libro para el problema seleccionado.*
 
-*(Insertar imagen del Context Canvas aquí. Asegurar que no esté pixelada )*
+<img width="847" height="908" alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/ConntextCanva.png" />
 
 ---
 
