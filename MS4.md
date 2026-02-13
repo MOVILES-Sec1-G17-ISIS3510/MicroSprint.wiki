@@ -94,7 +94,7 @@ This question is classified as Type 2 because it focuses directly on improving t
 
 3. Users that can propose or participate in sport events and challenges of sports different from those included in the app (i.e football, running, calisthenics) tend to use more those features?
 
-**Justification**:
+**Justification**: This question is classified as Type 3 because it evaluates the impact of a specific functionality (the ability to create or join events and challenges for non-core sports). It analyzes whether access to this feature influences engagement levels, helping determine if the feature adds value, should be expanded, refined, or deprioritized based on its measurable effect on usage.
 
 ### Type 4 (1 Pregunta)
 
