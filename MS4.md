@@ -78,7 +78,7 @@ The proposed solution is a mobile application that brings down the barriers betw
 3. Which factors during a football match (number of participants, duration, location, or skill level) are associated with higher post-match satisfaction ratings? 
 
 **Justification**:
-This question is classified as Type 2 because it focuses directly on improving the user experience rather than measuring technical performance or business growth. To answer it, the app would collect data such as match characteristics (number of participants, duration, location, skill level) and user satisfaction ratings after the match. By analyzing the relationship between these variables, the team can identify which conditions lead to better user experiences. The purpose of this question is not to create new features or predict long-term business metrics, but to refine how matches are organized and recommended in order to increase user satisfaction. Therefore, it is strictly oriented toward enhancing the quality of the user experience, which defines it as Type 2.
+This question is classified as Type 2 because it focuses directly on improving the user experience rather than measuring technical performance or business growth. To answer it, the app would collect data such as match characteristics (number of participants, duration, location, skill level) and user satisfaction ratings after the match. By analyzing the relationship between these variables, the team can identify which conditions lead to better user experiences. The purpose of this question is not to create new features or predict long-term business metrics, but to refine how matches are organized and recommended in order to increase user satisfaction.
 
 4.
 
