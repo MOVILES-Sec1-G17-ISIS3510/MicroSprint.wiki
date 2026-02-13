@@ -88,7 +88,7 @@ This question is classified as Type 2 because it focuses directly on improving t
 
 **Justification**:
 
-2.
+2. Do users who receive performance-based recommendations (lineup suggestions, running pair suggestions, calisthenics feedback) participate in more sport activities than those who do not?
 
 **Justification**:
 
