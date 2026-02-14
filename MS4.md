@@ -69,7 +69,10 @@ The proposed solution is a mobile application that brings down the barriers betw
 **Justification**:
 This question is classified as Type 2 because it focuses directly on improving the user experience rather than measuring technical performance or business growth. To answer it, the app would collect data such as match characteristics (number of participants, duration, location, skill level) and user satisfaction ratings after the match. By analyzing the relationship between these variables, the team can identify which conditions lead to better user experiences. The purpose of this question is not to create new features or predict long-term business metrics, but to refine how matches are organized and recommended in order to increase user satisfaction.
 
-4.
+4.How does user activity fluctuate throughout the academic semester phases?
+
+Justification:
+This question is classified as Type 2 (Direct user experience improvement) because it focuses on optimizing the scheduling of events to match the students' real-life availability. By analyzing activity trends across different moments of the academic calendar (e.g., midterms, finals, break weeks), the Sports Center Coordinator can identify "high-stress" and "valley" periods. This insight allows for strategic planning—avoiding conflict with academic obligations and concentrating major tournaments when students are most receptive—thereby reducing friction, maximizing attendance, and significantly enhancing the overall user experience of the service.
 
 ### Type 3 (3 Preguntas)
 
