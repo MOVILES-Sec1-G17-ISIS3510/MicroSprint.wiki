@@ -53,7 +53,7 @@ The proposed solution is a mobile application that brings down the barriers betw
 
 
 <p align='center'>
-<img width="890" height="880" alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/ConntextCanva.png" />
+<img width="919" height="880" alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/ConntextCanva.png" />
 <p/>
 ---
 
