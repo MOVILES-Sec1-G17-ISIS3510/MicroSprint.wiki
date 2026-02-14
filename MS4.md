@@ -105,8 +105,8 @@ This question is classified as Type 5 because it combines multiple analytical di
 
 ## 6. VD Map (Value-Driven Map)
 
-<img width="1652" height="1142" alt="image" src="https://github.com/user-attachments/assets/203d13c6-e926-40f3-85d1-65ed3e80a108" />
+[<img width="1652" height="1142" alt="image" src="https://github.com/user-attachments/assets/203d13c6-e926-40f3-85d1-65ed3e80a108" />
 
 
-
+](https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/bdmap.png)
 ---
