@@ -75,9 +75,10 @@ This question is classified as Type 2 (Direct user experience improvement) becau
 
 ### Type 3 (3 Preguntas)
 
-1. Are there any core funcionalities that can be expanded for improving the user's scope within the app?
+1. Which top missing functionalities or sports are users searching for the most?
 
-**Justification**:
+Justification:
+This question is classified as Type 3 (New or updated features) because it uses behavioral data to drive the product roadmap. Instead of guessing what to build next, the team analyzes the "search friction"—specifically terms that return zero results. This provides direct evidence of market demand within the student population.
 
 2. Do users who receive performance-based recommendations (lineup suggestions, running pair suggestions, calisthenics feedback) participate in more sport activities than those who do not?
 
