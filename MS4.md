@@ -103,7 +103,7 @@ This question is classified as Type 5 because it combines multiple analytical di
 ## 6. VD Map (Value-Driven Map)
 
 *> Debe mostrar las 10 preguntas de negocio definidas arriba. Las fuentes de datos deben ser obtenibles mediante la solución o ser públicas.*
+<img width="1024" height="572" alt="image" src="https://github.com/user-attachments/assets/d25669dc-4676-48b3-9341-1e448052cea4" />
 
-*(Insertar imagen del VD Map aquí)*
 
 ---
