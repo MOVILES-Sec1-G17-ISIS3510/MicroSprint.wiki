@@ -1,16 +1,7 @@
 # MS4: Mobile Apps Analytics & Problem Definition
-
-| Información | Detalle |
-| :--- | :--- |
-| **Fecha Límite** | February 14th, 5:00 am |
-| **Entregable** | Wiki MS4 page |
-| **Puntos Posibles** | 10 puntos |
-
 ---
 
-## 1. Problem & Solution Overview (Mandatory)
-
-*> **Importante:** Estas descripciones son obligatorias para que el entregable sea calificado.*
+## 1. Problem & Solution Overview
 
 ### Selected Problem Description
 
@@ -32,8 +23,6 @@ The proposed solution is a mobile application that brings down the barriers betw
 
 ## 3. PAS Diagram (Problems-Alternative-Solutions)
 
-*> El diagrama debe seguir los lineamientos de los slides/libro.*
-*> **Requisito de cantidad (YX):** Grupos de 6 (12 PAS), Grupos de 5 (10 PAS), Grupos de 4 (8 PAS), Grupos de 3 (6 PAS).*
 | Problem | Alternative | Solution |
 | :--- | :--- | :--- |
 | **P1: Communication Chaos** - Important class information gets lost in chaotic WhatsApp groups, and the instructor is overwhelmed by answering the same questions repeatedly via DMs. | **A1: Manual Chat Management** - Instructor creates separate WhatsApp groups for each class, pins messages, or answers students one-by-one in personal DMs. | **S1: Dedicated Clan Feeds** - A centralized communication channel within the app for sports communities (Clans) where announcements are pinned, schedules are clear, and Q&A is public, separating teaching from personal chats. |
@@ -57,9 +46,7 @@ The proposed solution is a mobile application that brings down the barriers betw
 <p/>
 ---
 
-## 5. Business Questions (10 Total)
-
-*> Se deben entregar exactamente 10 preguntas distribuidas por tipo.*
+## 5. Business Questions
 
 ### Type 1 (1 Question)
 
@@ -120,10 +107,3 @@ This question is classified as Type 5 because it combines multiple analytical di
 *(Insertar imagen del VD Map aquí)*
 
 ---
-
-### ✅ Checklist de Calidad
-
-* [ ] **Formato Consistente:** Mantener el mismo formato en todas las secciones.
-
-* [ ] **Imágenes Claras:** No subir imágenes pixeladas o ilegibles.
-* [ ] **Fuentes de Datos:** Verificadas como obtenibles o públicas.
