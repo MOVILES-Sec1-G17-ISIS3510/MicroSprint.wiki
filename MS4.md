@@ -56,9 +56,8 @@ The proposed solution is a mobile application that brings down the barriers betw
 
 ### Type 2 (4 Questions)
 
-1. **Coaching Booking Efficiency:** How many clicks does it take on average for a student to successfully book a coaching session from the home screen? (Goal: Streamline the booking workflow)
-
-**Justification**:
+1. What is the average time between consecutive coaching sessions?
+This question is classified as Type 2 (Direct user experience improvement) because it focuses on understanding the user's natural booking cycle to enhance engagement without being intrusive. By calculating the average time gap between sessions, the app can identify the precise moment a student is likely to need a follow-up. This insight allows the system to send personalized, timely push notifications
 
 2. How many sport event reccomendations are opened by the users weekly?
 
