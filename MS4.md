@@ -105,7 +105,8 @@ This question is classified as Type 5 because it combines multiple analytical di
 
 ## 6. VD Map (Value-Driven Map)
 
-<img width="1446" height="914" alt="image" src="https://github.com/user-attachments/assets/a8083043-cdba-43ff-b7e6-acdeafd70a8e" />
+<img width="2041" height="1291" alt="image" src="https://github.com/user-attachments/assets/664d9921-3c3d-4f6f-94b1-e34c06c6e8f7" />
+
 
 
 
