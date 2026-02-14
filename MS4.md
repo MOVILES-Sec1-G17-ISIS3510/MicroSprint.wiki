@@ -51,10 +51,10 @@ The proposed solution is a mobile application that brings down the barriers betw
 
 ## 4. Context Canvas
 
-*> Seguir especificaciones de clase/slides/libro para el problema seleccionado.*
 
-<img width="847" height="908" alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/ConntextCanva.png" />
-
+<p align='center'>
+<img width="890" height="880" alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/ConntextCanva.png" />
+<p/>
 ---
 
 ## 5. Business Questions (10 Total)
