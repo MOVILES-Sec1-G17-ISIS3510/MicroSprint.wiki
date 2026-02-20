@@ -69,113 +69,218 @@
 |**P11:**|**A11:**|**S11:**|
 |**P12:**|**A12:**|**S12:**|
 
+>Feedback: The PAS are well built and show how the app will solve the described problems but there had to be at least 12 PAS, only 10 are included
+
 # 3. Context Canvas
 
 <p align="center">
   <img width="919" alt="Context Canvas" src="https://raw.githubusercontent.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/main/images/ConntextCanva.png" />
 </p>
 
- Feedback: The enviromental conditions  are not well made, a short and clearly defined time gap is not an enviromental condition. The enviromental condition reflects where the user will need to use the app such as a basement, outside the university, etc.
+> Feedback: The enviromental conditions  are not well made, a short and clearly defined time gap is not an enviromental condition. The enviromental condition reflects where the user will need to use the app such as a basement, outside the university, etc.
 
 ---
 
 # 4. Personas
 
-> Use the official template format.
+---
+
+## Persona 1 – Julian Martinez
+
+- **Age:** 22 years old
+- **Occupation:** Systems Engineering Student
+- **Context:** Julian is a student living in Chapinero, Bogotá. He loves technology and uses sports to relax after long days of studying code. He tries to play soccer or tennis often, but he gets frustrated because it is very hard to coordinate schedules with his friends on WhatsApp.
+- **Goals:**
+  - Play sports at least twice a week to stay calm and healthy.
+  - Improve his tennis skills (especially his backhand) so he doesn't look like a beginner.
+  - Find a group of reliable friends who don't cancel plans.
+  - Find affordable coaches without joining an expensive club.
+- **Frustrations:**
+  - Friends cancelling matches at the last minute.
+  - The stress of organizing 9 other people and collecting money.
+  - Feeling embarrassed when playing with strangers because he isn't very good yet.
+  - He doesn't know where to find good, cheap instructors; the info is hard to find.
+- **Motivations:**
+  - He needs a break from university stress.
+  - He wants to feel confident and proud of his skills.
+  - He likes meeting new people outside of his classes.
+  - He just wants things to work easily without hassle.
+- **Technology Usage:**
+  - Always has his smartphone in his hand.
+  - Uses Nequi or DaviPlata for everything; never carries cash.
+  - Uses WhatsApp to talk to everyone and Instagram to find things.
+  - If an app is slow or confusing, he stops using it immediately.
+
+<p align="center">
+  <img width="600" alt="Persona 1 - Julian Martinez" src="https://github.com/user-attachments/assets/8c221e8e-92ae-4abe-920c-74ab2f82515e" />
+</p>
 
 ---
 
-## Persona 1 – [Name]
+## Persona 2 – Daniel Torres
 
-**Type:** Prospective / Analytics  
+- **Age:** 22 years old
+- **Occupation:** Undergraduate student and student sports instructor
+- **Context:** Daniel is a university student at Universidad de los Andes who is passionate about sports and enjoys teaching others. He often organizes informal training sessions with classmates but struggles to find consistent participants and tools to manage activities efficiently.
+- **Goals:** Share his sports knowledge and help others improve, Stay active and avoid boredom during free time, Build a community around sports, Gain leadership and teaching experience
+- **Frustrations:** Difficulty finding students interested in learning, Participants cancel or show low commitment, Hard to coordinate schedules and organize sessions, Lack of a platform to promote his skills
+- **Motivations:** Enjoys teaching and mentoring others, Wants recognition for his abilities, Likes social interaction and teamwork, Feels fulfilled when helping others improve
+- **Technology Usage:** Frequently uses mobile apps and social media, Uses messaging apps like WhatsApp to organize activities, Comfortable using scheduling and event planning tools, Uses smartphone as main device and laptop for planning
 
-- Age:
-- Occupation:
-- Background:
-- Goals:
-- Frustrations:
-- Needs:
-- Technology usage:
-- Quote:
+<p align="center">
+  <img width="600" alt="Persona 2 - Daniel Torres" src="https://raw.githubusercontent.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/main/images/PersonaMap.instructor.png" />
+</p>
 
 ---
 
-## Persona 2 – [Name]
+## Persona 3 – Sofia Castañeda
 
-...
+- **Age:** 20 years old
+- **Occupation:** Fourth semester student of Chemical Engineering in Bogotá, Colombia.
+- **Context:** She is a university student who seeks to organize massive events (such as tournaments) and unite the student community, but feels overwhelmed by the lack of efficient tools to manage hundreds of people manually.
+- **Goals:** Her primary objectives are to centralize all event-related information to avoid data fragmentation and to successfully unite the university community. Additionally, she specifically seeks a way to easily group students so they can complete teams, ensuring that no one is left out due to a lack of coordination.
+- **Frustrations:** Sofia's main frustrations stem from the logistical "madness" of using a disconnected mix of Excel, Outlook, forms, and WhatsApp to track registrations. She is exhausted by the need to spam chat groups or stop people in hallways to coordinate teams. Furthermore, she experiences a deep sense of helplessness when her human capacity isn't enough to handle the volume of interested students, leading to a constant fear of having empty tournament slots.
+- **Motivations:** She is driven by the desire to manage large-scale events smoothly and without the high levels of stress she currently experiences. Sofia is motivated by the vision of seeing a packed tournament and the satisfaction of creating real friendships among her peers. She specifically wants to see talent and social energy being used productively rather than being wasted on phones.
+- **Technology Usage:** In terms of technology, Sofia is a user of an iPhone 15 and a laptop. She possesses high proficiency in social media platforms like Instagram and WhatsApp for outreach and communication. While she has basic knowledge of Excel, she finds it highly inefficient for large-scale management. This makes her very willing to experiment with new or improvised methods to bring order to the logistical chaos she faces.
+
+<p align="center">
+  <img width="600" alt="Persona 3 - Sofia Castañeda" src="https://github.com/user-attachments/assets/ec4c8856-ba90-4fb9-8895-2ece26ff4481" />
+</p>
+
+>Feedback: It is really nice that you not only included the persona diagram but also a brief explanation for each persona.
+
 
 ---
 
 ## Analytics Persona
 
-- Data characteristics:
-- Behavioral patterns:
-- Usage patterns:
-- Insights provided:
+<p align="center">
+  <img width="847" alt="Analytics Persona" src="https://github.com/user-attachments/assets/94f4edbe-53e8-49c3-a299-47e9a0c6bd63" />
+</p>
+
+>Feedback: The persona is included and well explained. The persona shows why it is important to have analytics in the app.
 
 ---
 
 # 5. Empathy Maps
 
-> Include required number according to team size.
 
 ---
 
-## Empathy Map – Persona 1
+## Empathy Map – User 1
+- **User profile:** She is an athlete who gives sports classes using WhatsApp and Instagram, but her messages often get lost in group chats. She spends extra time repeating information and managing everything manually, which causes frustration and stress while trying to balance teaching with her own training.
 
-### Thinks
-- 
-
-### Sees
-- 
-
-### Feels
-- 
-
-### Does
-- 
-
-(Explicitly relate each section to the selected problem)
+<p align="center">
+  <img width="600" alt="Empathy Map 1" src="https://github.com/user-attachments/assets/06eacd07-8f2b-4588-8cf0-8a4c1fb913be" />
+</p>
 
 ---
 
-## Empathy Map – Persona 2
+## Empathy Map – User 2
+- **User profile:** A university event organizer who is overwhelmed by managing many registrations and the sheer scale of creating a tournament.
 
-...
+<p align="center">
+  <img width="600" alt="Empathy Map 2" src="https://github.com/user-attachments/assets/e9d58ed9-01b6-48b7-ad15-a00d64c20e1d" />
+</p>
+
+---
+
+## Empathy Map – User 3
+- **User profile:** Frustrated student that struggles to find peers for practicing sports.
+
+<p align="center">
+  <img width="680" alt="Empathy Map 3" src="https://github.com/user-attachments/assets/2a2aa3f7-7fa0-4bf4-b019-2df6b750caaf" />
+</p>
+
+---
+
+## Empathy Map – User 4
+- **User profile:** Bored student looking to do sports in his free time.
+
+<p align="center">
+  <img width="600" alt="Empathy Map 4" src="https://raw.githubusercontent.com/JuanXProgramador/Moviles/main/images/Empathy_map_bored.png" />
+</p>
+
+---
+
+## Empathy Map – User 5
+- **User profile:** A student who has recently joined the university tennis team and is currently in a preparation phase, trying to train consistently, coordinate practice sessions, and improve her level while balancing academic responsibilities and the pressure of being ready for their first official competition.
+
+<p align="center">
+  <img width="680" alt="Empathy Map 5" src="https://github.com/user-attachments/assets/1f6aa368-0287-4aab-b360-17ae5646f749" />
+</p>
+
+>Feedback: The format is well structured.  The empathy maps are complete and give meaningful insights of the users that will use the app.
 
 ---
 
 # 6. Business Questions (14 Total)
 
-## Type 1 Questions
-1.  
-2.  
+## Type 1 Questions (2 Questions)
+1. **Daily Active Users (DAU) by Sport:** What is the daily count of unique users interacting with each specific sport category (Soccer, Running, etc.)?
 
-## Type 2 Questions
-3.  
-4.  
-5.  
-6.  
+**Justification:**
 
-## Type 3 Questions
-7.  
-8.  
-9.  
-10.  
+2. _(pending)_
 
-## Type 4 Questions
-11.  
-12.  
+## Type 2 Questions (4 Questions)
+3. What is the average time between consecutive coaching sessions?
 
-## Type 5 Questions
-13.  
-14.  
+**Justification:** This question is classified as Type 2 (Direct user experience improvement) because it focuses on understanding the user's natural booking cycle to enhance engagement without being intrusive. By calculating the average time gap between sessions, the app can identify the precise moment a student is likely to need a follow-up. This insight allows the system to send personalized, timely push notifications.
+
+4. How many sport event recommendations are opened by the users weekly?
+
+**Justification:** This question is classified as Type 2 (Direct user experience improvement) because it focuses on how users interact with a specific feature of the app (event recommendations) and helps evaluate its effectiveness in engaging users. By measuring how often recommendations are opened, we can see if the feature is relevant and attractive and make improvements to enhance personalization, visibility, or content quality, improving the user experience.
+
+5. Which factors during a football match (number of participants, duration, location, or skill level) are associated with higher post-match satisfaction ratings?
+
+**Justification:** This question is classified as Type 2 because it focuses directly on improving the user experience rather than measuring technical performance or business growth. To answer it, the app would collect data such as match characteristics (number of participants, duration, location, skill level) and user satisfaction ratings after the match. By analyzing the relationship between these variables, the team can identify which conditions lead to better user experiences. The purpose of this question is not to create new features or predict long-term business metrics, but to refine how matches are organized and recommended in order to increase user satisfaction.
+
+6. How does user activity fluctuate throughout the academic semester phases?
+
+**Justification:** This question is classified as Type 2 (Direct user experience improvement) because it focuses on optimizing the scheduling of events to match the students' real-life availability. By analyzing activity trends across different moments of the academic calendar (e.g., midterms, finals, break weeks), the Sports Center Coordinator can identify "high-stress" and "valley" periods.
+
+## Type 3 Questions (4 Questions)
+7. Which top missing functionalities or sports are users searching for the most?
+
+**Justification:** This question is classified as Type 3 (New or updated features) because it uses behavioral data to drive the product roadmap. Instead of guessing what to build next, the team analyzes the "search friction" — specifically terms that return zero results. This provides direct evidence of market demand within the student population.
+
+8. Do users who receive performance-based recommendations (lineup suggestions, running pair suggestions, calisthenics feedback) participate in more sport activities than those who do not?
+
+**Justification:** This question is classified as Type 3 (New or updated features) because it evaluates the impact of a specific feature (performance-based recommendations). It helps determine whether this functionality increases participation in sports activities, providing evidence to decide whether the feature should be maintained, improved, scaled, or potentially redesigned based on its measurable effect on engagement.
+
+9. Do users that can propose or participate in sport events and challenges of sports different from those included in the app (i.e., football, running, calisthenics) tend to use those features more?
+
+**Justification:** This question is classified as Type 3 because it evaluates the impact of a specific functionality (the ability to create or join events and challenges for non-core sports). It analyzes whether access to this feature influences engagement levels, helping determine if the feature adds value, should be expanded, refined, or deprioritized based on its measurable effect on usage.
+
+10. _(pending)_
+
+## Type 4 Questions (2 Questions)
+11. How does app usage vary across the university faculties?
+
+**Justification:** This question can be classified as Type 4 (Benefits from data) because it goes beyond simply measuring usage and enables strategic decision making based on behavioral patterns across faculties. By analyzing how app usage varies, the university can identify participation gaps, detect inequities in engagement and uncover opportunities for targeted interventions, ensuring that sports initiatives are aligned with actual demand and institutional goals such as equity and student well-being.
+
+12. _(pending)_
+
+## Type 5 Questions (2 Questions)
+13. How often do users who join a running session participate again within the same week?
+
+**Justification:** This question is classified as Type 5 because it combines multiple analytical dimensions. First, it requires telemetry data (Type 1), such as user IDs, timestamps of participation, and session records, in order to measure frequency and recurrence. Second, it relates to direct user experience improvement (Type 2), since recurring participation indicates that users found value and satisfaction in the running session. Finally, it provides strategic business insight (Type 4), as repeated participation is directly linked to user retention and long-term engagement, which are essential for the sustainability of the app.
+
+14. _(pending)_
+
+
+>Feedback: Some of the business questions are not well structured, for example "Which top missing functionalities or sports are users searching for the most?" on this question how can an user know what functionality is missing. There are other questions that do not correspond to the correct type, for example "How does user activity fluctuate throughout the academic semester phases?" that question is classified as type 2 but how would a notification work in this scenario. There are other questions that are missing the justification and the format of the answer is not the same for all the business questions. Everything in the wiki must be in english. While AI can be used to improve grammar and writing quality, the answers should be properly refined. Please avoid copy-pasting and make sure to adapt the content to your own analysis.
 
 ---
 
 # 7. VD Map
 
-(Insert image of VD Map)
+<p align="center">
+  <img width="100%" alt="VD Map" src="https://github.com/user-attachments/assets/203d13c6-e926-40f3-85d1-65ed3e80a108" />
+</p>
+
+>Feedback: It is not necessary to have that much DB. The flow of the information inside of the VD is not very clear
 
 ## 7.1 Data Sources
 Explain:
