@@ -75,6 +75,8 @@
   <img width="919" alt="Context Canvas" src="https://raw.githubusercontent.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/main/images/ConntextCanva.png" />
 </p>
 
+ Feedback: The enviromental conditions  are not well made, a short and clearly defined time gap is not an enviromental condition. The enviromental condition reflects where the user will need to use the app such as a basement, outside the university, etc.
+
 ---
 
 # 4. Personas
