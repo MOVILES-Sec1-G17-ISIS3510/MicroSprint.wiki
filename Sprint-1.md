@@ -385,26 +385,32 @@ selects a coach’s profile to view experience, prices and availability, chooses
 # 9. Quality Scenarios (QS)
 
 > Use book framework:
-> - Scenario Name
-> - Quality Attribute
-> - App Status & Context
-> - Change in Context
-> - System Reaction
+
+> - Scenario Name: 
+> - Quality Attribute: 
+> - App Status & Context: 
+> - Change in Context: 
+> - System Reaction: 
+
 
 ---
 
-## QS-01: [Scenario Name]
+## QS-01: Mass registration for tournament
 
-- Quality Attribute:
-- App Status & Context:
-- Change in Context:
-- System Reaction:
+- Quality Attribute: scalability
+- App Status & Context: a tournament registration is open, and the app is operating normally for multiple people.
+- Change in Context: 30 users attempt to register teams for the same tournament, almost in row and the tournument has 15 spots.
+- System Reaction: the system automatically handles the traffic spike by using a load balancer to distribute incoming requests across multiple application server instances.
 
 ---
 
-## QS-02: [Scenario Name]
+## QS-02: network instability on campus wifi
 
-...
+- Quality Attribute: availability
+- App Status & Context: a user is on campus with intermittent connectivity while joining a match invitation.
+- Change in Context: the network drops during the join/confirmation step.
+- System Reaction: the app temporarily saves the action instead of losing it. Once the connection is restored, the app automatically completes the request and updates the match status.
+
 
 ---
 
