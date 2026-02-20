@@ -362,9 +362,11 @@ Brief explanation of why each question is relevant for the business.
 
 ## FS-01: [Scenario Name]
 
-- User Action:
-- System Response:
-- Execution Context:
+- User Action: the user opens the app and selects the option “Find Match”, selects an availability (for example today 4pm–5pm), selects a location (for example “La Caneca”), chooses the sport (Football), selects the number of players needed and completes and sends the invitation.
+
+- System Response: the app creates a public match invitation, notifies students who follow football activities, displays the number of players who have joined and the remaining spots, allows students to join (if there are spots left). Once the required number of players is reached, the app confirms the match and locks additional registrations. Finally, sends confirmation and reminder notifications to all participants.
+
+- Execution Context: the user is on campus and wants to quickly gather people to play football without manually coordinating through messaging apps, the user has internet access and access to campus facilities. The goal is to efficiently organize a casual match with other interested students.
 
 ---
 
