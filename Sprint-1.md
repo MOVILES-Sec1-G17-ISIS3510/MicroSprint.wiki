@@ -71,17 +71,9 @@
 
 # 3. Context Canvas
 
-(Insert image or structured content based on MS3-O1 template)
-
-## 3.1 Users
-## 3.2 Stakeholders
-## 3.3 Environment
-## 3.4 Constraints
-## 3.5 Opportunities
-## 3.6 Risks
-## 3.7 Assumptions
-
-(Add all required sections from the official template)
+<p align="center">
+  <img width="919" alt="Context Canvas" src="https://raw.githubusercontent.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/main/images/ConntextCanva.png" />
+</p>
 
 ---
 
