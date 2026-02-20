@@ -11,48 +11,63 @@
 # 1. Problem Description and Proposed Solution
 
 ## 1.1 Selected Problem
-Describe clearly:
-- Who is affected
-- What is the problem
-- Why it is relevant
-- Current alternatives (if any)
+
+- **Who is affected:** University students (particularly at Universidad de los Andes) who want to practice sports on campus — including casual players, competitive athletes, student instructors, and event organizers.
+
+- **What is the problem:** Many university students struggle to find peers to play sports with on campus due to a lack of easy, centralized ways to connect with others who share their interests. Coordinating schedules, finding players on short notice, and organizing events are all done through fragmented, informal channels (WhatsApp groups, word-of-mouth, Instagram), leading to frustration, wasted time, and missed opportunities for physical activity and community building.
+
+- **Why it is relevant:** Physical activity, social connection, and mental well-being are essential for student life. The current friction discourages students from staying active, organizing events, or exploring less popular sports (e.g., table tennis). It also affects tournament management, coaching coordination, and overall student engagement with the university's sports infrastructure.
+
+- **Current alternatives (if any):** Students currently rely on WhatsApp group chats, Instagram DMs, word-of-mouth, Excel spreadsheets for event management, and manual Nequi/DaviPlata transfers for payments. These are fragmented, inefficient, and prone to information loss, last-minute cancellations, and coordination failures.
 
 ## 1.2 Proposed Solution
-Describe:
-- What the mobile application does
-- Main functionality
-- Target users
+
+- **What the mobile application does:** The app brings down barriers between students by connecting them through sports-focused dynamics that encourage community creation and help integrate students with their university's sports infrastructure.
+
+- **Main functionality:**
+  - **Clans (Sport Communities):** Students can create and join communities dedicated to specific sports or activities, with centralized communication feeds.
+  - **Matchmaking & Ranking:** A data-driven system that ranks students and matches them with peers of similar skill levels, reducing frustration from mismatched expectations.
+  - **Events & Challenges:** Students can discover, create, and join sport events and challenges published in the community feed, with participant confirmation and waitlists.
+  - **Coaching Marketplace:** Students can offer or request coaching services from high-ranking peers or affiliated instructors.
+  - **Smart Recommendations:** AI-powered suggestions for activities based on available time, location, user profile, and performance data.
+  - **Live Tournament Management:** Real-time brackets, automated notifications, and split-payment registration for team events.
+
+- **Target users:** University students — casual athletes, competitive players, student sports instructors, and event/tournament organizers.
 
 ## 1.3 Revenue Model
-Explain:
-- How will the solution generate revenue?
-- Subscription? Ads? Commission? Freemium? Licensing?
+
+- **Freemium model** with tiered access:
+  - *Free tier:* Basic community access, event discovery, match scheduling, and standard matchmaking.
+  - *Premium tier (subscription):* Advanced analytics and performance insights (AI-based technique analysis, personalized training feedback), priority matchmaking, unlimited challenge creation, and enhanced profile visibility.
+- **Commission-based coaching:** A small commission on coaching sessions booked through the platform.
+- **Sponsored events & ads:** University departments, sports brands, or local businesses can sponsor tournaments, challenges, or place targeted ads within the app's event feed.
 
 ## 1.4 Value Proposition
-Clearly explain:
-- What value does the solution provide?
-- Why is it better than existing alternatives?
-- Why would users adopt it?
+
+- **What value does the solution provide?** It eliminates the coordination chaos that currently prevents students from being active. By centralizing communication, matchmaking, event management, coaching, and payments into a single platform, the app transforms fragmented and frustrating sports coordination into a seamless, community-driven experience.
+
+- **Why is it better than existing alternatives?** Unlike WhatsApp groups (where messages get lost), Excel spreadsheets (offline, manual), or Instagram (limited reach), this app is purpose-built for campus sports. It offers real-time matchmaking by skill level, live tournament brackets, automated reminders, split payments, and AI-powered activity recommendations — none of which exist in any current alternative.
+
+- **Why would users adopt it?** Because it directly solves daily pain points validated through user research: last-minute cancellations, inability to find partners for niche sports, the captain's financial risk in team registration, time wasted coordinating across multiple chat channels, and the lack of objective feedback during training. It makes being active easy, social, and fun — exactly what students want but currently can't achieve.
 
 ---
 
 # 2. PAS (Problem Analysis Structure)
 
-> Include the required number according to team size.
-
-## PAS 1
-- Problem:
-- Affected Stakeholder:
-- Impact:
-- Evidence/Observation:
-
-## PAS 2
-...
-
-## PAS N
-...
-
----
+| Problem | Alternative | Solution |
+| :--- | :--- | :--- |
+| **P1: Communication Chaos** - Important class information gets lost in chaotic WhatsApp groups, and the instructor is overwhelmed by answering the same questions repeatedly via DMs. | **A1: Manual Chat Management** - Instructor creates separate WhatsApp groups for each class, pins messages, or answers students one-by-one in personal DMs. | **S1: Dedicated Clan Feeds** - A centralized communication channel within the app for sports communities (Clans) where announcements are pinned, schedules are clear, and Q&A is public, separating teaching from personal chats. |
+| **P2: Low Commitment & Coordination** - Instructor struggles to find reliable participants; students sign up but don't show up (high churn), and coordinating time slots across multiple individual schedules is a logistical nightmare. | **A2: Broadcasts & Spreadsheets** - Promoting classes on Instagram Stories (limited reach) and managing registrations/attendance manually in Excel/paper or simple broadcast lists. | **S2: Class Management & Matchmaking** - A feature to publish class slots where students sign up officially. The app handles reminders, tracks attendance, and allows the instructor to showcase their profile to a broader, interested audience. |
+| **P3: Tournament Result Chaos** - During tournaments, nobody knows exactly when the next match is or who is winning. Brackets are updated slowly, leading to forfeits (W.O.) because teams didn't know their playtime. | **A3: Spreadsheets & Whiteboard Photos** - Organizers manage brackets on Excel (offline) and send blurry photos of a whiteboard via WhatsApp. Players constantly text the organizer asking *"¿A qué hora jugamos?"*. | **S3: Live Brackets & Match Center** - Real-time digital brackets that update instantly after a match score is input. Teams receive automated notifications with their next opponent, field number, and time slot. |
+| **P4: The Captain's Financial Risk** - To register a team, one person (the captain) usually has to pay the full fee upfront and then chase teammates to get paid back, risking their own money if someone ghosts. | **A4: Nequi Screenshots & Notebooks** - The captain keeps a manual checklist in a notebook or phone notes, asking for Nequi screenshots one by one and constantly reminding debtors in private chats. | **S4: Split-Payment Registration** - The team registration is only "confirmed" once every member has paid their individual share directly through the app. The captain doesn't have to front the money for everyone. |
+| **P5: Exhausting Sport Event Organization** - Students that have the initiative to organize sport events like football matches tend to waste a lot of time and energy in coordinating schedules and checking availability with all the participants while being exposed to unexpected cancellations. | **A5: Manual Workarounds** - Texting via group chats; calling or texting participants; sending pools with possible schedules. | **S5: Centralized communities** - Sport events published in the app's sport communities that allow having a wider diffusion and quick participant confirmation with a waitlist in case of cancellations.|
+|**P6: Boring and Repetitive Workouts** -- Due to a lack of time or information it is difficult to design varied training sessions. This can lead to repetitive workouts that can cause mental boredom and elevate the risk of quitting due to a lack of motivation. | **A6: Personal Investigation** -- Students tend the spend a lot of time searching through social media and the internet for inspiration. This can be overwhelming and demands a lot of careful planning before even starting to exercise. |**S6: Recommended challenges** -- Students can select challenges proposed by the community or generated by AI. This helps finding different and structured practice proposals while also improving motivation by providing gamified benchmarks (e.g community rankings).|
+|**P7: Decreasing Motivation in Individual and Group Sports** --After initial enthusiasm, students often lose consistency in training or participation due to lack of visible progress, structured goals, or meaningful feedback. | **A7: Unorganized Progress Tracking** -- Students track progress mentally or through disconnected apps. There is no integrated system linking performance, social interaction and competition. |**S7: Smart Feedback & Community-Driven Competition** -- Students can get data-based sport recommendations that translate performance metrics into useful athletic feedback. At the same time, it connects students with new people of similar performance levels and enables friendly competition.|
+|**P8: Mismatched Expectations Due to Subjective Skill Descriptions** --In campus sports communities, students often describe their skill level or performance subjectively. This creates mismatched expectations when joining matches, training groups, or competitions, leading to frustration and reduced trust within the community. | **A8: Self Descriptions & Informal Validation** --Students typically describe their skill level subjectively (“advanced”, “intermediate”, “rookie”) or they rely on reputation and word-of-mouth within their social circles. |**S8: Fact-Based Sport Connections and Insights** --Performance data is collected from student's sport activities, allowing the construction of recommendations and insights based on objective metrics rather than subjective self-descriptions.|
+|**P9: Inefficient Use of Short Time Gaps for Physical Activity** --Students have free time between classes but waste it deciding what to do, checking availability, or doubting if the activity will be worth the time. As a result, they often remain inactive despite wanting to exercise. | **A9: Spontaneous and Unstructured Decisions** --Students improvise: they walk around campus, check if friends are free, go to the gym without a plan, or simply scroll on their phones while deciding. |**S9: Time-Adaptive Activity Recommendations** --The app suggests optimized activities (running session, quick football match, or calisthenics routine) based on available time, location, and user profile. It provides an immediate actionable plan, reducing decision time and increasing activity adoption.|
+|**P10: Lack of Objective Feedback During Independent Training** --Students practicing alone (running or calisthenics) do not know whether they are improving, training correctly, or risking injury due to poor technique or inappropriate intensity. | **A10: Self-Perception and Generic Online Content** --Students rely on how they “feel”, watch random tutorial videos, or imitate others without personalized evaluation. Feedback is delayed, subjective, or nonexistent. |**S10: AI-Based Performance and Technique Analysis** --The app analyzes biometric data (pace, heart rate) for runners and posture videos for calisthenics users to provide personalized feedback, repetition recommendations, and technique corrections based on actual performance data.|
+|**P11:**|**A11:**|**S11:**|
+|**P12:**|**A12:**|**S12:**|
 
 # 3. Context Canvas
 
