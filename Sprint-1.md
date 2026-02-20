@@ -38,7 +38,7 @@
 
 - **Freemium model** with tiered access:
   - *Free tier:* Basic community access, event discovery, match scheduling, and standard matchmaking.
-  - *Premium tier (subscription):* Advanced analytics and performance insights (AI-based technique analysis, personalized training feedback), priority matchmaking, unlimited challenge creation, and enhanced profile visibility.
+  - *Premium tier (subscription):* Advanced analytics and performance insights (AI-based technique analysis, personalized training feedback) on the app's main sports (i.e running, calisthenics and soccer), priority matchmaking, unlimited challenge creation, and enhanced profile visibility.
 - **Commission-based coaching:** A small commission on coaching sessions booked through the platform.
 - **Sponsored events & ads:** University departments, sports brands, or local businesses can sponsor tournaments, challenges, or place targeted ads within the app's event feed.
 
