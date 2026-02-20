@@ -372,8 +372,14 @@ Brief explanation of why each question is relevant for the business.
 
 ## FS-02: [Scenario Name]
 
-...
 
+- User Action: the user opens the app and navigates to the Coaching Marketplace section, filters coaches by sport (for example calisthenics) and rating,
+selects a coach’s profile to view experience, prices and availability, chooses an available time slot (for example friday 5pm–6pm) and confirms the booking request.
+
+
+- System Response: The app displays a list of available coaches based on the selected filters, shows detailed coach profile information (reviews, availability, prices, practice location and rating), reserves the selected time slot (after the user confirms the booking request), sends a booking confirmation to both (student and coach) and sends a reminder notification before the session.
+
+- Execution Context: the user wants to improve his performance and he doesn`t knows how. He is using a smartphone from home or from the university with stable internet access. 
 ---
 
 # 9. Quality Scenarios (QS)
