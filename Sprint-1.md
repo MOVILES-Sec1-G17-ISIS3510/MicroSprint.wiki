@@ -360,7 +360,7 @@ Brief explanation of why each question is relevant for the business.
 
 ---
 
-## FS-01: [Scenario Name]
+## FS-01: [Open football invitation]
 
 - User Action: the user opens the app and selects the option “Find Match”, selects an availability (for example today 4pm–5pm), selects a location (for example “La Caneca”), chooses the sport (Football), selects the number of players needed and completes and sends the invitation.
 
