@@ -221,53 +221,113 @@
 
 **Justification:**
 
+> **Feedback Q1:** The question is well formulated for Type 1 (telemetry) — it uses measurable attributes (daily count, unique users) and the answer is a concrete number per sport category. However, the justification is missing. You should explain why this telemetry data matters (e.g., monitoring platform health, identifying low-traffic sports, allocating server resources). Also, define what "interacting" means — does it include opening a sport page, joining a match, or just browsing?
+
 2. _(pending)_
+
+> **Suggested Q2:** What is the average API response time for each core endpoint (matchmaking, event feed, coaching search) during peak usage hours (12:00–14:00 and 18:00–20:00)?
+>
+> **Justification:** This is a Type 1 (telemetry) question because it monitors the internal performance of the app's backend infrastructure. The answer is a concrete time measurement (milliseconds) per endpoint and time window. This data is not shown directly to the user; it is used by the development team to detect performance bottlenecks, plan infrastructure scaling, and ensure a smooth user experience. If average response times exceed a defined threshold (e.g., 500ms), the team can prioritize optimization efforts for that endpoint.
 
 ## Type 2 Questions (4 Questions)
 3. What is the average time between consecutive coaching sessions?
 
 **Justification:** This question is classified as Type 2 (Direct user experience improvement) because it focuses on understanding the user's natural booking cycle to enhance engagement without being intrusive. By calculating the average time gap between sessions, the app can identify the precise moment a student is likely to need a follow-up. This insight allows the system to send personalized, timely push notifications.
 
+> **Feedback Q3:** Good Type 2 question. The answer (a time interval) is measurable and directly translates into a user-facing action (sending a reminder notification at the right moment). The justification clearly explains how the answer improves the user experience. Well structured.
+
 4. How many sport event recommendations are opened by the users weekly?
 
 **Justification:** This question is classified as Type 2 (Direct user experience improvement) because it focuses on how users interact with a specific feature of the app (event recommendations) and helps evaluate its effectiveness in engaging users. By measuring how often recommendations are opened, we can see if the feature is relevant and attractive and make improvements to enhance personalization, visibility, or content quality, improving the user experience.
+
+> **Feedback Q4:** This question could be better classified as **Type 3** (feature analysis) rather than Type 2. The justification itself says "make improvements to enhance personalization" and "see if the feature is relevant" — this is evaluating whether a feature works well, which is exactly what Type 3 is about. For Type 2, the answer should be presented **directly to the user** in the app (e.g., a recommendation). Here, the answer (a count) is used internally by the team to evaluate the recommendation engine, not shown to the user.
+>
+> **Suggested Q4:** For a given user near a specific campus zone, are there open sport events in the next 2 hours that match their preferred sport and skill level? If yes, then we can send a push notification recommending that event.
+>
+> **Justification:** This is a proper Type 2 question because the answer is presented **directly to the user** in the app as a personalized notification. The data sources are internal (user profile, event schedule, skill ranking) and contextual (location, time). The answer helps the user discover relevant nearby activities without manual searching, directly enhancing their daily experience. The yes/no format is valid here because it validates the hypothesis: "if conditions are met, send a recommendation."
 
 5. Which factors during a football match (number of participants, duration, location, or skill level) are associated with higher post-match satisfaction ratings?
 
 **Justification:** This question is classified as Type 2 because it focuses directly on improving the user experience rather than measuring technical performance or business growth. To answer it, the app would collect data such as match characteristics (number of participants, duration, location, skill level) and user satisfaction ratings after the match. By analyzing the relationship between these variables, the team can identify which conditions lead to better user experiences. The purpose of this question is not to create new features or predict long-term business metrics, but to refine how matches are organized and recommended in order to increase user satisfaction.
 
+> **Feedback Q5:** Careful with the subjective attribute "higher" — you should define a scale for satisfaction (e.g., 1–5 stars) so the analytics engine can measure it. Also, this question leans more toward **Type 3** than Type 2: the justification says "refine how matches are organized and recommended," which implies changing or updating a feature (matchmaking/recommendation logic), not presenting information directly to the user. For a proper Type 2, the answer should translate into something the user sees (e.g., "Based on your preferences, we recommend matches with 10 players").
+>
+> **Suggested Q5:** Based on a student's free time blocks today (from their synced academic schedule), which available sport sessions can the app recommend that fit within those gaps? The recommendation is shown directly to the user on their home screen.
+>
+> **Justification:** This is a proper Type 2 question because the output — a list of recommended sessions — is presented directly to the user inside the app. The data sources are internal (user schedule, event calendar, location) and the answer is concrete and actionable. It improves the daily user experience by reducing decision time and increasing activity adoption, which is the core purpose of Type 2 questions.
+
 6. How does user activity fluctuate throughout the academic semester phases?
 
 **Justification:** This question is classified as Type 2 (Direct user experience improvement) because it focuses on optimizing the scheduling of events to match the students' real-life availability. By analyzing activity trends across different moments of the academic calendar (e.g., midterms, finals, break weeks), the Sports Center Coordinator can identify "high-stress" and "valley" periods.
+
+> **Feedback Q6:** This question is **misclassified as Type 2**. The justification says the answer is used by a "Sports Center Coordinator" to plan events — this means the output is not presented directly to the user in the app. This is closer to **Type 4** (benefits from data), where internal stakeholders use aggregated data for strategic decisions. For it to be Type 2, the answer would need to be shown to the user (e.g., "Activity is low this week — here are events designed for exam season"). Also, define what "activity" means concretely (sessions joined, app opens, matches played).
+>
+> **Suggested Q6:** How many days have passed since a user last joined a sport session? If more than 5 days, then the app sends a personalized re-engagement notification with suggested upcoming events matching their sport preferences.
+>
+> **Justification:** This is a proper Type 2 question because the answer triggers a direct user-facing action — a push notification with curated content. The data source is internal (session logs, user profile). The threshold (5 days) eliminates subjectivity, and the yes/no format is valid because it validates the hypothesis: "If inactive for more than 5 days, send a re-engagement notification." This directly improves the user's daily experience by helping them stay active.
 
 ## Type 3 Questions (4 Questions)
 7. Which top missing functionalities or sports are users searching for the most?
 
 **Justification:** This question is classified as Type 3 (New or updated features) because it uses behavioral data to drive the product roadmap. Instead of guessing what to build next, the team analyzes the "search friction" — specifically terms that return zero results. This provides direct evidence of market demand within the student population.
 
+> **Feedback Q7:** The question has a logical issue: a user cannot search for a "missing functionality" — they search for a sport or feature they expect to exist. Rephrase to something like: *"Which search terms entered by users return zero results most frequently?"* This makes it measurable and avoids the subjective notion of "missing." The Type 3 classification is correct — zero-result searches inform which features or sports to add.
+>
+> **Suggested Q7:** Which search terms entered by users return zero results most frequently? The top 10 zero-result terms per month inform the product roadmap for adding new sports or features.
+>
+> **Justification:** This is a well-structured Type 3 question because the answer (a ranked list of search terms) is measurable, objective, and directly informs the decision to add new features or sports to the app. The data source is internal (search logs). The output is not shown to the user but is used by the product team to prioritize development, which is exactly the purpose of Type 3.
+
 8. Do users who receive performance-based recommendations (lineup suggestions, running pair suggestions, calisthenics feedback) participate in more sport activities than those who do not?
 
 **Justification:** This question is classified as Type 3 (New or updated features) because it evaluates the impact of a specific feature (performance-based recommendations). It helps determine whether this functionality increases participation in sports activities, providing evidence to decide whether the feature should be maintained, improved, scaled, or potentially redesigned based on its measurable effect on engagement.
+
+> **Feedback Q8:** Careful — this is a **yes/no question** and, per the guidelines, yes/no questions are only valid if they validate a hypothesis with context. You should either (a) provide the hypothesis context (e.g., "If yes, then we scale the recommendation engine to all sports"), or (b) rephrase it to avoid yes/no: *"How much does participation increase for users who receive performance-based recommendations compared to those who do not?"* This yields a measurable percentage/ratio instead of a binary answer. Also, "more" is a subjective attribute — define a threshold or metric.
+>
+> **Suggested Q8:** What is the percentage difference in weekly sport session participation between users who receive performance-based recommendations and users who do not? If the difference exceeds 15%, then the recommendation engine should be expanded to all sports.
+>
+> **Justification:** This is a proper Type 3 question because the answer (a percentage difference) is measurable and objective, and the hypothesis context is explicit: expand the feature if impact exceeds 15%. This eliminates the yes/no and subjectivity issues. The data source is internal (recommendation logs, participation records). The output informs whether to scale, maintain, or redesign the recommendation feature.
 
 9. Do users that can propose or participate in sport events and challenges of sports different from those included in the app (i.e., football, running, calisthenics) tend to use those features more?
 
 **Justification:** This question is classified as Type 3 because it evaluates the impact of a specific functionality (the ability to create or join events and challenges for non-core sports). It analyzes whether access to this feature influences engagement levels, helping determine if the feature adds value, should be expanded, refined, or deprioritized based on its measurable effect on usage.
 
+> **Feedback Q9:** Same issue as Q8 — this is essentially a **yes/no question** with the subjective attribute "more." Rephrase to make it measurable: *"What is the weekly event/challenge participation rate for non-core sports compared to core sports (football, running, calisthenics)?"* This gives a concrete ratio the analytics engine can compute, and directly informs whether to expand the non-core sport offering. The Type 3 classification is correct.
+>
+> **Suggested Q9:** What is the weekly event creation and participation rate for non-core sports (e.g., table tennis, volleyball, swimming) compared to core sports (football, running, calisthenics)? If non-core sports reach at least 20% of core sport engagement, then the team should invest in dedicated UI sections for those sports.
+>
+> **Justification:** This is a proper Type 3 question because the answer (a ratio/percentage) is concrete and measurable, and the hypothesis context defines a clear action threshold (20%). The data source is internal (event logs, participation records). The output directly informs whether to expand the app's sport offering and allocate design resources to non-core sports.
+
 10. _(pending)_
+
+> **Suggested Q10:** Which of the current core functionalities (Clan feed, matchmaking, event creation, coaching marketplace, challenges) has the lowest average weekly usage per active user? If any functionality falls below 1 interaction per week per user, the team should consider redesigning or removing it.
+>
+> **Justification:** This is a proper Type 3 question because it evaluates the adoption of existing features to decide whether to update, redesign, or remove them. The answer is a ranked list of features by average weekly usage — fully measurable and objective. The data source is internal (feature interaction logs). The explicit threshold (1 interaction/week/user) avoids subjectivity and provides a clear decision criterion.
 
 ## Type 4 Questions (2 Questions)
 11. How does app usage vary across the university faculties?
 
 **Justification:** This question can be classified as Type 4 (Benefits from data) because it goes beyond simply measuring usage and enables strategic decision making based on behavioral patterns across faculties. By analyzing how app usage varies, the university can identify participation gaps, detect inequities in engagement and uncover opportunities for targeted interventions, ensuring that sports initiatives are aligned with actual demand and institutional goals such as equity and student well-being.
 
+> **Feedback Q11:** Good Type 4 classification — the data benefits an external stakeholder (the university) for strategic decisions, not the end user directly. However, be more specific about what "usage" means (DAU, sessions joined, events created) so the analytics engine can measure it. Also, consider the **privacy implications** mentioned in the guidelines: segmenting usage by faculty could expose personal data about students' academic programs. Make sure this is covered in terms & conditions.
+
 12. _(pending)_
+
+> **Suggested Q12:** What are the most common sport activity patterns (sport type, time of day, group size) per faculty? This aggregated data can be shared with the university's wellness department to design targeted programs, or with sports equipment brands to offer faculty-specific promotions.
+>
+> **Justification:** This is a proper Type 4 question because the main beneficiary is not the end user but a third party — the university wellness department or commercial partners. The data source is internal (user activity logs, faculty metadata). The answer provides strategic insight for external stakeholders, and the team must ensure this is disclosed in the app's terms and conditions to comply with privacy guidelines.
 
 ## Type 5 Questions (2 Questions)
 13. How often do users who join a running session participate again within the same week?
 
 **Justification:** This question is classified as Type 5 because it combines multiple analytical dimensions. First, it requires telemetry data (Type 1), such as user IDs, timestamps of participation, and session records, in order to measure frequency and recurrence. Second, it relates to direct user experience improvement (Type 2), since recurring participation indicates that users found value and satisfaction in the running session. Finally, it provides strategic business insight (Type 4), as repeated participation is directly linked to user retention and long-term engagement, which are essential for the sustainability of the app.
 
+> **Feedback Q13:** Good Type 5 question — the justification correctly explains how it combines Type 1 (telemetry), Type 2 (UX improvement), and Type 4 (retention insight). The question is measurable (frequency count within a time window). However, the Type 2 component is weak: how exactly would the answer be presented **to the user** in the app? You should clarify this — e.g., "If a user hasn't returned within 3 days, send a reminder with suggested sessions." Without that, it's more Type 1 + Type 4 than a true Type 5.
+
 14. _(pending)_
+
+> **Suggested Q14:** For users who participate in coaching sessions, what is the average performance improvement (measured as rank change) after 4 sessions, and does this improvement correlate with higher retention (continued app usage 30 days later)?
+>
+> **Justification:** This is a proper Type 5 question because it spans multiple types: Type 1 (telemetry — tracking rank changes and session counts), Type 2 (user experience — if coaching improves performance, the app can show users a "progress report" after every 4 sessions), Type 3 (feature evaluation — the answer informs whether coaching is effective enough to maintain or expand), and Type 4 (business insight — retention data can be shared with coaching partners to demonstrate value). The data sources are internal (coaching logs, rank history, retention metrics). The answer is fully measurable (rank delta, retention percentage) with no subjective attributes.
 
 
 >Feedback: Some of the business questions are not well structured, for example "Which top missing functionalities or sports are users searching for the most?" on this question how can an user know what functionality is missing. There are other questions that do not correspond to the correct type, for example "How does user activity fluctuate throughout the academic semester phases?" that question is classified as type 2 but how would a notification work in this scenario. There are other questions that are missing the justification and the format of the answer is not the same for all the business questions. Everything in the wiki must be in english. While AI can be used to improve grammar and writing quality, the answers should be properly refined. Please avoid copy-pasting and make sure to adapt the content to your own analysis.
