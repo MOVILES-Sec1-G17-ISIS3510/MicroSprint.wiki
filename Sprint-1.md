@@ -369,9 +369,9 @@ By understanding these variations, the university can adapt its engagement strat
 How do user participation and app engagement levels fluctuate across the different phases of the academic semester?
 
 **Justification:**  
-
 This question is classified as Type 5 because it connects behavioral trends with the institutional timeline. Rather than simply tracking activity levels, it reveals how academic pressure and semester structure influence sports participation patterns.
 By identifying peaks and drops in engagement, the university can strategically adjust event scheduling, promotional campaigns, and resource allocation. This ensures that sports initiatives remain aligned with students’ real availability and stress cycles, strengthening institutional planning and student wellness outcomes.
+
 ---
 
 # 7. VD Map
