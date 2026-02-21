@@ -242,41 +242,48 @@ A *"registration"* is defined as the successful completion of an enrollment flow
 Tracking this daily allows the development team to ensure the registration API is functioning correctly. A sudden drop in these counts would serve as an immediate alert of potential backend failures or friction in the enrollment process.
 
 ## Type 2 Questions (4 Questions)
-3. What is the average time between consecutive coaching sessions?
 
-**Justification:** This question is classified as Type 2 (Direct user experience improvement) because it focuses on understanding the user's natural booking cycle to enhance engagement without being intrusive. By calculating the average time gap between sessions, the app can identify the precise moment a student is likely to need a follow-up. This insight allows the system to send personalized, timely push notifications.
+### 1. Core Sport Preference Identification  
+**Question:** What is the most frequently scheduled sport by the user in their training and coaching history?
 
-> **Feedback Q3:** Good Type 2 question. The answer (a time interval) is measurable and directly translates into a user-facing action (sending a reminder notification at the right moment). The justification clearly explains how the answer improves the user experience. Well structured.
+**Justification:**
 
-4. How many sport event recommendations are opened by the users weekly?
+This question identifies the primary discipline of each student by analyzing historical activity logs. By understanding which sport dominates their schedule, the system can prioritize content related to that discipline in the primary feed.
 
-**Justification:** This question is classified as Type 2 (Direct user experience improvement) because it focuses on how users interact with a specific feature of the app (event recommendations) and helps evaluate its effectiveness in engaging users. By measuring how often recommendations are opened, we can see if the feature is relevant and attractive and make improvements to enhance personalization, visibility, or content quality, improving the user experience.
+This enhances the user experience by reducing visual noise and presenting opportunities that have a higher probability of conversion based on the user's established habits.
 
-> **Feedback Q4:** This question could be better classified as **Type 3** (feature analysis) rather than Type 2. The justification itself says "make improvements to enhance personalization" and "see if the feature is relevant" — this is evaluating whether a feature works well, which is exactly what Type 3 is about. For Type 2, the answer should be presented **directly to the user** in the app (e.g., a recommendation). Here, the answer (a count) is used internally by the team to evaluate the recommendation engine, not shown to the user.
->
-> **Suggested Q4:** For a given user near a specific campus zone, are there open sport events in the next 2 hours that match their preferred sport and skill level? If yes, then we can send a push notification recommending that event.
->
-> **Justification:** This is a proper Type 2 question because the answer is presented **directly to the user** in the app as a personalized notification. The data sources are internal (user profile, event schedule, skill ranking) and contextual (location, time). The answer helps the user discover relevant nearby activities without manual searching, directly enhancing their daily experience. The yes/no format is valid here because it validates the hypothesis: "if conditions are met, send a recommendation."
+---
 
-5. Which factors during a football match (number of participants, duration, location, or skill level) are associated with higher post-match satisfaction ratings?
+### 2. Notification Conversion Efficiency  
+**Question:** What is the conversion percentage of automated notifications into effective tournament registrations?
 
-**Justification:** This question is classified as Type 2 because it focuses directly on improving the user experience rather than measuring technical performance or business growth. To answer it, the app would collect data such as match characteristics (number of participants, duration, location, skill level) and user satisfaction ratings after the match. By analyzing the relationship between these variables, the team can identify which conditions lead to better user experiences. The purpose of this question is not to create new features or predict long-term business metrics, but to refine how matches are organized and recommended in order to increase user satisfaction.
+**Justification:**
 
-> **Feedback Q5:** Careful with the subjective attribute "higher" — you should define a scale for satisfaction (e.g., 1–5 stars) so the analytics engine can measure it. Also, this question leans more toward **Type 3** than Type 2: the justification says "refine how matches are organized and recommended," which implies changing or updating a feature (matchmaking/recommendation logic), not presenting information directly to the user. For a proper Type 2, the answer should translate into something the user sees (e.g., "Based on your preferences, we recommend matches with 10 players").
->
-> **Suggested Q5:** Based on a student's free time blocks today (from their synced academic schedule), which available sport sessions can the app recommend that fit within those gaps? The recommendation is shown directly to the user on their home screen.
->
-> **Justification:** This is a proper Type 2 question because the output — a list of recommended sessions — is presented directly to the user inside the app. The data sources are internal (user schedule, event calendar, location) and the answer is concrete and actionable. It improves the daily user experience by reducing decision time and increasing activity adoption, which is the core purpose of Type 2 questions.
+This question measures the success rate of the recommendation engine by identifying the proportion of sent alerts that successfully resulted in a user registering for a tournament.
 
-6. How does user activity fluctuate throughout the academic semester phases?
+This data helps the development team determine the overall impact of automated nudges on user commitment and allows for the optimization of notification triggers to improve platform engagement.
 
-**Justification:** This question is classified as Type 2 (Direct user experience improvement) because it focuses on optimizing the scheduling of events to match the students' real-life availability. By analyzing activity trends across different moments of the academic calendar (e.g., midterms, finals, break weeks), the Sports Center Coordinator can identify "high-stress" and "valley" periods.
+---
 
-> **Feedback Q6:** This question is **misclassified as Type 2**. The justification says the answer is used by a "Sports Center Coordinator" to plan events — this means the output is not presented directly to the user in the app. This is closer to **Type 4** (benefits from data), where internal stakeholders use aggregated data for strategic decisions. For it to be Type 2, the answer would need to be shown to the user (e.g., "Activity is low this week — here are events designed for exam season"). Also, define what "activity" means concretely (sessions joined, app opens, matches played).
->
-> **Suggested Q6:** How many days have passed since a user last joined a sport session? If more than 5 days, then the app sends a personalized re-engagement notification with suggested upcoming events matching their sport preferences.
->
-> **Justification:** This is a proper Type 2 question because the answer triggers a direct user-facing action — a push notification with curated content. The data source is internal (session logs, user profile). The threshold (5 days) eliminates subjectivity, and the yes/no format is valid because it validates the hypothesis: "If inactive for more than 5 days, send a re-engagement notification." This directly improves the user's daily experience by helping them stay active.
+### 3. Coaching Recency and Tournament Readiness  
+**Question:** How much time has elapsed since the last coaching or tutoring session for users with an upcoming tournament or challenge?
+
+**Justification:**
+
+This question assesses a user's technical preparation levels before an active competition. If the system detects a significant time gap between the user's last training session and an upcoming high-stakes event, it identifies a *"readiness gap."*
+
+This allows the platform to proactively suggest coaching services, improving the student's competitive performance while increasing the utilization of the university's coaching resources.
+
+---
+
+### 4. Tournament Capacity and Interaction Alignment  
+**Question:** What is the available capacity of upcoming tournaments within the sports categories with which the user has the highest interaction frequency?
+
+**Justification:**
+
+This question cross-references user interest with real-time event availability to prevent exclusion due to full occupancy. By monitoring the categories the user visits most frequently, the system checks the registration limits of related upcoming events.
+
+This data is used to trigger urgency-based notifications only for users who have shown genuine intent, optimizing registration rates without overwhelming the entire user base with irrelevant alerts.
 
 ## Type 3 Questions (4 Questions)
 7. Which top missing functionalities or sports are users searching for the most?
