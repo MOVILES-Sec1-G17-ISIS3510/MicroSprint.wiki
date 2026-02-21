@@ -384,13 +384,79 @@ By identifying peaks and drops in engagement, the university can strategically a
 [View full resolution image](https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/vdmapfinal.jpg)
 
 ## 7.1 Data Sources
-Explain:
-- Which data comes from the app
-- Which data is public
-- How data is collected
+
+
+### 1. Which Data Comes from the App
+
+The following data is generated directly from user interaction within the application:
+
+- **Users DB**
+  - User profiles (faculty, program, semester, role)
+  - Account creation date
+  - Authentication and activity status
+
+- **Interaction / Logs DB**
+  - Page views (sport categories, event details)
+  - Search queries
+  - Clicks on notifications
+  - Feature usage events
+  - Session timestamps
+
+- **Activity / Events DB**
+  - Event registrations
+  - Training bookings
+  - Challenge creation
+  - Participation history
+
+- **Feedback / Ratings DB**
+  - Event ratings
+  - Coaching feedback
+  - User-generated reviews
+
+- **Tournaments DB**
+  - Tournament registrations via the app
+  - Participant counts
+  - Event status updates
+
+This data directly supports telemetry questions (Type 1–3) and contextual/strategic questions (Type 4–5).
+
+---
+
+### 2. Which Data Is Public
+
+Public or institutionally available data includes:
+
+- Academic calendar (start of semester, midterms, finals, breaks)
+- Official university tournament schedules
+- Faculty structure and enrollment numbers
+- Minimum participant requirements per tournament
+- Facility availability schedules
+
+This data is used to contextualize engagement patterns and answer Type 5 questions related to semester phases and institutional planning.
+
+---
+
+### 3. How Data Is Collected
+
+Data is collected through the following mechanisms:
+
+- **Event-driven telemetry logging**  
+  Every relevant user interaction (click, search, registration, notification open) generates a structured log entry stored in the Interaction/Logs DB.
+
+- **Transactional records**  
+  When a user completes a registration or booking, a persistent record is created in the corresponding database (Activity/Events or Tournaments DB).
+
+- **User input forms**  
+  Ratings, feedback, and event creation data are collected via structured forms inside the app.
+
+- **System integrations**  
+  Academic calendar and institutional data are imported from official university sources to align behavioral data with semester phases.
+
+All data collection follows a structured event schema to ensure consistency, traceability, and support for analytics and decision-making.
 
 ## 7.2 Justification of Questions
-Brief explanation of why each question is relevant for the business.
+
+We explain this point in each bussines question, section 6
 
 ---
 
