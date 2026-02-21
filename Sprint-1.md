@@ -538,6 +538,56 @@ selects a coach’s profile to view experience, prices and availability, chooses
 
 - Execution Context: The tournament is happening on campus on a Saturday. Sofia is managing the event from her iPhone while walking between courts. Daniel is sitting nearby, relying entirely on the app instead of asking the organizer when he plays next. This scenario directly addresses the bracket chaos described in PAS P3 where teams previously missed matches because bracket updates arrived as blurry whiteboard photos on WhatsApp.
 
+---
+
+## FS-08: Receiving AI-Based Performance Feedback After a Run
+
+- User Action: Julian finishes a 5 km running session tracked by the app. Once the run is complete, he taps "View Summary" to access his performance report. He scrolls through the data and opens the AI feedback section to read personalized training recommendations.
+
+- System Response: The app displays a detailed summary including distance, average pace, elevation, heart rate zones, and splits per kilometer. The AI engine compares the current session against Julian's historical data and generates feedback such as "Your pace dropped 15% in the last kilometer — consider interval training to improve endurance." It also suggests a recommended next session (e.g., a recovery run or a tempo workout) and updates Julian's progress chart on his profile.
+
+- Execution Context: Julian has just finished running on the campus track and is cooling down while checking his phone. He wants objective feedback on whether he is improving, which addresses the lack of personalized training analysis described in PAS P10. The AI feedback replaces the guesswork of self-perceived performance with data-driven insights.
+
+---
+
+## FS-09: Publishing an Announcement in a Clan Feed
+
+- User Action: Daniel (the student instructor persona) opens the running community (Clan) he manages within the app. He navigates to the Clan feed and taps "New Announcement". He writes a message about a schedule change for the weekly training session, attaches the updated time and location, marks the post as "pinned", and publishes it.
+
+- System Response: The app posts the announcement at the top of the Clan feed with a pinned badge so it remains visible above regular posts. All members of the Clan receive a push notification with a preview of the announcement. The app also logs the announcement in the Clan's history section so that new members or students who missed the notification can find it later. Members can react or ask questions directly on the post thread.
+
+- Execution Context: Daniel is at home on a weekday night preparing for the next day's session. He needs to inform 25 members about a last-minute venue change without sending individual WhatsApp messages. This scenario addresses PAS P1 where important class information gets lost in chaotic chat groups.
+
+---
+
+## FS-10: Viewing Personal Profile and Ranking
+
+- User Action: Julian opens his profile page within the app. He scrolls through his sports statistics, checks his ranking position in the running and soccer communities, and taps on his match history to review past results. He also views the badges he has earned from completed challenges.
+
+- System Response: The app displays Julian's profile card with his photo, university, joined communities, and sport preferences. Below the card, the system shows sport-specific statistics: total matches played, win rate, average pace (for running), and challenges completed. Each community the user belongs to shows their current ranking position (e.g., "#12 in Running Clan — Top 20%"). The match history is presented as a chronological list with scores, opponents, and dates. Earned badges from challenges are displayed in a visual grid.
+
+- Execution Context: Julian is curious about how he compares to other students in his communities. He wants to see objective data rather than relying on subjective self-assessment, which is the core problem described in PAS P8. The profile provides fact-based sport insights that replace informal reputation.
+
+---
+
+## FS-11: Browsing and Verifying a Coach's Credibility
+
+- User Action: Julian is looking for a calisthenics coach but is unsure whom to trust. He opens the Coaching Marketplace, browses available coaches, and selects one whose description catches his attention. On the coach's profile, he reviews the performance metrics, verified credentials, student reviews, session count, and the coach's own ranking in the calisthenics community.
+
+- System Response: The app displays the coach's profile with algorithmically generated credibility indicators: win/loss ratios from tournaments, community ranking, total sessions delivered, and an average rating from past students. A "Verified Athlete" badge is shown if the coach's performance data meets the platform's threshold. Julian can read individual student reviews sorted by recency or rating. He can also see a comparison widget showing how this coach ranks relative to other coaches in the same sport and price range.
+
+- Execution Context: Julian does not want to waste money on an instructor who might not match his technical needs — a frustration he has experienced before as described in PAS P11 and P12. The algorithmic credibility system removes the guesswork from coaching selection by converting raw performance data into transparent quality signals.
+
+---
+
+## FS-12: Handling a Match Cancellation with Waitlist
+
+- User Action: Julian has organized a 5v5 soccer match for Saturday afternoon through the app, and all 10 spots are filled. On Friday evening, two players cancel their participation through the app by tapping "Leave Match" on the event card.
+
+- System Response: The system immediately opens the two vacated spots and notifies the students on the event's waitlist in order of sign-up. Each waitlisted student receives a push notification with a 30-minute window to accept the spot. If a waitlisted student accepts, they are automatically added to the roster and receive the match details (time, location, team assignment). If the acceptance window expires without a response, the next person on the waitlist is notified. Julian (the organizer) receives real-time updates showing who dropped out and who replaced them, so he always knows the final roster without manually chasing substitutes.
+
+- Execution Context: Julian is at home when he receives the cancellation notifications. In the past, last-minute cancellations meant scrambling through WhatsApp groups to find replacements — one of his main frustrations described in persona profile and PAS P5. The automated waitlist system handles the replacement process without any manual intervention from the organizer.
+
 # 9. Quality Scenarios (QS)
 
 > Use book framework:
@@ -625,5 +675,32 @@ selects a coach’s profile to view experience, prices and availability, chooses
 - App Status & Context: Daniel is browsing the Coaching Marketplace from campus using the university's Wi-Fi network. The marketplace contains over 50 registered coaches across multiple sports. The database query joins coach profiles, ratings, availability slots, and sport categories.
 - Change in Context: Daniel applies three simultaneous filters (sport: calisthenics, rating ≥ 4.0, available this week) and the backend must execute a complex filtered query against the full coach dataset while the campus network introduces 200 ms of additional round-trip latency.
 - System Reaction: The app displays a shimmer skeleton of coach cards within 300 ms of the filter action so the interface never appears frozen. The backend resolves the filtered query using indexed fields and returns a paginated first batch (10 results) within 1 second. As Daniel scrolls, additional pages are fetched lazily in the background. If the response exceeds 3 seconds due to network degradation, the app shows a cached version of the last successful results with a discrete "Results may be outdated" badge and retries the query silently.
+
+---
+
+## QS-10: Concurrent Split-Payment Race Condition
+
+- Quality Attribute: Resilience, data consistency.
+- App Status & Context: A team of five players is registering for a tournament using the split-payment feature. Four members have already completed their individual payments, and the fifth payment is being processed.
+- Change in Context: The fifth player's payment confirmation and a simultaneous tournament-capacity update arrive at the backend at the same time. The tournament has exactly one spot left, and another team's final payment is also completing concurrently.
+- System Reaction: The backend uses a transactional lock on the tournament's remaining capacity before confirming any team registration. The first team whose final payment clears the lock gets the spot and receives a confirmation. The second team's transaction is gracefully rolled back: all five members receive a refund notification, and the team is placed on the tournament waitlist with priority. No money is lost and no double-booking occurs.
+
+---
+
+## QS-11: Data Usage Optimization on Mobile Network
+
+- Quality Attribute: Performance, usability.
+- App Status & Context: A student is browsing community feeds and challenge videos while commuting on the bus using a limited mobile data plan (no Wi-Fi). The feed contains a mix of text posts, images, and embedded workout videos.
+- Change in Context: The app detects that the device is connected to a cellular network instead of Wi-Fi, and the user's data consumption is increasing as they scroll through media-heavy content.
+- System Reaction: The app automatically activates its data-saver mode: images are loaded at reduced resolution with a "Tap to load full quality" option, videos display a thumbnail with a play button instead of auto-playing, and background sync tasks (such as telemetry uploads and cache pre-fetching) are deferred until the device reconnects to Wi-Fi. A small indicator in the status bar shows "Data Saver ON". The user can override this behavior in settings if they prefer full-quality loading.
+
+---
+
+## QS-12: Real-Time Notification Delivery Under High Event Load
+
+- Quality Attribute: Availability, scalability.
+- App Status & Context: It is the first day of a major university sports week. Sofia has published eight tournaments simultaneously, and Daniel has announced three coaching sessions. Over 200 students are active on the app within a 30-minute window.
+- Change in Context: The system must deliver push notifications for tournament openings, match reminders, coaching confirmations, and community announcements to hundreds of devices simultaneously, creating a burst of outbound notification traffic that exceeds typical daily volume by 10x.
+- System Reaction: The notification service uses a message queue to buffer outbound notifications and processes them in prioritized batches: time-sensitive alerts (match starting in 10 minutes, payment confirmations) are dispatched first, while informational notifications (new community post, challenge trending) are delivered in a secondary wave. All notifications are delivered within 30 seconds of their trigger event. If the push notification provider reports delivery failures for specific devices, the system falls back to in-app notification badges so no user misses critical updates.
 
 ---
