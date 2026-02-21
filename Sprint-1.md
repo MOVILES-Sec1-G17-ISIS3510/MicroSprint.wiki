@@ -213,17 +213,33 @@
 # 6. Business Questions (14 Total)
 
 ## Type 1 Questions (2 Questions)
-1. **Daily Active Users (DAU) by Sport:** What is the daily count of unique users interacting with each specific sport category (Soccer, Running, etc.)?
+
+### 1. Daily Active Users (DAU) by Sport  
+**Question:** What is the daily count of unique users interacting with each specific sport category (Soccer, Running, etc.)?
 
 **Justification:**
 
-> **Feedback Q1:** The question is well formulated for Type 1 (telemetry) — it uses measurable attributes (daily count, unique users) and the answer is a concrete number per sport category. However, the justification is missing. You should explain why this telemetry data matters (e.g., monitoring platform health, identifying low-traffic sports, allocating server resources). Also, define what "interacting" means — does it include opening a sport page, joining a match, or just browsing?
+This question provides fundamental telemetry to monitor the health and reach of the platform across different disciplines. By identifying the volume of unique users per sport, the team can detect low-traffic categories that may require UI/UX adjustments or marketing boosts. 
 
-2. _(pending)_
+In this context, *"interacting"* is defined as any telemetry event where a user:
+- Views a sport-specific landing page  
+- Opens event details  
+- Initiates a search filter for that specific category  
 
-> **Suggested Q2:** What is the average API response time for each core endpoint (matchmaking, event feed, coaching search) during peak usage hours (12:00–14:00 and 18:00–20:00)?
->
-> **Justification:** This is a Type 1 (telemetry) question because it monitors the internal performance of the app's backend infrastructure. The answer is a concrete time measurement (milliseconds) per endpoint and time window. This data is not shown directly to the user; it is used by the development team to detect performance bottlenecks, plan infrastructure scaling, and ensure a smooth user experience. If average response times exceed a defined threshold (e.g., 500ms), the team can prioritize optimization efforts for that endpoint.
+This data ensures that server resources are allocated efficiently to the most demanded sports modules.
+
+---
+
+### 2. Daily Event Registration Volume  
+**Question:** What is the daily count of successful event registrations across all sport categories?
+
+**Justification:**
+
+This is a core Type 1 telemetry question focused on system throughput and feature adoption. It monitors the total *"success"* signals from the enrollment microservice. 
+
+A *"registration"* is defined as the successful completion of an enrollment flow for a tournament or challenge, resulting in a new record in the database.
+
+Tracking this daily allows the development team to ensure the registration API is functioning correctly. A sudden drop in these counts would serve as an immediate alert of potential backend failures or friction in the enrollment process.
 
 ## Type 2 Questions (4 Questions)
 3. What is the average time between consecutive coaching sessions?
