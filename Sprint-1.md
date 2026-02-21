@@ -376,12 +376,12 @@ By identifying peaks and drops in engagement, the university can strategically a
 
 # 7. VD Map
 
-<p align="center">
-<img width="2190" height="1531" alt="image" src="https://github.com/user-attachments/assets/4c27c6b7-b6cc-4b22-bccf-6c12559569f0" />
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4c27c6b7-b6cc-4b22-bccf-6c12559569f0" width="100%">
 </p>
 
->Feedback: It is not necessary to have that much DB. The flow of the information inside of the VD is not very clear
+[View full resolution image](https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/vdmapfinal.jpg)
 
 ## 7.1 Data Sources
 Explain:
