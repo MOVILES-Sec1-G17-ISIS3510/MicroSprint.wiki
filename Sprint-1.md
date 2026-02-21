@@ -286,42 +286,47 @@ This question cross-references user interest with real-time event availability t
 This data is used to trigger urgency-based notifications only for users who have shown genuine intent, optimizing registration rates without overwhelming the entire user base with irrelevant alerts.
 
 ## Type 3 Questions (4 Questions)
-7. Which top missing functionalities or sports are users searching for the most?
+## Type 3 Questions (4 Questions)
 
-**Justification:** This question is classified as Type 3 (New or updated features) because it uses behavioral data to drive the product roadmap. Instead of guessing what to build next, the team analyzes the "search friction" — specifically terms that return zero results. This provides direct evidence of market demand within the student population.
+### 1. Search Demand Identification  
+**Question:** Which sports are users searching for the most within the application?
 
-> **Feedback Q7:** The question has a logical issue: a user cannot search for a "missing functionality" — they search for a sport or feature they expect to exist. Rephrase to something like: *"Which search terms entered by users return zero results most frequently?"* This makes it measurable and avoids the subjective notion of "missing." The Type 3 classification is correct — zero-result searches inform which features or sports to add.
->
-> **Suggested Q7:** Which search terms entered by users return zero results most frequently? The top 10 zero-result terms per month inform the product roadmap for adding new sports or features.
->
-> **Justification:** This is a well-structured Type 3 question because the answer (a ranked list of search terms) is measurable, objective, and directly informs the decision to add new features or sports to the app. The data source is internal (search logs). The output is not shown to the user but is used by the product team to prioritize development, which is exactly the purpose of Type 3.
+**Justification:**
 
-8. Do users who receive performance-based recommendations (lineup suggestions, running pair suggestions, calisthenics feedback) participate in more sport activities than those who do not?
+This question is essential for content management and feature expansion. By identifying high-volume search terms that do not currently have a corresponding event or category, the team can decide to add new sports features.
 
-**Justification:** This question is classified as Type 3 (New or updated features) because it evaluates the impact of a specific feature (performance-based recommendations). It helps determine whether this functionality increases participation in sports activities, providing evidence to decide whether the feature should be maintained, improved, scaled, or potentially redesigned based on its measurable effect on engagement.
+Conversely, if certain sports have zero search volume, it provides a data-driven justification to delete those categories to simplify the interface and reduce clutter.
 
-> **Feedback Q8:** Careful — this is a **yes/no question** and, per the guidelines, yes/no questions are only valid if they validate a hypothesis with context. You should either (a) provide the hypothesis context (e.g., "If yes, then we scale the recommendation engine to all sports"), or (b) rephrase it to avoid yes/no: *"How much does participation increase for users who receive performance-based recommendations compared to those who do not?"* This yields a measurable percentage/ratio instead of a binary answer. Also, "more" is a subjective attribute — define a threshold or metric.
->
-> **Suggested Q8:** What is the percentage difference in weekly sport session participation between users who receive performance-based recommendations and users who do not? If the difference exceeds 15%, then the recommendation engine should be expanded to all sports.
->
-> **Justification:** This is a proper Type 3 question because the answer (a percentage difference) is measurable and objective, and the hypothesis context is explicit: expand the feature if impact exceeds 15%. This eliminates the yes/no and subjectivity issues. The data source is internal (recommendation logs, participation records). The output informs whether to scale, maintain, or redesign the recommendation feature.
+---
 
-9. Do users that can propose or participate in sport events and challenges of sports different from those included in the app (i.e., football, running, calisthenics) tend to use those features more?
+### 2. Notification Feature Effectiveness  
+**Question:** What is the conversion percentage of automated notifications into effective tournament registrations?
 
-**Justification:** This question is classified as Type 3 because it evaluates the impact of a specific functionality (the ability to create or join events and challenges for non-core sports). It analyzes whether access to this feature influences engagement levels, helping determine if the feature adds value, should be expanded, refined, or deprioritized based on its measurable effect on usage.
+**Justification:**
 
-> **Feedback Q9:** Same issue as Q8 — this is essentially a **yes/no question** with the subjective attribute "more." Rephrase to make it measurable: *"What is the weekly event/challenge participation rate for non-core sports compared to core sports (football, running, calisthenics)?"* This gives a concrete ratio the analytics engine can compute, and directly informs whether to expand the non-core sport offering. The Type 3 classification is correct.
->
-> **Suggested Q9:** What is the weekly event creation and participation rate for non-core sports (e.g., table tennis, volleyball, swimming) compared to core sports (football, running, calisthenics)? If non-core sports reach at least 20% of core sport engagement, then the team should invest in dedicated UI sections for those sports.
->
-> **Justification:** This is a proper Type 3 question because the answer (a ratio/percentage) is concrete and measurable, and the hypothesis context defines a clear action threshold (20%). The data source is internal (event logs, participation records). The output directly informs whether to expand the app's sport offering and allocate design resources to non-core sports.
+This question evaluates the performance of the automated notification feature. A low conversion rate indicates that the feature might be intrusive or irrelevant, suggesting it should be edited (refined logic) or removed to avoid user churn.
 
-10. _(pending)_
+A high rate justifies adding more complexity to the recommendation engine to further boost participation.
 
-> **Suggested Q10:** Which of the current core functionalities (Clan feed, matchmaking, event creation, coaching marketplace, challenges) has the lowest average weekly usage per active user? If any functionality falls below 1 interaction per week per user, the team should consider redesigning or removing it.
->
-> **Justification:** This is a proper Type 3 question because it evaluates the adoption of existing features to decide whether to update, redesign, or remove them. The answer is a ranked list of features by average weekly usage — fully measurable and objective. The data source is internal (feature interaction logs). The explicit threshold (1 interaction/week/user) avoids subjectivity and provides a clear decision criterion.
+---
 
+### 3. Low-Engagement Category Audit  
+**Question:** Which non-core sports categories show the lowest frequency of user participation and event creation?
+
+**Justification:**
+
+This question identifies underperforming features or "dead weight" within the app's offerings. By pinpointing categories with minimal user-generated content and participation, the administration can decide to remove these features to reduce maintenance costs and improve the user experience, or edit them through targeted promotional campaigns to revive student interest.
+
+---
+
+### 4. User-Created Event Viability  
+**Question:** What percentage of user-created challenges fail to reach the minimum number of participants required to start?
+
+**Justification:**
+
+This question evaluates the quality and viability of user-generated content. A high failure rate indicates that the "free creation" feature is generating "junk" data that clutters the catalog with empty events.
+
+This data is used to decide whether to add restrictions—such as requiring a minimum user rank to create events—or edit the feature by providing templates to ensure higher event attractiveness and success.
 ## Type 4 Questions (2 Questions)
 11. How does app usage vary across the university faculties?
 
