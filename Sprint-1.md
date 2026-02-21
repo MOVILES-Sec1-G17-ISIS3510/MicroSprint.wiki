@@ -372,7 +372,7 @@ Brief explanation of why each question is relevant for the business.
 
 ---
 
-## FS-01: [Open football invitation]
+## FS-01: Open football invitation
 
 - User Action: the user opens the app and selects the option “Find Match”, selects an availability (for example today 4pm–5pm), selects a location (for example “La Caneca”), chooses the sport (Football), selects the number of players needed and completes and sends the invitation.
 
@@ -382,7 +382,7 @@ Brief explanation of why each question is relevant for the business.
 
 ---
 
-## FS-02: [Scenario Name]
+## FS-02: Booking a Coaching Service
 
 
 - User Action: the user opens the app and navigates to the Coaching Marketplace section, filters coaches by sport (for example calisthenics) and rating,
@@ -392,7 +392,26 @@ selects a coach’s profile to view experience, prices and availability, chooses
 - System Response: The app displays a list of available coaches based on the selected filters, shows detailed coach profile information (reviews, availability, prices, practice location and rating), reserves the selected time slot (after the user confirms the booking request), sends a booking confirmation to both (student and coach) and sends a reminder notification before the session.
 
 - Execution Context: the user wants to improve his performance and he doesn`t knows how. He is using a smartphone from home or from the university with stable internet access. 
+
 ---
+
+## FS-03: Joining a community
+
+- User Action: The user searches for a community using keywords of their interest. They see a filtered selection of communities and view the details of each one before joining. After joining the community, the user can scroll through all the announcements, active tournaments, and shared challenges within that community.
+
+- System Response: The system filters the search results in the communities section using the keywords typed by the user. Each community detail includes a description, the number of active members, the number of tournaments or events, and a ranking of the top athletes enrolled in that community. Once the user joins, the system registers them as a new member and assigns an initial role that defines their permissions and available actions.
+
+- Execution Context: The user wants to find a group of people who share a passion for a specific sport within the university. The goal is to connect with peers and facilitate enrollment in more sport events and social athletic circles.
+
+---
+
+## FS-04: Creating a challenge
+
+- User Action: The user enters the challenges section and starts creating a new challenge. First, the user chooses the sport related to the challenge and its difficulty level. Then, they create a detailed routine or description, which may include a video. Finally, the challenge is published and can be shared through a specific community.
+
+- System Response: The system displays a list of available sports for challenges and provides a creation interface to add information via text, images, or video. Upon publication, the system sends a notification to users with matching interests. If shared through a community, a notification is also sent to its members. As soon as the challenge is published, the app initializes the ranking and leaderboard for that specific challenge.
+
+- Execution Context: The user wants to share a workout or exercise routine they consider challenging and interesting. The objective is to encourage other students to compete and improve their results through a data-backed ranking system.
 
 # 9. Quality Scenarios (QS)
 
