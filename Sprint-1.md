@@ -508,6 +508,36 @@ selects a coach’s profile to view experience, prices and availability, chooses
 
 - Execution Context: The user wants to share a workout or exercise routine they consider challenging and interesting. The objective is to encourage other students to compete and improve their results through a data-backed ranking system.
 
+---
+
+## FS-05: Registering a Team for a Tournament with Split Payment
+
+- User Action: Sofia (the tournament organizer persona) has published a soccer tournament. Julian opens the app, navigates to the Tournaments section, selects the tournament, and taps "Register Team". He adds four teammates by searching their usernames, reviews the per-person fee displayed by the app, and confirms the registration request.
+
+- System Response: The app creates a pending team registration and sends a payment request notification to each teammate. Each member receives a link to pay their individual share directly through the integrated payment flow (Nequi / DaviPlata). The system tracks each payment in real time and displays a progress bar on the team's registration card (e.g., "3/5 paid"). Once every member has completed their payment, the registration status changes to "Confirmed", the team appears on the official bracket, and all members receive a confirmation notification with the tournament schedule.
+
+- Execution Context: Julian is at home on a weekday evening, using his smartphone with stable Wi-Fi. He wants to register his team but does not want to front the full fee himself—a recurring frustration identified in PAS P4. The split-payment feature removes the captain's financial risk and automates the collection process that was previously done manually via Nequi screenshots.
+
+---
+
+## FS-06: Receiving a Time-Adaptive Activity Recommendation
+
+- User Action: Julian has a 45-minute gap between classes. He opens the app and taps the "Quick Activity" button on the home screen. The app already knows his location (on campus near the sports center) and his profile preferences (soccer, running, calisthenics).
+
+- System Response: The app's recommendation engine analyzes Julian's available time, current GPS location, the schedule of nearby facilities, and his recent activity history. It presents three ranked suggestions: (1) a 30-minute interval running session on the campus track, (2) a quick calisthenics challenge currently trending in his community, and (3) a casual 5v5 soccer match that needs one more player and starts in 10 minutes at "La Caneca". Each option shows estimated duration, distance to the venue, and current participant count. Julian selects the soccer match and is instantly added to the roster; all other participants receive an updated notification.
+
+- Execution Context: Julian is standing on campus between classes, scrolling on his phone. He wants to exercise but doesn't know what to do, which reflects the indecision problem described in PAS P9. The AI recommendation removes decision fatigue by offering immediately actionable options tailored to his exact context.
+
+---
+
+## FS-07: Tracking a Live Tournament Bracket
+
+- User Action: Sofia has organized a table-tennis tournament with 16 teams. During the event, after each match concludes she opens the app's Tournament Manager, selects the match from the current round, and inputs the final score. Meanwhile, Daniel (a participant waiting for his next match) opens the Tournaments section and taps on the live bracket to check his upcoming opponent and scheduled time.
+
+- System Response: When Sofia submits a score, the system instantly updates the bracket, advances the winning team to the next round, and sends automated push notifications to both teams scheduled in the following match with the field number, opponent name, and estimated start time. The live bracket view refreshes in real time for all spectators and participants, showing completed results highlighted in green and upcoming matches with countdown timers. If a team does not check in within 10 minutes of their notification, the app flags the match and alerts the organizer.
+
+- Execution Context: The tournament is happening on campus on a Saturday. Sofia is managing the event from her iPhone while walking between courts. Daniel is sitting nearby, relying entirely on the app instead of asking the organizer when he plays next. This scenario directly addresses the bracket chaos described in PAS P3 where teams previously missed matches because bracket updates arrived as blurry whiteboard photos on WhatsApp.
+
 # 9. Quality Scenarios (QS)
 
 > Use book framework:
@@ -569,55 +599,31 @@ selects a coach’s profile to view experience, prices and availability, chooses
 - Change in Context: The application must rapidly recognize the user's horizontal touch inputs and instantly render the corresponding UI components for the new section.
 - System Reaction: The system maintains a consistent 60 FPS refresh rate during the transition. To prevent visual stuttering, the app utilizes lazy loading for heavy assets (like community images or challenge videos) and displays shimmer effects as placeholders, ensuring the navigation feels smooth and uninterrupted even before all data is fully fetched.
 
-# 10. Design Decisions Justification
+---
 
-## 10.1 VD Map Decisions
-Explain reasoning behind:
-- Selected business questions
-- Selected data sources
+## QS-07: Low Battery During Workout Tracking
 
-## 10.2 Personas, PAS and Context Canvas Decisions
-Explain:
-- Why these personas?
-- Why these problems?
-- Why this context?
-
-## 10.3 Functional & Quality Scenarios Decisions
-Explain:
-- Why these scenarios?
-- How they support the solution?
-
-## 10.4 Design Process (DP) Evidence
-Describe:
-- Observations made
-- Artifacts used
-- How observations were transformed into design decisions
+- Quality Attribute: Performance, battery consumption.
+- App Status & Context: Julian is in the middle of a 5 km running session tracked by the app. The phone's battery level has dropped to 10% and the OS has activated its low-power mode, which throttles CPU frequency and restricts background processes.
+- Change in Context: The app's GPS polling and real-time pace calculations are now competing for limited CPU cycles. The operating system may kill background services to conserve energy, which could interrupt data collection mid-run.
+- System Reaction: The app detects the low-power state and automatically switches to its energy-saving tracking mode: it reduces GPS sampling frequency from every second to every five seconds, pauses non-essential UI animations, and batches telemetry uploads instead of streaming them. A subtle banner notifies the user that tracking accuracy is slightly reduced. All accumulated performance data is preserved in local storage so that nothing is lost even if the app is terminated by the OS.
 
 ---
 
-# 11. Repository Evidence
+## QS-08: Accessibility for Visually Impaired Users
 
-## 11.1 Git Flow Usage
-- Branch strategy:
-- Merge strategy:
-- Evidence of contributions:
-
-## 11.2 Issue Management
-- Issues created:
-- Milestones:
-- Kanban board usage:
+- Quality Attribute: Accessibility.
+- App Status & Context: A visually impaired student has enabled the phone's screen reader (TalkBack on Android / VoiceOver on iOS) and is using the app to browse communities and join a soccer match invitation.
+- Change in Context: The user navigates through the community feed using swipe gestures interpreted by the screen reader and attempts to tap the "Join Match" button on an event card.
+- System Reaction: Every interactive element (buttons, cards, icons) exposes meaningful accessibility labels (e.g., "Join soccer match at La Caneca, today at 4 PM, 3 spots remaining") instead of generic labels like "Button". The focus order follows a logical top-to-bottom reading sequence. Upon successful join, the app provides an audible confirmation through the screen reader and a haptic vibration pattern, ensuring the user receives clear, non-visual feedback that the action was completed.
 
 ---
 
-# 12. Ethics
+## QS-09: High Latency on Coaching Marketplace Search
 
-(Include required ethical analysis according to syllabus)
+- Quality Attribute: Performance, usability.
+- App Status & Context: Daniel is browsing the Coaching Marketplace from campus using the university's Wi-Fi network. The marketplace contains over 50 registered coaches across multiple sports. The database query joins coach profiles, ratings, availability slots, and sport categories.
+- Change in Context: Daniel applies three simultaneous filters (sport: calisthenics, rating ≥ 4.0, available this week) and the backend must execute a complex filtered query against the full coach dataset while the campus network introduces 200 ms of additional round-trip latency.
+- System Reaction: The app displays a shimmer skeleton of coach cards within 300 ms of the filter action so the interface never appears frozen. The backend resolves the filtered query using indexed fields and returns a paginated first batch (10 results) within 1 second. As Daniel scrolls, additional pages are fetched lazily in the background. If the response exceeds 3 seconds due to network degradation, the app shows a cached version of the last successful results with a discrete "Results may be outdated" badge and retries the query silently.
 
 ---
-
-# 13. Team Collaboration Reflection
-
-- How tasks were distributed
-- Tools used
-- Challenges faced
-- Improvements for next sprint
