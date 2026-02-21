@@ -704,3 +704,64 @@ selects a coach’s profile to view experience, prices and availability, chooses
 - System Reaction: The notification service uses a message queue to buffer outbound notifications and processes them in prioritized batches: time-sensitive alerts (match starting in 10 minutes, payment confirmations) are dispatched first, while informational notifications (new community post, challenge trending) are delivered in a secondary wave. All notifications are delivered within 30 seconds of their trigger event. If the push notification provider reports delivery failures for specific devices, the system falls back to in-app notification badges so no user misses critical updates.
 
 ---
+
+# 10. Team Member Contributions
+
+> Each team member reports their individual contributions to this sprint. This information is used alongside repository activity (milestones, issues, pull requests, commits) to compute the team multiplier.
+
+---
+
+## Member 1 – Andrés Charry 
+
+- Created Value-Data (VD) Map (shared with Sebastian Rodriguez)
+- Defined and classified Business Questions Type 1–5
+- Documented Repository Management and Kanban Usage
+
+---
+
+## Member 2 – Sebastian Rodriguez
+
+- Created Value-Data (VD) Map (shared with Andrés Charry)
+- Developed PAS Matrix — Problems, Alternatives, Solutions
+- Designed and uploaded Context Canvas Diagram 
+
+---
+
+## Member 3 – Juan Cardenas
+
+- Documented Design Decisions Justification
+- Defined Core User Personas
+- Sprint Retrospective (shared with Santiago Prieto)
+
+---
+
+## Member 4 – Santiago Prieto
+
+- Documented Data Sources and Data Collection Strategy
+- Defined Quality Scenarios QS-01 to QS-06
+- Sprint Retrospective (shared with Juan Cardenas)
+
+---
+
+## Member 5 – Julian Gonzalez
+
+- Created Empathy Maps for Key Users
+- Defined Problem Statement and Proposed Mobile Solution
+
+---
+
+## Member 6 – Juan Hernandez
+
+- Defined Analytics Persona
+- Defined Functional Scenarios FS-01 to FS-04
+- Included Ethical Analysis Section
+
+---
+
+# 11. Ethics Video
+
+
+**Video link:** [Sprint 1 Ethics Reflection – YouTube / OneDrive / Google Drive](PASTE_LINK_HERE)
+
+
+---
