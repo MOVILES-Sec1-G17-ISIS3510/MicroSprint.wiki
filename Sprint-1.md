@@ -314,7 +314,7 @@ A high rate justifies adding more complexity to the recommendation engine to fur
 
 **Justification:**
 
-This question identifies underperforming features or "dead weight" within the app's offerings. By pinpointing categories with minimal user-generated content and participation, the administration can decide to remove these features to reduce maintenance costs and improve the user experience, or edit them through targeted promotional campaigns to revive student interest.
+This question identifies underperforming features or "dead weight" within the app's offerings. By pinpointing categories with minimal user-generated content and participation, the administration can decide to add or remove dedicated features to a certain sport category.
 
 ---
 
