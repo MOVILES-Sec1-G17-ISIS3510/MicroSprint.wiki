@@ -479,7 +479,7 @@ selects a coach’s profile to view experience, prices and availability, chooses
 
 ---
 
-## Fluid Navigation Between App Sections
+## QS-06: Fluid Navigation Between App Sections
 - Quality Attribute: GUI Responsiveness
 - App Status & Context: The user is navigating between the main sections of the app (e.g., Feed, Challenges, Communities) using horizontal swipe gestures.
 - Change in Context: The application must rapidly recognize the user's horizontal touch inputs and instantly render the corresponding UI components for the new section.
