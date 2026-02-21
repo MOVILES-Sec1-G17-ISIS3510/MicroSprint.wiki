@@ -350,22 +350,29 @@ This question is classified as Type 4 because it enables strategic decision-maki
 
 By analyzing these differences, the university can detect underrepresented faculties, design targeted engagement initiatives, promote equity in sports participation, and align institutional wellness strategies with actual student behavior.
 
-## Type 5 Questions (2 Questions)
-13. How often do users who join a running session participate again within the same week?
+## Type 5 Questions (Context-Aware Strategic Insights)
 
-**Justification:** This question is classified as Type 5 because it combines multiple analytical dimensions. First, it requires telemetry data (Type 1), such as user IDs, timestamps of participation, and session records, in order to measure frequency and recurrence. Second, it relates to direct user experience improvement (Type 2), since recurring participation indicates that users found value and satisfaction in the running session. Finally, it provides strategic business insight (Type 4), as repeated participation is directly linked to user retention and long-term engagement, which are essential for the sustainability of the app.
+### 1. Notification Effectiveness by Semester Phase  
+**Question:**  
+How does the effectiveness of engagement notifications vary across different phases of the academic semester?
 
-> **Feedback Q13:** Good Type 5 question — the justification correctly explains how it combines Type 1 (telemetry), Type 2 (UX improvement), and Type 4 (retention insight). The question is measurable (frequency count within a time window). However, the Type 2 component is weak: how exactly would the answer be presented **to the user** in the app? You should clarify this — e.g., "If a user hasn't returned within 3 days, send a reminder with suggested sessions." Without that, it's more Type 1 + Type 4 than a true Type 5.
+**Justification:**  
 
-14. _(pending)_
+This question is classified as Type 5 because it evaluates how communication strategies perform under different academic contexts. Instead of measuring overall conversion rates, it analyzes how notification impact changes depending on the institutional calendar (beginning of semester, midterms, finals, closing weeks).
 
-> **Suggested Q14:** For users who participate in coaching sessions, what is the average performance improvement (measured as rank change) after 4 sessions, and does this improvement correlate with higher retention (continued app usage 30 days later)?
->
-> **Justification:** This is a proper Type 5 question because it spans multiple types: Type 1 (telemetry — tracking rank changes and session counts), Type 2 (user experience — if coaching improves performance, the app can show users a "progress report" after every 4 sessions), Type 3 (feature evaluation — the answer informs whether coaching is effective enough to maintain or expand), and Type 4 (business insight — retention data can be shared with coaching partners to demonstrate value). The data sources are internal (coaching logs, rank history, retention metrics). The answer is fully measurable (rank delta, retention percentage) with no subjective attributes.
+By understanding these variations, the university can adapt its engagement strategy to academic workload conditions — for example, promoting stress-relief activities during exam periods or competitive tournaments during lower academic pressure weeks. This enables context-aware decision-making that improves both student well-being and platform effectiveness.
 
+---
 
->Feedback: Some of the business questions are not well structured, for example "Which top missing functionalities or sports are users searching for the most?" on this question how can an user know what functionality is missing. There are other questions that do not correspond to the correct type, for example "How does user activity fluctuate throughout the academic semester phases?" that question is classified as type 2 but how would a notification work in this scenario. There are other questions that are missing the justification and the format of the answer is not the same for all the business questions. Everything in the wiki must be in english. While AI can be used to improve grammar and writing quality, the answers should be properly refined. Please avoid copy-pasting and make sure to adapt the content to your own analysis.
+### 2. Semester Phase Engagement Dynamics  
+**Question:**  
+How do user participation and app engagement levels fluctuate across the different phases of the academic semester?
 
+**Justification:**  
+
+This question is classified as Type 5 because it connects behavioral trends with the institutional timeline. Rather than simply tracking activity levels, it reveals how academic pressure and semester structure influence sports participation patterns.
+
+By identifying peaks and drops in engagement, the university can strategically adjust event scheduling, promotional campaigns, and resource allocation. This ensures that sports initiatives remain aligned with students’ real availability and stress cycles, strengthening institutional planning and student wellness outcomes.
 ---
 
 # 7. VD Map
