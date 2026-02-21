@@ -407,8 +407,21 @@ selects a coach’s profile to view experience, prices and availability, chooses
 - Change in Context: the network drops during the join/confirmation step.
 - System Reaction: the app temporarily saves the action instead of losing it. Once the connection is restored, the app automatically completes the request and updates the match status.
 
+---
+
+## QS-03: Multilingual Support
+- Quality Attribute: Internationalization.
+- App Status & Context: The app is showing it's content in spanish and is being used by an exchange student at the university.
+- Change in Context: The user changes the prefered language from spanish to english in settings.
+- System reaction: The app's content is displayed in english and the content posted by users is translated to english aswell. 
 
 ---
+
+## QS-04: Resilience during Offline Workouts
+- Quality Attribute: Eventual connectivity, resilience.
+- App Status & Context: The user is performing a challenge or routine that requires real-time instructions and the sending of performance data.
+- Change in Context: The system stops having internet connection because the user is realizing his workout in a Wi-Fi dead zone.
+- System reaction: The system has downloaded the information of the rutine so the routine can continue uninterrupted. Also, the telemetric and performance data is being stored in a local database for being pushed to the server once internet connection is restored. 
 
 # 10. Design Decisions Justification
 
