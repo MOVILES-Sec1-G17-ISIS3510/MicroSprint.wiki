@@ -326,18 +326,29 @@ This question identifies underperforming features or "dead weight" within the ap
 This question evaluates the quality and viability of user-generated content. A high failure rate indicates that the "free creation" feature is generating "junk" data that clutters the catalog with empty events.
 
 This data is used to decide whether to add restrictions—such as requiring a minimum user rank to create events—or edit the feature by providing templates to ensure higher event attractiveness and success.
-## Type 4 Questions (2 Questions)
-11. How does app usage vary across the university faculties?
+## Type 4 Questions (Benefits from Data)
 
-**Justification:** This question can be classified as Type 4 (Benefits from data) because it goes beyond simply measuring usage and enables strategic decision making based on behavioral patterns across faculties. By analyzing how app usage varies, the university can identify participation gaps, detect inequities in engagement and uncover opportunities for targeted interventions, ensuring that sports initiatives are aligned with actual demand and institutional goals such as equity and student well-being.
+### 1. Tournament Enrollment Penetration Rate  
+**Question:**  
+What percentage of the total students required to successfully run a university-organized tournament register through our app?
 
-> **Feedback Q11:** Good Type 4 classification — the data benefits an external stakeholder (the university) for strategic decisions, not the end user directly. However, be more specific about what "usage" means (DAU, sessions joined, events created) so the analytics engine can measure it. Also, consider the **privacy implications** mentioned in the guidelines: segmenting usage by faculty could expose personal data about students' academic programs. Make sure this is covered in terms & conditions.
+**Justification:**  
 
-12. _(pending)_
+This question is classified as Type 4 because it measures the strategic impact of the app on institutional sports operations. Rather than only tracking raw registrations, it evaluates how much the platform contributes to meeting the minimum participation threshold required for tournament viability.
 
-> **Suggested Q12:** What are the most common sport activity patterns (sport type, time of day, group size) per faculty? This aggregated data can be shared with the university's wellness department to design targeted programs, or with sports equipment brands to offer faculty-specific promotions.
->
-> **Justification:** This is a proper Type 4 question because the main beneficiary is not the end user but a third party — the university wellness department or commercial partners. The data source is internal (user activity logs, faculty metadata). The answer provides strategic insight for external stakeholders, and the team must ensure this is disclosed in the app's terms and conditions to comply with privacy guidelines.
+By analyzing this percentage, the university can assess the app’s effectiveness as a primary enrollment channel, identify adoption gaps, and make informed decisions regarding promotion strategies, UX improvements, or resource allocation. This metric directly connects product performance with institutional outcomes.
+
+---
+
+### 2. Faculty-Level Usage Distribution  
+**Question:**  
+How does app usage vary across the university faculties?
+
+**Justification:**  
+
+This question is classified as Type 4 because it enables strategic decision-making based on behavioral distribution patterns across faculties. Instead of simply measuring total usage, it uncovers participation disparities and engagement trends between academic units.
+
+By analyzing these differences, the university can detect underrepresented faculties, design targeted engagement initiatives, promote equity in sports participation, and align institutional wellness strategies with actual student behavior.
 
 ## Type 5 Questions (2 Questions)
 13. How often do users who join a running session participate again within the same week?
