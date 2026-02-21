@@ -469,6 +469,22 @@ selects a coach’s profile to view experience, prices and availability, chooses
 - Change in Context: The system stops having internet connection because the user is realizing his workout in a Wi-Fi dead zone.
 - System reaction: The system has downloaded the information of the rutine so the routine can continue uninterrupted. Also, the telemetric and performance data is being stored in a local database for being pushed to the server once internet connection is restored. 
 
+---
+
+## QS-05: Protection Against Manipulation of Ranking Data
+- Quality Attribute: Security 
+- App Status & Context: A match between two teams has ended, and the final results data is being transmitted from the mobile client to the database to update the participants rankings.
+- Change in Context: A malicious user attempts to intercept and modify the data packet in transit to inflate their score, aiming to improve their ranking and fraudulently obtain coaching benefits
+- System Reaction: The application verifies the integrity of the data packet using a digital signature generated on the device. If the backend detects an inconsistency or invalid signature, the transaction is rejected, the tampered data is discarded, and the system prompts the client to re-authenticate and resend the authentic data.
+
+---
+
+## Fluid Navigation Between App Sections
+- Quality Attribute: GUI Responsiveness
+- App Status & Context: The user is navigating between the main sections of the app (e.g., Feed, Challenges, Communities) using horizontal swipe gestures.
+- Change in Context: The application must rapidly recognize the user's horizontal touch inputs and instantly render the corresponding UI components for the new section.
+- System Reaction: The system maintains a consistent 60 FPS refresh rate during the transition. To prevent visual stuttering, the app utilizes lazy loading for heavy assets (like community images or challenge videos) and displays shimmer effects as placeholders, ensuring the navigation feels smooth and uninterrupted even before all data is fully fetched.
+
 # 10. Design Decisions Justification
 
 ## 10.1 VD Map Decisions
