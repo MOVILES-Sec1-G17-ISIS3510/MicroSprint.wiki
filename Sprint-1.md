@@ -761,7 +761,7 @@ selects a coach’s profile to view experience, prices and availability, chooses
 # 11. Ethics Video
 
 
-**Video link:** [Sprint 1 Ethics Reflection – YouTube / OneDrive / Google Drive](PASTE_LINK_HERE)
+**Video link:** [Sprint 1 Ethics Reflection – YouTube](https://youtu.be/Z70UWlqmNZc)
 
 
 ---
