@@ -377,7 +377,8 @@ By identifying peaks and drops in engagement, the university can strategically a
 # 7. VD Map
 
 <p align="center">
-  <img width="100%" alt="VD Map" src="https://github.com/user-attachments/assets/203d13c6-e926-40f3-85d1-65ed3e80a108" />
+<img width="2190" height="1531" alt="image" src="https://github.com/user-attachments/assets/4c27c6b7-b6cc-4b22-bccf-6c12559569f0" />
+
 </p>
 
 >Feedback: It is not necessary to have that much DB. The flow of the information inside of the VD is not very clear
