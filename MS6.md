@@ -134,7 +134,7 @@ A persistent header that adapts to the current screen context, providing a title
 
 **Floating Action Button (FAB):**
 A persistent teal `+` button positioned at `bottom-24 right-6` serves as a contextual creation trigger. It intelligently hides on downward scroll to maximize screen real estate, and reappears on upward scroll. Depending on the active tab:
-- On **Home** → opens match scheduling wizard (AgendarPartido)
+- On **Home** → Expands into a **Speed Dial** offering contextual actions: "Sorpréndeme" (🎲 for random AI activity recommendations), "Conectar Dispositivos" (🔗 for Strava sync), and "Agendar Partido" (📅 for the match creation wizard).
 - On **Challenges** → opens "New Challenge" creation form
 - On **Social** → opens "New Community" creation form
 - On **Coaches** → opens "Request Coach" form
