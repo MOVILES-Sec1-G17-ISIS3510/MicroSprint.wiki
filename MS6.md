@@ -94,7 +94,7 @@ npx vite
 ```
 
 Or with the Vercel deployment:
-[AndesSports](https://deportesuniversidadapp.vercel.app/)
+(https://deportesuniversidadapp.vercel.app/)
 
 **Prototype Screens:**
 
