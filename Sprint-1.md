@@ -510,13 +510,13 @@ selects a coach’s profile to view experience, prices and availability, chooses
 
 ---
 
-## FS-05: Registering a Team for a Tournament with Split Payment
+## FS-05: Registering a Team for a Tournament 
 
-- User Action: Sofia (the tournament organizer persona) has published a soccer tournament. Julian opens the app, navigates to the Tournaments section, selects the tournament, and taps "Register Team". He adds four teammates by searching their usernames, reviews the per-person fee displayed by the app, and confirms the registration request.
+- User Action: The tournament organizer persona has published a soccer tournament. Julian opens the app, navigates to the Tournaments section, selects the tournament, and taps "Register Team". He adds four teammates by searching their usernames, reviews the per-person fee displayed by the app, and confirms the registration request.
 
-- System Response: The app creates a pending team registration and sends a payment request notification to each teammate. Each member receives a link to pay their individual share directly through the integrated payment flow (Nequi / DaviPlata). The system tracks each payment in real time and displays a progress bar on the team's registration card (e.g., "3/5 paid"). Once every member has completed their payment, the registration status changes to "Confirmed", the team appears on the official bracket, and all members receive a confirmation notification with the tournament schedule.
+- System Response: The app creates a pending team registration and sends a notification to each teammate. The registration status changes to "Confirmed", once ecah teammate accepts, then the team appears on the official bracket, and all members receive a confirmation notification with the tournament schedule.
 
-- Execution Context: Julian is at home on a weekday evening, using his smartphone with stable Wi-Fi. He wants to register his team but does not want to front the full fee himself—a recurring frustration identified in PAS P4. The split-payment feature removes the captain's financial risk and automates the collection process that was previously done manually via Nequi screenshots.
+- Execution Context: Julian is at home on a weekday evening, using his smartphone with stable Wi-Fi. He wants to register his team and he wants to get the confirmation from each teammates.
 
 ---
 
@@ -532,11 +532,11 @@ selects a coach’s profile to view experience, prices and availability, chooses
 
 ## FS-07: Tracking a Live Tournament Bracket
 
-- User Action: Sofia has organized a table-tennis tournament with 16 teams. During the event, after each match concludes she opens the app's Tournament Manager, selects the match from the current round, and inputs the final score. Meanwhile, Daniel (a participant waiting for his next match) opens the Tournaments section and taps on the live bracket to check his upcoming opponent and scheduled time.
+- User Action: The tournament organizer persona has organized a table-tennis tournament with 16 teams. During the event, after each match concludes she opens the app's Tournament Manager, selects the match from the current round, and inputs the final score. Meanwhile, Daniel (a participant waiting for his next match) opens the Tournaments section and taps on the live bracket to check his upcoming opponent and scheduled time.
 
-- System Response: When Sofia submits a score, the system instantly updates the bracket, advances the winning team to the next round, and sends automated push notifications to both teams scheduled in the following match with the field number, opponent name, and estimated start time. The live bracket view refreshes in real time for all spectators and participants, showing completed results highlighted in green and upcoming matches with countdown timers. If a team does not check in within 10 minutes of their notification, the app flags the match and alerts the organizer.
+- System Response: When The tournament organizer persona submits a score, the system instantly updates the bracket, advances the winning team to the next round, and sends automated push notifications to both teams scheduled in the following match with the field number, opponent name, and estimated start time. The live bracket view refreshes in real time for all spectators and participants, showing completed results highlighted in green and upcoming matches with countdown timers. If a team does not check in within 10 minutes of their notification, the app flags the match and alerts the organizer.
 
-- Execution Context: The tournament is happening on campus on a Saturday. Sofia is managing the event from her iPhone while walking between courts. Daniel is sitting nearby, relying entirely on the app instead of asking the organizer when he plays next. This scenario directly addresses the bracket chaos described in PAS P3 where teams previously missed matches because bracket updates arrived as blurry whiteboard photos on WhatsApp.
+- Execution Context: The tournament is happening on campus on a Saturday. The tournament organizer persona is managing the event from her iPhone while walking between courts. Daniel is sitting nearby, relying entirely on the app instead of asking the organizer when he plays next. This scenario directly addresses the bracket chaos described in PAS P3 where teams previously missed matches because bracket updates arrived as blurry whiteboard photos on WhatsApp.
 
 ---
 
