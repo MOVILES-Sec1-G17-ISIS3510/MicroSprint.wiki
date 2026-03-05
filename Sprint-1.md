@@ -647,7 +647,7 @@ selects a coach’s profile to view experience, prices and availability, chooses
 - Quality Attribute: GUI Responsiveness
 - App Status & Context: The user is navigating between the main sections of the app (e.g., Feed, Challenges, Communities) using horizontal swipe gestures.
 - Change in Context: The application must rapidly recognize the user's horizontal touch inputs and instantly render the corresponding UI components for the new section.
-- System Reaction: The system maintains a consistent 60 FPS refresh rate during the transition. To prevent visual stuttering, the app utilizes lazy loading for heavy assets (like community images or challenge videos) and displays shimmer effects as placeholders, ensuring the navigation feels smooth and uninterrupted even before all data is fully fetched.
+- System Reaction: The system maintains a consistent during the transition. To prevent visual stuttering, the app utilizes lazy loading for heavy assets (like community images or challenge videos) and displays shimmer effects as placeholders, ensuring the navigation feels smooth and uninterrupted even before all data is fully fetched.
 
 ---
 
