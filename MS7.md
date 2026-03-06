@@ -74,8 +74,8 @@ When a participant cancels within a certain time window before a match, the syst
 > The 6 core screens are: **Home**, **Retos (Challenges)**, **Play**, **Social**, **Profes (Coaches)**, and **User Profile**. Each screen is shown across 2 scrolled screenshots to cover its full content, totaling 12 view presentations.
 >
 > The prototype is deployed natively on **two platforms in parallel**:
-> - **Flutter** — handled by [Member names using Flutter]
-> - **Kotlin (Android)** — handled by [Member names using Kotlin]
+> - **Flutter** — handled by Julian Gonzalez, Sebastian Rodriguez and Manuel Prieto
+> - **Kotlin (Android)** — handled by Andrés Charry, Sebastian Rodriguez and Juan Cardenas
 >
 > Both implementations follow the same design system defined below.
 
@@ -192,6 +192,12 @@ Persistent teal `+` button, bottom-right position. Context-sensitive behavior pe
 
 **Description:** The top of the Home screen opens with the `UNIANDES SPORTS` brand label and a personalized greeting. Two stat cards display the user's **activity streak (7 DAYS)** and **weekly activity count (3 ACTS)** in Bebas Neue. A horizontal chip row provides quick access to Weather, Strava, Match History, and Tournaments. The **QUICK ACTIVITY** section follows — the CAS core feature — presenting three ranked AI-generated suggestions based on the user's profile and current schedule: a *30-min Interval Run* (matches running goal), a *Calisthenics Challenge* (trending in community), and a *5v5 Soccer* match with 1 spot left.
 
+Flutter Screen:
+
+![Home Screen — Top / Quick Activity](screenshot_home_1.png)
+
+Kodlin Screen:
+
 ![Home Screen — Top / Quick Activity](screenshot_home_1.png)
 
 ---
@@ -203,6 +209,10 @@ Persistent teal `+` button, bottom-right position. Context-sensitive behavior pe
 
 **Description:** Scrolling down reveals the **5v5 Soccer – 1 spot left!** urgent join card (La Caneca, starts in 10 min). Below it, **ACTIVE CHALLENGES** shows the user's enrolled challenges with teal progress bars and Bebas Neue percentages (35% on 100K Running Challenge, 42% on 30-Day Push-ups). The **RECOMMENDED FOR YOU** section presents event cards with sport tag chips, community name, date, and available spots in teal. The **UPCOMING MATCHES** section closes the screen with a chronological list of the user's confirmed matches.
 
+Flutter Screen:
+![Home Screen — Challenges / Recommended / Upcoming](screenshot_home_2.png)
+
+Kodlin Screen:
 ![Home Screen — Challenges / Recommended / Upcoming](screenshot_home_2.png)
 
 ---
@@ -214,6 +224,9 @@ Persistent teal `+` button, bottom-right position. Context-sensitive behavior pe
 
 **Description:** The Retos screen opens with the sub-brand label "COMPETE Y MEJORA" and a Top App Bar with search and calendar filter actions. Challenge cards display: sport icon (color-coded container), challenge name, type badge (Individual/Team), difficulty badge (green = Beginner, orange = Intermediate, red = Advanced), objective (e.g., "20 sets", "Under 25 min"), time remaining, participant count, and a teal progress bar with Bebas Neue percentage. The teal FAB `+` triggers new challenge creation.
 
+Flutter Screen:
+![Retos Screen — Challenge Cards with Difficulty Badges](screenshot_retos_1.png)
+Kodlin Screen:
 ![Retos Screen — Challenge Cards with Difficulty Badges](screenshot_retos_1.png)
 
 ---
@@ -225,6 +238,9 @@ Persistent teal `+` button, bottom-right position. Context-sensitive behavior pe
 
 **Description:** The Play screen uses sub-brand label "ENCUENTRA PARTIDO" and the same Top App Bar with search and filter actions. A sport filter chip row (scrollable) allows filtering by Calistenia, Running, and other sports. The **OPEN MATCHES** section lists all currently available matches with color-coded sport icons, match format, time, location, and a live player count badge (e.g., `7/10`). Each card has a `CaretRight` arrow to access match detail and join. The center Play tab icon dynamically rotates through sport icons — in this view showing a tennis ball, reflecting the visible Tennis Doubles card.
 
+Flutter Scrren:
+![Play Screen — Open Matches List](screenshot_play_1.png)
+Kodlin Scrren:
 ![Play Screen — Open Matches List](screenshot_play_1.png)
 
 ---
@@ -236,6 +252,9 @@ Persistent teal `+` button, bottom-right position. Context-sensitive behavior pe
 
 **Description:** The Social screen uses sub-brand label "TU RED DEPORTIVA." Three filter chips (All / Communities / Clans) appear at the top. The **TRENDING NOW** section features horizontally scrollable navy feature cards showing the community type badge (CLAN / COMMUNITY), name, sport, member count, and active chat count. Below, **DISCOVER MORE** shows a vertical list of community cards with initials-based avatars, description, sport tag, member count, and type badge. The teal FAB `+` triggers community creation.
 
+Flutter Screen:
+![Social Screen — Trending Now and Discover More](screenshot_social_1.png)
+Kodlin Screen:
 ![Social Screen — Trending Now and Discover More](screenshot_social_1.png)
 
 ---
@@ -247,6 +266,9 @@ Persistent teal `+` button, bottom-right position. Context-sensitive behavior pe
 
 **Description:** Scrolling down on the Social screen reveals additional community cards in the Discover More section. The **Running UniAndes** community card shows 67 members, the COMMUNITY badge, and a brief description ("Runners group for all levels."). The distinction between CLAN (competitive, sport-specific) and COMMUNITY (open, participation-focused) is visually reinforced through the badge label and card layout.
 
+Flutter Screen:
+![Social Screen — Additional Community Cards](screenshot_social_2.png)
+Kodlin Screen:
 ![Social Screen — Additional Community Cards](screenshot_social_2.png)
 
 ---
@@ -258,6 +280,9 @@ Persistent teal `+` button, bottom-right position. Context-sensitive behavior pe
 
 **Description:** The Profes screen uses sub-brand label "APRENDE CON EXPERTOS." A sport filter chip row (All Coaches / Soccer / Tennis / Basketball) appears at the top with the active selection in navy. Coach cards display: initials-based avatar with `SealCheck` verified badge, name, sport, hourly rate (in teal), star rating, review count, experience years, tournament ranking position, specialty, and two CTAs — **View Profile** (navy full-width button) and a WhatsApp green phone button. The verified badge signals algorithmically confirmed credibility (addresses PAS P11/P12).
 
+Flutter Screen:
+![Profes Screen — Coach Cards with Credibility Indicators](screenshot_profes_1.png)
+Kodlin Screen:
 ![Profes Screen — Coach Cards with Credibility Indicators](screenshot_profes_1.png)
 
 ---
@@ -269,8 +294,10 @@ Persistent teal `+` button, bottom-right position. Context-sensitive behavior pe
 
 **Description:** Scrolling down reveals the second coach card for **Ana Rodriguez** (Tennis, $35/hour), maintaining the same card layout and design system as the first coach. This demonstrates the **scalable card component** that supports the full Coaching Marketplace across multiple sports without visual inconsistency.
 
+Flutter Screen:
 ![Profes Screen — Second Coach Card](screenshot_profes_2.png)
-
+Kodlin Screen:
+![Profes Screen — Second Coach Card](screenshot_profes_2.png)
 ---
 
 ### View 9 — User Profile (Scroll Section 1 of 2)
@@ -280,6 +307,9 @@ Persistent teal `+` button, bottom-right position. Context-sensitive behavior pe
 
 **Description:** The Profile view uses a **full-bleed navy header** as the profile card background. The initials avatar (JM) appears on the mint green background, with the user's full name in Archivo bold, university, semester, and program in Inter. A stats bar below shows MATCHES (34), WIN RATE (68%), AVG PACE (5:23 MIN/KM), and STREAK (7D) — all in Bebas Neue on the navy background. Below the header, a segmented tab control offers Rankings / History / Badges. The Rankings tab is active, showing **COMMUNITY RANKINGS** with a card per community: sport icon, community name, sport tag, ranking position in teal Bebas Neue (`#12 of 67`), and a teal progress bar labeled "Top 18%".
 
+Flutter Screen:
+![Profile Screen — Header, Stats Bar, and Community Rankings](screenshot_profile_1.png)
+Kodlin Screen:
 ![Profile Screen — Header, Stats Bar, and Community Rankings](screenshot_profile_1.png)
 
 ---
@@ -291,6 +321,9 @@ Persistent teal `+` button, bottom-right position. Context-sensitive behavior pe
 
 **Description:** Scrolling down on the Rankings tab reveals the second community card for **UniAndes Football Club**, showing ranking position `#5` in Bebas Neue teal. This demonstrates the user's multi-sport presence tracked by the platform, with each ranking independently calculated from match performance data. The profile header remains sticky, keeping the nav context visible as the user scrolls through their rankings.
 
+Flutter Screen:
+![Profile Screen — Second Community Ranking Card](screenshot_profile_2.png)
+Kodlin Screen:
 ![Profile Screen — Second Community Ranking Card](screenshot_profile_2.png)
 
 ---
@@ -318,12 +351,10 @@ Persistent teal `+` button, bottom-right position. Context-sensitive behavior pe
 The prototype is implemented and deployed natively on two platforms:
 
 **Flutter (Cross-Platform)**
-- Handles: [screens assigned to Flutter members]
 - Deployed on: Android Emulator
 - Members responsible: Julian Gonzalez, Sebastian Rodriguez and Manuel Prieto
 
 **Kotlin (Android Native)**
-- Handles: [screens assigned to Kotlin members]
 - Deployed on: Android Emulator / physical device
 - Members responsible: Andrés Charry, Sebastian Rodriguez and Juan Cardenas
 
