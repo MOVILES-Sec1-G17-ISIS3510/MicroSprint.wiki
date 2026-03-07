@@ -360,10 +360,16 @@ The prototype is implemented and deployed natively on two platforms:
 **Flutter (Cross-Platform)**
 - Deployed on: Android Emulator
 - Members responsible: Manuel Prieto, Juan Cárdenas and Sebastián Rodríguez
+- Link repository: https://github.com/MOVILES-Sec1-G17-ISIS3510/UniandesSport-Flutter
 
 **Kotlin (Android Native)**
 - Deployed on: Android Emulator / physical device
 - Members responsible: Andrés Charry, Juan Hernández and Julián Gonzalez
+- Link repository: https://github.com/MOVILES-Sec1-G17-ISIS3510/UniadesSport-Kotlin
+
+**Mockup**
+- Link: https://deportesuniversidadapp.vercel.app/
+
 
 Both implementations share the same design tokens (colors, typography, spacing) and follow the navigational patterns defined in Section 2.5. Screenshots in Section 2.6 were captured from the running native builds.
 
