@@ -327,11 +327,12 @@ Kodlin Screen:
 
 Flutter Screen:
 
-<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/porfile%201.png" />
+<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/porfile_flutter.jpeg" />7
+
 
 Kodlin Screen:
 
-<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/porfile_flutter.jpeg" />
+<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/porfile%201.png" />
 
 ---
 
