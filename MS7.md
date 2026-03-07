@@ -197,11 +197,11 @@ Persistent teal `+` button, bottom-right position. Context-sensitive behavior pe
 
 Flutter Screen:
 
-![Home Screen — Top / Quick Activity](screenshot_home_1.png)
+<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/flutter_home.jpeg" />
 
 Kodlin Screen:
 
-![Home Screen — Top / Quick Activity](screenshot_home_1.png)
+<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/Home%201.png" />
 
 ---
 
@@ -214,11 +214,11 @@ Kodlin Screen:
 
 Flutter Screen:
 
-![Home Screen — Challenges / Recommended / Upcoming](screenshot_home_2.png)
+<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/flutter_home2.jpeg" />
 
 Kodlin Screen:
 
-![Home Screen — Challenges / Recommended / Upcoming](screenshot_home_2.png)
+<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/Home%202.png" />
 
 ---
 
@@ -231,11 +231,11 @@ Kodlin Screen:
 
 Flutter Screen:
 
-![Retos Screen — Challenge Cards with Difficulty Badges](screenshot_retos_1.png)
+<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/challenge_flutter.jpeg" />
 
 Kodlin Screen:
 
-![Retos Screen — Challenge Cards with Difficulty Badges](screenshot_retos_1.png)
+<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/Challenge%201.png" />
 
 ---
 
@@ -248,11 +248,11 @@ Kodlin Screen:
 
 Flutter Scrren:
 
-![Play Screen — Open Matches List](screenshot_play_1.png)
+<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/play_flutter.jpeg" />
 
 Kodlin Scrren:
 
-![Play Screen — Open Matches List](screenshot_play_1.png)
+<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/Play.png" />
 
 ---
 
@@ -265,11 +265,11 @@ Kodlin Scrren:
 
 Flutter Screen:
 
-![Social Screen — Trending Now and Discover More](screenshot_social_1.png)
+<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/social_flutter.jpeg" />
 
 Kodlin Screen:
 
-![Social Screen — Trending Now and Discover More](screenshot_social_1.png)
+<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/Social%201.png" />
 
 ---
 
@@ -280,13 +280,8 @@ Kodlin Screen:
 
 **Description:** Scrolling down on the Social screen reveals additional community cards in the Discover More section. The **Running UniAndes** community card shows 67 members, the COMMUNITY badge, and a brief description ("Runners group for all levels."). The distinction between CLAN (competitive, sport-specific) and COMMUNITY (open, participation-focused) is visually reinforced through the badge label and card layout.
 
-Flutter Screen:
 
-![Social Screen — Additional Community Cards](screenshot_social_2.png)
-
-Kodlin Screen:
-
-![Social Screen — Additional Community Cards](screenshot_social_2.png)
+<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/Social%202.png" />
 
 ---
 
@@ -299,11 +294,11 @@ Kodlin Screen:
 
 Flutter Screen:
 
-![Profes Screen — Coach Cards with Credibility Indicators](screenshot_profes_1.png)
+<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/teacher_flutter1.jpeg" />
 
 Kodlin Screen:
 
-![Profes Screen — Coach Cards with Credibility Indicators](screenshot_profes_1.png)
+<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/teacher%201.png" />
 
 ---
 
@@ -316,11 +311,11 @@ Kodlin Screen:
 
 Flutter Screen:
 
-![Profes Screen — Second Coach Card](screenshot_profes_2.png)
+<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/teacher_flutter2.jpeg" />
 
 Kodlin Screen:
 
-![Profes Screen — Second Coach Card](screenshot_profes_2.png)
+<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/teacher%202.png" />
 ---
 
 ### View 9 — User Profile (Scroll Section 1)
@@ -332,11 +327,11 @@ Kodlin Screen:
 
 Flutter Screen:
 
-![Profile Screen — Second Community Ranking Card](screenshot_profile_2.png)
+<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/porfile%201.png" />
 
 Kodlin Screen:
 
-![Profile Screen — Second Community Ranking Card](screenshot_profile_2.png)
+<img alt="image" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Ms7/porfile_flutter.jpeg" />
 
 ---
 
