@@ -77,8 +77,8 @@ This is the base for our future native prototype: https://deportesuniversidadapp
 > The 6 core screens are: **Home**, **Retos (Challenges)**, **Play**, **Social**, **Profes (Coaches)**, and **User Profile**. Each screen is shown across 2 scrolled screenshots to cover its full content, totaling 12 view presentations.
 >
 > The prototype is deployed natively on **two platforms in parallel**:
-> - **Flutter** — handled by Julian Gonzalez, Sebastian Rodriguez and Manuel Prieto
-> - **Kotlin (Android)** — handled by Andrés Charry, Sebastian Rodriguez and Juan Cardenas
+> - **Flutter** — handled by Manuel Prieto, Juan Cárdenas and Sebatián Rodríguez
+> - **Kotlin (Android)** — handled by Andrés Charry, Juan Hernández and Julián Gonzalez
 >
 > Both implementations follow the same design system defined below.
 
@@ -381,11 +381,11 @@ The prototype is implemented and deployed natively on two platforms:
 
 **Flutter (Cross-Platform)**
 - Deployed on: Android Emulator
-- Members responsible: Julian Gonzalez, Sebastian Rodriguez and Manuel Prieto
+- Members responsible: Manuel Prieto, Juan Cárdenas and Sebastián Rodríguez
 
 **Kotlin (Android Native)**
 - Deployed on: Android Emulator / physical device
-- Members responsible: Andrés Charry, Sebastian Rodriguez and Juan Cardenas
+- Members responsible: Andrés Charry, Juan Hernández and Julián Gonzalez
 
 Both implementations share the same design tokens (colors, typography, spacing) and follow the navigational patterns defined in Section 2.5. Screenshots in Section 2.6 were captured from the running native builds.
 
