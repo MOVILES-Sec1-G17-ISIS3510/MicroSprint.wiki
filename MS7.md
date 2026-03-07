@@ -323,24 +323,7 @@ Kodlin Screen:
 ![Profes Screen — Second Coach Card](screenshot_profes_2.png)
 ---
 
-### View 9 — User Profile (Scroll Section 1 of 2)
-
-**Functional Scenarios covered:** FS-10 (View personal profile and rankings)
-**Smart features visible:** Objective, data-driven community rankings (replaces subjective self-assessment); stat bar with matches, win rate, avg pace, streak in Bebas Neue
-
-**Description:** The Profile view uses a **full-bleed navy header** as the profile card background. The initials avatar (JM) appears on the mint green background, with the user's full name in Archivo bold, university, semester, and program in Inter. A stats bar below shows MATCHES (34), WIN RATE (68%), AVG PACE (5:23 MIN/KM), and STREAK (7D) — all in Bebas Neue on the navy background. Below the header, a segmented tab control offers Rankings / History / Badges. The Rankings tab is active, showing **COMMUNITY RANKINGS** with a card per community: sport icon, community name, sport tag, ranking position in teal Bebas Neue (`#12 of 67`), and a teal progress bar labeled "Top 18%".
-
-Flutter Screen:
-
-![Profile Screen — Header, Stats Bar, and Community Rankings](screenshot_profile_1.png)
-
-Kodlin Screen:
-
-![Profile Screen — Header, Stats Bar, and Community Rankings](screenshot_profile_1.png)
-
----
-
-### View 10 — User Profile (Scroll Section 2 of 2)
+### View 9 — User Profile (Scroll Section 1)
 
 **Functional Scenarios covered:** FS-10 (Profile rankings continued — second community)
 **Smart features visible:** Second community ranking card (UniAndes Football Club, #5) demonstrating multi-sport objective ranking
@@ -395,9 +378,9 @@ Both implementations share the same design tokens (colors, typography, spacing) 
 
 | Member | Contributions to MS7 |
 |---|---|
-| Andrés Charry | Value Proposition — Smart Features section; Kodlin deployment of Home screen, Login and User (Views 1–2-9-10) |
+| Andrés Charry | Value Proposition — Smart Features section; Kodlin deployment of Home screen, Login and User (Views 1–2-9) |
 | Sebastian Rodriguez | Value Proposition — CAS Features section; Flutter deployment of Retos screen and Social screen (Views 3-5-6) |
 | Juan Cardenas | Design System documentation (Sections 2.1–2.5); Kotlin deployment of Retos screen and Social screen (Views 3-5-6) |  
-| Manuel Prieto | Navigational Patterns documentation; Flutter deployment of Home screen, Login and User (Views 1–2-9-10) |
+| Manuel Prieto | Navigational Patterns documentation; Flutter deployment of Home screen, Login and User (Views 1–2-9) |
 | Julian Gonzalez | Profes screen implementation and play screen of Flutter (Views 4-7-8); Wiki formatting |
 | Juan Hernandez | Profes screen implementation and play screen of Kodlin (Views 4-7-8); Design System Summary table |
