@@ -69,6 +69,9 @@ When a participant cancels within a certain time window before a match, the syst
 
 # 2. Native Prototype — Implemented Views
 
+This is the base for our future native prototype: https://deportesuniversidadapp.vercel.app/ 
+
+
 > **Team size:** 6 members → **Required views: 2 × 6 = 12 implemented native screenshots**
 >
 > The 6 core screens are: **Home**, **Retos (Challenges)**, **Play**, **Social**, **Profes (Coaches)**, and **User Profile**. Each screen is shown across 2 scrolled screenshots to cover its full content, totaling 12 view presentations.
