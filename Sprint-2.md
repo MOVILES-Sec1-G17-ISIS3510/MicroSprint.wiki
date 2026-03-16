@@ -16,8 +16,10 @@
 [cite_start]*Descripción y diagrama del diseño de nuestro stack/pipeline de analítica[cite: 16, 83]. [cite_start](Debe ser implementado en el sistema [cite: 80]).*
 
 **Diagrama:**
-![Diagrama del Pipeline](../images/datapipeline.drawio.png)
-*(Asegúrate de subir una imagen clara, no pixelada ni ilegible ).*
+<p align="center">
+  <img width="600" alt="Analytics pipeline" src="https://raw.githubusercontent.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/main/images/datapipeline.drawio.png" />
+</p>
+
 
 **Descripción del Pipeline:**
 [Aquí puedes detallar el flujo que construiste. Aprovechando que estás usando Firebase, aquí explicarías cómo viajan los eventos desde el SDK de Firebase, su exportación y procesamiento, tal como lo vimos hace un momento.]
