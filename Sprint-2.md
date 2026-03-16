@@ -12,17 +12,16 @@
 
 ---
 
-## 2. Analytics Pipeline (AP)
-[cite_start]*Descripción y diagrama del diseño de nuestro stack/pipeline de analítica[cite: 16, 83]. [cite_start](Debe ser implementado en el sistema [cite: 80]).*
+## 2. Analytics Pipeline
 
-**Diagrama:**
+**Diagram:**
 <p align="center">
   <img width="600" alt="Analytics pipeline" src="https://raw.githubusercontent.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/main/images/datapipeline.drawio.png" />
 </p>
 
 
-**Descripción del Pipeline:**
-[Aquí puedes detallar el flujo que construiste. Aprovechando que estás usando Firebase, aquí explicarías cómo viajan los eventos desde el SDK de Firebase, su exportación y procesamiento, tal como lo vimos hace un momento.]
+**Pipeline Description:**
+The analytics pipeline is structured in three continuous phases, from capture to visualization. First, on the client side, the Firebase SDK tracks user events and interactions on the mobile device, sending them to Google Cloud Platform. There, Google Analytics receives the information and stores it in the BigQuery Data Lake. Subsequently, through scheduled queries, this raw data is transformed and aggregated into tables of processed data. Finally, at the business intelligence layer, Looker Studio uses the processed data to create interactive dashboards, allowing the analytics persona to answer business questions.
 
 ---
 
