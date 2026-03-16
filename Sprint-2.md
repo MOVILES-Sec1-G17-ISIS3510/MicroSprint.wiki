@@ -34,11 +34,11 @@
 **Decisiones de Diseño y Justificación (Rationale):**
 > ⚠️ **Importante:** Todo artefacto debe tener una justificación que ayude al lector a entender el diagrama. Un diagrama sin justificación no será válido[cite: 87, 88].
 
-* **Patrón/Táctica 1:** [Ej. Patrón BLoC / MVC / Singleton]
-    * **Justificación (Rationale):** [Explica por qué elegiste este patrón y cómo resuelve un problema específico en la app].
-* **Patrón/Táctica 2:** [Nombre]
-    * **Justificación (Rationale):** [Explicación].
-
+* **Sport Events Feature (Play View):**
+    * **MVVC**: The funcionality is divided into three layes (Model, View and View Model) for separating responsabilites and improving maintainability. In this case, the ViewModel manages businness logic and states, View draws the UI and Model has the representation of data.
+    * **Singleton Pattern**: It only exists one instance of EventsRepository for using a single point of access and avoiding creating unnecesary instances in the different components that use FireStore. The dependency injection is simplified with Provider.
+    * **Repository Pattern**: The conection to firebase is managed by the EventsRepository. This separates documents and querys from the logic used in the feature.
+    * **Encapsulation tactic**: The different widgets and controllers have encapsuled logic and states that can only be changed through exposed methods. This reduces coupling and improves reusability ( e.g in the case of UI components like event cards or chips).
 ---
 
 ## 4. List of Implemented Features (IF)
