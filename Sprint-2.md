@@ -16,7 +16,7 @@
 [cite_start]*Descripción y diagrama del diseño de nuestro stack/pipeline de analítica[cite: 16, 83]. [cite_start](Debe ser implementado en el sistema [cite: 80]).*
 
 **Diagrama:**
-![Diagrama del Pipeline](URL_DE_TU_IMAGEN_AQUI)
+![Diagrama del Pipeline](../images/datapipeline.drawio.png)
 *(Asegúrate de subir una imagen clara, no pixelada ni ilegible ).*
 
 **Descripción del Pipeline:**
