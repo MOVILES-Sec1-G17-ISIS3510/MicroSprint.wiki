@@ -51,6 +51,6 @@
 
 * [cite_start]✅ **Autenticación:** [Describe la funcionalidad que permite la autenticación de usuarios [cite: 30, 128]].
 * **External Services:**
-    * **Play View:** Allows the user to search and register to a sport event given a modality (casual or tournament) and a sport. Also, the user can create a sport event. This funcionality gets information from firebase and updates a row in the sport events storage when registering a user.
+    * **Play View:** Allows the user to search and register to a sport event given a modality (casual or tournament) and a sport. Also, the user can create a sport event. This funcionality gets and sends information to firebase and updates a row in the sport events storage when registering a user.
 
 [cite_start]*(Nota interna para el equipo: Si tu subgrupo es de 2 personas, pueden elegir entre implementar la funcionalidad de sensores o la de context-aware [cite: 132]).*
