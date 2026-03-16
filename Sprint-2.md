@@ -42,13 +42,15 @@
 ---
 
 ## 4. List of Implemented Features (IF)
-[cite_start]*Lista de todas las funcionalidades implementadas en este sprint[cite: 15, 89]. [cite_start](Requisito obligatorio para poder presentar el Viva-Voce [cite: 91]).*
 
 * [cite_start]✅ **Sensores:** [Describe la funcionalidad que usa al menos un sensor del teléfono [cite: 25, 120]].
 * [cite_start]✅ **Preguntas Tipo 2:** [Describe la funcionalidad que responde a preguntas tipo 2 [cite: 26, 122]].
 * [cite_start]✅ **Context-Aware:** [Describe la funcionalidad que es consciente del contexto [cite: 27, 124]].
-* [cite_start]✅ **Smart Feature:** [Describe la funcionalidad considerada "inteligente" [cite: 28, 126]].
+* **Smart Feature:**
+    * **Recommended Events:** Given the preferences and interactions of a user the backend builds a set of inferred preferences that is used for recommending active sport events to the user in the home section. This funcionality uses data from interactions related to sport events for personalizing the recommended events each user gets.
+
 * [cite_start]✅ **Autenticación:** [Describe la funcionalidad que permite la autenticación de usuarios [cite: 30, 128]].
-* [cite_start]✅ **Servicios Externos:** [Describe la funcionalidad que usa servicios externos, conectada al backend y diferente a la autenticación [cite: 31, 130, 131]].
+* **Servicios Externos:**
+    * **Play View:** Allows the user to search and register to a sport event given a modality (casual or tournament) and a sport. Also, the user can create a sport event. This funcionality gets information from firebase and updates a row in the sport events storage when registering a user.
 
 [cite_start]*(Nota interna para el equipo: Si tu subgrupo es de 2 personas, pueden elegir entre implementar la funcionalidad de sensores o la de context-aware [cite: 132]).*
