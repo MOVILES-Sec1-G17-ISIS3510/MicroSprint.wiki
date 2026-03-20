@@ -35,39 +35,16 @@
  
 ## Pipeline Description
  
-The analytics pipeline is structured in **three continuous phases**, from data capture to business visualization:
+The analytics pipeline is structured in **three zones**, from client-side data capture to business intelligence consumption:
  
-**Phase 1 — Client-Side Capture**
-On the mobile device, the **Firebase SDK** is integrated into both the Flutter and Kotlin implementations. Every relevant user interaction — sport category views, event registrations, notification clicks, match joins, coaching bookings — triggers a structured telemetry event that is sent to Google Cloud Platform in real time. Events follow a consistent schema to ensure downstream consistency.
+**Zone 1 — Client Side**
+The mobile app (Flutter / Kotlin) integrates the **Firebase Event Tracking SDK**. Every relevant user interaction — sport category views, event registrations, notification clicks, match joins, and coaching bookings — is captured as a structured telemetry event. These events are transmitted securely to Google Cloud Platform via **HTTPS**.
  
-**Phase 2 — Storage and Transformation**
-**Google Analytics** receives the raw event stream and stores it in a **BigQuery Data Lake**. Scheduled SQL queries run periodically to transform and aggregate the raw event data into clean, processed tables. Each processed table corresponds to a specific business question domain (e.g., daily active users by sport, registration counts, coaching readiness gaps).
+**Zone 2 — Google Cloud Platform (GCP)**
+**Google Analytics** receives the raw event stream and performs an automatic **raw data export** to **BigQuery**, where events are stored in a **Data Lake** (raw, unprocessed tables). From there, **Scheduled Queries** run periodically to transform and aggregate the raw data into clean **Processed Data** tables. Each processed table is scoped to a specific business question domain — for example, daily active users by sport (BQ1), event registration counts (BQ2), and per-user sport preference history (BQ3–BQ6).
  
-**Phase 3 — Business Intelligence and Visualization**
-**Looker Studio** connects to the processed BigQuery tables and generates **interactive dashboards** that allow the Analytics Persona to monitor and answer each implemented BQ. Dashboards are organized by question type (Type 1 telemetry, Type 2 user behavior) and refresh automatically as new data is processed.
- 
-```
-[Mobile App (Flutter / Kotlin)]
-        │
-        │  Firebase SDK — structured event logs
-        ▼
-[Google Analytics]
-        │
-        │  Raw event stream
-        ▼
-[BigQuery — Data Lake]
-        │
-        │  Scheduled transformation queries
-        ▼
-[BigQuery — Processed Tables]
-        │
-        │  Live connection
-        ▼
-[Looker Studio — Interactive Dashboards]
-        │
-        ▼
-[Analytics Persona — BQ Answers]
-```
+**Zone 3 — Business Intelligence (BI)**
+**Looker** connects to the processed BigQuery tables via **Data Querying** and populates interactive **Dashboards**. These dashboards are consumed by the **Analytics Persona**, who uses them to monitor platform health, answer the implemented BQs, and inform data-driven product decisions. Dashboards refresh automatically as new scheduled query results become available.
  
 ---
  
