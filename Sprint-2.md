@@ -30,7 +30,7 @@
 ## Diagram
  
 <p align="center">
-  <img width="700" alt="Analytics Pipeline Diagram" src="[INSERT_PIPELINE_DIAGRAM_URL_HERE]" />
+  <img width="600" alt="Analytics pipeline" src="https://raw.githubusercontent.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/main/images/datapipeline.drawio.png" />
 </p>
  
 ## Pipeline Description
