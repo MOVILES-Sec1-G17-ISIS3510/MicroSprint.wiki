@@ -362,6 +362,72 @@ A Quick Activity section exists in Home with contextual messaging. The current i
 
 NFC-based attendance registration is not evidenced in the current Flutter repository for Sprint 2 and is scoped for a future sprint or the parallel Kotlin implementation.
 
+### Social Module (Kotlin)
+
+**Feature: Communities and Clans - Discovery, Membership, and Moderation**
+
+The Kotlin app implements a full Communities flow in `CommunitiesMainScreen` and `CommunityDetailModal`, backed by Firestore and Room cache. Users can search/filter communities, create new communities, and join existing ones. The owner is created as admin, and member/channel counters are updated with transactional consistency.
+
+Implemented capabilities include:
+
+- Community creation with default `general` channel
+- Join community with member count update in transaction
+- Admin member removal with transactional member count decrement
+- Feed announcements and comments inside each community
+- Room cache for communities and recent channel messages (fast fallback render)
+
+### Social Communication (Kotlin)
+
+**Feature: Community Channels - Chat, Reactions, and Message History**
+
+Inside each community, users can create channels, send messages, react with emoji, and load older messages. Reactions are persisted per user in Firestore and toggled/replaced transactionally to avoid inconsistent counts.
+
+Implemented capabilities include:
+
+- Channel creation with transactional `channelCount` update
+- Real-time message load for selected channel
+- Pagination for older messages (`loadOlderChannelMessages`)
+- Emoji reactions per user with safe increment/decrement logic
+
+### Retos Module (Kotlin)
+
+**Feature: Challenges - Real-Time Feed, Creation, and Participation**
+
+The Kotlin Retos tab reads from Firestore `challenges` with snapshot listeners, supports type/sport filtering, allows challenge creation, and supports joining challenges with participant/progress updates.
+
+Implemented capabilities include:
+
+- Real-time challenge synchronization from Firestore
+- Challenge creation with authenticated `createdBy` and participant bootstrap
+- Join challenge flow updating `participants`, `participantsCount`, and `progressByUser`
+- Instrumented challenge actions for analytics logging
+
+### Coaches Module (Kotlin)
+
+**Feature: Coaches Marketplace, Reviews, and Class Booking**
+
+The Kotlin Profesores flow allows students to browse/filter coaches, open detailed profiles, submit reviews, and initiate class booking requests. Users can also become coaches through a builder-based profile creation flow. Navigation includes class booking and coach dashboard views.
+
+Implemented capabilities include:
+
+- Coaches list with sport filtering
+- Coach profile with reviews and rating updates
+- Become-a-coach flow using `ProfesorBuilder`
+- Class booking form and submission (`BookClassScreen`)
+- Coach dashboard view (`CoachDashboardScreen`)
+
+### Community Wall (Kotlin)
+
+**Feature: Wall Feed with Text/Image Posts (Firestore + Firebase Storage)**
+
+The Kotlin Wall screen supports publishing text and image posts. Image posts are captured from camera preview, uploaded to Firebase Storage, and then published to Firestore as tweet entries. The wall is loaded in descending timestamp order with live updates.
+
+### Push Notifications Baseline (Kotlin)
+
+**Feature: FCM Permission + Topic Subscription Bootstrap**
+
+The Kotlin app requests Android notification runtime permission (API 33+) and subscribes the device to the `all` FCM topic when permission is granted. This provides the baseline notification plumbing for future targeted notification flows.
+
 ---
 
 # 5. Team Member Contributions
