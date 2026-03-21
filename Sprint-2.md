@@ -66,7 +66,7 @@ The Home screen queries the user's `inferredPreferences` and prioritizes active 
 ## 3.1 General Architecture Diagram
 
 <p align="center">
-  <img width="700" alt="General Architecture Diagram" src="[INSERT_ARCHITECTURE_DIAGRAM_URL_HERE]" />
+  <img width="700" alt="General Architecture Diagram" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/general_architecture.svg" />
 </p>
 
 **Rationale:**  
