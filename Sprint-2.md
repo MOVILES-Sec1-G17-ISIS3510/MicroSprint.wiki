@@ -12,14 +12,14 @@
 
 > All implemented BQs are drawn from the full list defined in the Sprint 1 deliverable. Each BQ is implemented in the analytics system as part of the pipeline described in Section 2.
 
-| ID | Business Question | Type | Rationale |
-| :--- | :--- | :--- | :--- |
-| BQ1 | What is the daily count of unique users interacting with each specific sport category (Soccer, Running, etc.)? | Type 1 | This is a core telemetry question that monitors the health and reach of the platform across disciplines. It detects low-traffic categories that may require UI/UX or marketing adjustments and ensures server resources are allocated efficiently to the most demanded sports modules. |
-| BQ2 | What is the daily count of successful event registrations across all sport categories? | Type 1 | Monitors the total success signals from the enrollment flow. A sudden drop in registrations serves as an immediate alert of backend failures or UX friction in the registration process. |
-| BQ3 | What is the most frequently scheduled sport by the user in their training and coaching history? | Type 2 | Identifies each student's primary discipline from historical activity logs. Allows the system to prioritize sport-specific content in the home feed, reducing visual noise and increasing engagement probability. |
-| BQ4 | What is the conversion percentage of automated notifications into effective tournament registrations? | Type 2 | Measures the success rate of the recommendation engine. Helps determine the overall impact of automated nudges on user commitment and enables optimization of notification triggers. |
-| BQ5 | How much time has elapsed since the last coaching or tutoring session for users with an upcoming tournament or challenge? | Type 2 | Identifies readiness gaps before competitions. Allows the platform to proactively suggest coaching services, improving competitive performance and coaching resource utilization. |
-| BQ6 | What is the available capacity of upcoming tournaments within the sport categories the user interacts with most? | Type 2 | Cross-references user interest with real-time event availability to prevent exclusion due to full occupancy. Triggers urgency-based notifications only for users with demonstrated intent. |
+| ID  | Business Question                                                                                                         | Type   | Rationale                                                                                                                                                                                                                                                                              |
+| :-- | :------------------------------------------------------------------------------------------------------------------------ | :----- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| BQ1 | What is the daily count of unique users interacting with each specific sport category (Soccer, Running, etc.)?            | Type 1 | This is a core telemetry question that monitors the health and reach of the platform across disciplines. It detects low-traffic categories that may require UI/UX or marketing adjustments and ensures server resources are allocated efficiently to the most demanded sports modules. |
+| BQ2 | What is the daily count of successful event registrations across all sport categories?                                    | Type 1 | Monitors the total success signals from the enrollment flow. A sudden drop in registrations serves as an immediate alert of backend failures or UX friction in the registration process.                                                                                               |
+| BQ3 | What is the most frequently scheduled sport by the user in their training and coaching history?                           | Type 2 | Identifies each student's primary discipline from historical activity logs. Allows the system to prioritize sport-specific content in the home feed, reducing visual noise and increasing engagement probability.                                                                      |
+| BQ4 | What is the conversion percentage of automated notifications into effective tournament registrations?                     | Type 2 | Measures the success rate of the recommendation engine. Helps determine the overall impact of automated nudges on user commitment and enables optimization of notification triggers.                                                                                                   |
+| BQ5 | How much time has elapsed since the last coaching or tutoring session for users with an upcoming tournament or challenge? | Type 2 | Identifies readiness gaps before competitions. Allows the platform to proactively suggest coaching services, improving competitive performance and coaching resource utilization.                                                                                                      |
+| BQ6 | What is the available capacity of upcoming tournaments within the sport categories the user interacts with most?          | Type 2 | Cross-references user interest with real-time event availability to prevent exclusion due to full occupancy. Triggers urgency-based notifications only for users with demonstrated intent.                                                                                             |
 
 > **Note:** No feedback was received from Sprint 1 that required changes to the BQ list. The questions above are implemented as-is from the Sprint 1 deliverable.
 
@@ -42,6 +42,7 @@ The app captures relevant user interactions across the Play and Home flows - spo
 
 **Zone 2 - Firebase Backend (Firestore + Cloud Functions)**  
 Firestore stores user profiles and sport events. Cloud Functions apply personalization business rules that update each user's `inferredPreferences` map by sport:
+
 - Event creation -> increases affinity for the creator's sport
 - Registration -> increases affinity for the registered event's sport
 - Cancellation -> decreases affinity for the cancelled event's sport
@@ -270,6 +271,7 @@ DAO interfaces centralize local persistence operations and keep SQL concerns out
 ---
 
 ### Authentication
+
 **Feature: Firebase Authentication - Email/Password + Profile Creation**
 
 Users can register and sign in using email and password via Firebase Authentication. On registration, a Firestore user document is created containing role, semester, academic program, primary sport, and an initialized `inferredPreferences` map. All protected features sit behind a reactive `AuthGate` that redirects unauthenticated users to the login screen automatically.
@@ -277,9 +279,11 @@ Users can register and sign in using email and password via Firebase Authenticat
 ---
 
 ### External Services
+
 **Feature: Sport Events - Play View (Firestore Integration)**
 
 The Play screen fetches active sport events from Firestore and allows users to filter by sport and modality. From the results list, users can:
+
 - Join an event (Firestore transaction validates capacity and duplicate registration)
 - Create a casual event (form writes to `sport_events`)
 - Receive explicit feedback in the UI for registration and creation results
@@ -287,6 +291,7 @@ The Play screen fetches active sport events from Firestore and allows users to f
 ---
 
 ### Smart Feature
+
 **Feature: Recommended Events - Home View (Preference-Based Personalization)**
 
 The Home screen recommended events section queries `inferredPreferences` and surfaces active events ranked by sport affinity. Events created by the user or already joined are excluded. A diversity tactic ensures variety across categories. Recommendations refresh on each screen load and support direct registration from the card.
@@ -294,9 +299,11 @@ The Home screen recommended events section queries `inferredPreferences` and sur
 ---
 
 ### Rule-Based Personalization Backend
+
 **Feature: Cloud Functions for Preference Inference and Maintenance**
 
 Implemented Cloud Functions include:
+
 - `onEventCreated`
 - `onUserRegistered` / `onUserCancelled`
 - `onSportSearched`
@@ -306,6 +313,7 @@ Implemented Cloud Functions include:
 ---
 
 ### Context-Aware (Baseline Implemented - Full Integration Pending)
+
 **Feature: Quick Activity Section - Home View**
 
 A Quick Activity section exists in Home with contextual messaging. The current implementation uses static interface content. Integration with live device sensors (GPS location, time-of-day) is scoped for the next iteration.
@@ -313,6 +321,7 @@ A Quick Activity section exists in Home with contextual messaging. The current i
 ---
 
 ### Sensors (Scoped for Next Iteration)
+
 **Feature: NFC-Based Match Check-In**
 
 NFC-based attendance registration is not evidenced in the current Flutter repository for Sprint 2 and is scoped for a future sprint or the parallel Kotlin implementation.
@@ -321,11 +330,11 @@ NFC-based attendance registration is not evidenced in the current Flutter reposi
 
 # 5. Team Member Contributions
 
-| Member | Sprint 2 Contributions |
-|---|---|
-| Andres Charry | BQ definition and telemetry tracking strategy; general architecture documentation |
-| Sebastian Rodriguez | Analytics and personalization pipeline design; Play View architecture documentation |
-| Juan Cardenas | Flutter implementation - Play View: event search, creation, and Firestore registration with transactional integrity |
-| Santiago Prieto | Flutter implementation - Home View: recommended events section, Quick Activity UI, and main navigation shell |
-| Julian Gonzalez | Social/UX component support; technical wiki documentation and formatting |
-| Juan Hernandez | User profile and role implementation; personalization logic support aligned with BQ3 and BQ6 |
+| Member              | Sprint 2 Contributions                                                                                              |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| Andres Charry       | BQ definition and telemetry tracking strategy; general architecture documentation                                   |
+| Sebastian Rodriguez | Analytics and personalization pipeline design; Play View architecture documentation                                 |
+| Juan Cardenas       | Flutter implementation - Play View: event search, creation, and Firestore registration with transactional integrity |
+| Santiago Prieto     | Flutter implementation - Home View: recommended events section, Quick Activity UI, and main navigation shell        |
+| Julian Gonzalez     | Social/UX component support; technical wiki documentation and formatting                                            |
+| Juan Hernandez      | User profile and role implementation; personalization logic support aligned with BQ3 and BQ6                        |
