@@ -35,45 +35,32 @@
  
 ## Pipeline Description
  
-The analytics pipeline is structured in **three continuous phases**, from data capture to business visualization:
+The pipeline implemented in Sprint 2 is oriented toward **real-time personalization** using Firebase, rather than a batch BI export. It operates across three zones:
  
-**Phase 1 — Client-Side Capture**
-On the mobile device, the **Firebase SDK** is integrated into both the Flutter and Kotlin implementations. Every relevant user interaction — sport category views, event registrations, notification clicks, match joins, coaching bookings — triggers a structured telemetry event that is sent to Google Cloud Platform in real time. Events follow a consistent schema to ensure downstream consistency.
+**Zone 1 — Client Side (Flutter App)**
+The app captures relevant user interactions across the Play and Home flows — sport searches, event creation, registration, and cancellation — and executes operations against Firestore and Cloud Functions via HTTPS.
  
-**Phase 2 — Storage and Transformation**
-**Google Analytics** receives the raw event stream and stores it in a **BigQuery Data Lake**. Scheduled SQL queries run periodically to transform and aggregate the raw event data into clean, processed tables. Each processed table corresponds to a specific business question domain (e.g., daily active users by sport, registration counts, coaching readiness gaps).
+**Zone 2 — Firebase Backend (Firestore + Cloud Functions)**
+Firestore stores user profiles and sport events. Cloud Functions apply personalization business rules that update each user's `inferredPreferences` map by sport:
+- **Event creation** → increases affinity for the creator's sport
+- **Registration** → increases affinity for the registered event's sport
+- **Cancellation** → decreases affinity for the cancelled event's sport
+- **Sport search** → registers an additional affinity signal
+- **Inactivity** → applies a periodic penalty to decay stale preferences
+- **Past events** → deactivated automatically by a scheduled function
  
-**Phase 3 — Business Intelligence and Visualization**
-**Looker Studio** connects to the processed BigQuery tables and generates **interactive dashboards** that allow the Analytics Persona to monitor and answer each implemented BQ. Dashboards are organized by question type (Type 1 telemetry, Type 2 user behavior) and refresh automatically as new data is processed.
+These rules feed the personalization engine without relying on external batch processing.
  
-```
-[Mobile App (Flutter / Kotlin)]
-        │
-        │  Firebase SDK — structured event logs
-        ▼
-[Google Analytics]
-        │
-        │  Raw event stream
-        ▼
-[BigQuery — Data Lake]
-        │
-        │  Scheduled transformation queries
-        ▼
-[BigQuery — Processed Tables]
-        │
-        │  Live connection
-        ▼
-[Looker Studio — Interactive Dashboards]
-        │
-        ▼
-[Analytics Persona — BQ Answers]
-```
+**Zone 3 — In-App Consumption (Home Recommendations)**
+The Home screen queries the user's `inferredPreferences` and prioritizes active events by highest sport affinity, excluding events the user created or already joined. A diversity tactic is applied to ensure variety across sport categories. Recommendations refresh on each screen load and support direct registration from the card.
+ 
+> **Clarification:** A full export to BigQuery and Looker dashboards for BI consumption is not evidenced in this repository for Sprint 2. The pipeline currently runs end-to-end within the Firebase ecosystem.
  
 ---
  
 # 3. Architectural Design (AD)
  
-> All architecture diagrams are accompanied by a rationale explaining the design decisions. A diagram without rationale is not valid per course guidelines.
+> All diagrams must be accompanied by a rationale. A diagram without rationale is not valid per course guidelines.
  
 ## 3.1 General Architecture Diagram
  
@@ -81,7 +68,15 @@ On the mobile device, the **Firebase SDK** is integrated into both the Flutter a
   <img width="700" alt="General Architecture Diagram" src="[INSERT_ARCHITECTURE_DIAGRAM_URL_HERE]" />
 </p>
  
-**Rationale:** The app follows a **client–backend separation** with Firebase as the primary backend-as-a-service. The mobile clients (Flutter for iOS/Android, Kotlin for Android) communicate with Firestore for persistent data, Firebase Authentication for identity management, Firebase Storage for media uploads (calisthenics videos/photos), and Google Analytics for telemetry. This architecture was chosen because it eliminates the need to manage custom servers, scales automatically under event load (relevant to QS-12), and integrates natively with the analytics pipeline defined in Section 2.
+**Rationale:**
+The solution follows a **client–managed-backend** architecture built on Firebase:
+ 
+- **Flutter** as the cross-platform mobile client (iOS and Android)
+- **Firebase Authentication** for session management and access control — unauthenticated users are redirected to the login screen via a reactive `AuthGate`
+- **Cloud Firestore** for persistent storage of user profiles, sport events, and inferred preferences
+- **Cloud Functions** for personalization business rules and scheduled maintenance tasks (past event deactivation, inactivity penalties)
+ 
+This architecture eliminates the need to manage custom servers, scales automatically under event load (relevant to QS-12), and centralizes personalization logic in the backend without requiring a dedicated ML infrastructure.
  
 ---
  
@@ -93,13 +88,13 @@ On the mobile device, the **Firebase SDK** is integrated into both the Flutter a
  
 **Design Patterns and Tactics Applied:**
  
-- **MVVM (Model–View–ViewModel):** The Play feature is divided into three layers with clear responsibilities. The **ViewModel** manages business logic and UI state (e.g., filtering matches by sport, handling registration state). The **View** is responsible exclusively for rendering the UI (match cards, sport filter chips, FAB). The **Model** holds data representations (SportEvent, MatchRegistration). This separation makes the feature independently testable and maintainable as new sports or modalities are added.
+- **Repository Pattern:** All Firestore interactions and Cloud Function calls within the events domain are encapsulated in `EventsRepository`. Presentation layers never reference Firestore directly — they request data and trigger operations exclusively through the repository interface. This decouples the data source from UI logic and makes the data layer independently replaceable.
  
-- **Singleton Pattern (EventsRepository):** A single instance of `EventsRepository` is created and shared across all components that need access to Firestore. This prevents duplicate connections, ensures a consistent data state across the Play, Home, and Social views, and simplifies dependency injection using Provider. If multiple instances were allowed, each would maintain its own listener, causing redundant network calls and inconsistent UI states.
+- **Presentation State in UI:** The Play screen manages filter state, search state, and registration results using `StatefulWidget` and `Future`-based rendering. Loading and error states are handled explicitly in the UI without a separate ViewModel layer, keeping the feature self-contained.
  
-- **Repository Pattern:** All Firestore interactions — queries for open matches, registrations, event creation — are encapsulated in `EventsRepository`. ViewModels never reference Firestore directly; they request data through the repository interface. This decouples the data source from the business logic, making it straightforward to swap Firestore for a different backend or add a local cache layer without touching the ViewModel or View code.
+- **Transactional Integrity:** User registration for an event uses a Firestore transaction that validates event existence, checks for duplicate registration, and verifies available capacity before confirming — ensuring no race conditions under concurrent access (directly addressing QS-10).
  
-- **Encapsulation Tactic:** Individual widgets and controllers expose only the methods necessary for external interaction, hiding their internal state. For example, an `EventCard` widget exposes an `onJoin` callback but manages its own loading and error states internally. This reduces coupling between components, improves reusability across Home and Play screens, and simplifies testing.
+- **Separation of Concerns:** UI components (screens and widgets), domain models (`SportEvent`, participant maps), data access (`EventsRepository`), and personalization rules (Cloud Functions) are maintained as independent layers with clearly defined interfaces.
  
 ---
  
@@ -111,15 +106,19 @@ On the mobile device, the **Firebase SDK** is integrated into both the Flutter a
  
 **Design Patterns and Tactics Applied:**
  
-- **MVVM:** The `AuthViewModel` holds the authentication state (logged in, loading, error) and exposes login/logout/register methods. Views observe the state and update reactively without containing any authentication logic.
+- **Repository Pattern:** `AuthRepository` encapsulates all Firebase Authentication calls and Firestore profile operations, translating Firebase-specific exceptions into domain-level errors that the controller can interpret without coupling to Firebase types.
  
-- **Firebase Authentication Integration:** Email/password and Google Sign-In are handled through the Firebase Auth SDK. The `AuthRepository` wraps Firebase calls and translates Firebase exceptions into domain-level errors that the ViewModel can interpret without coupling to Firebase-specific types.
+- **Controller + Provider:** `AuthController` manages loading state, error messages, and all login/register operations, exposing clean methods to the presentation layer. `ChangeNotifier` with Provider propagates state changes reactively to the UI.
  
-- **Observer Pattern:** The ViewModel listens to Firebase's `authStateChanges` stream. Any change in authentication state — login, logout, token expiry — automatically propagates to the UI without requiring polling or manual state management.
+- **Reactive Session Gate:** `AuthGate` listens to Firebase's `authStateChanges` stream. Any transition between authenticated and unauthenticated state — login, logout, token expiry — automatically navigates the user to the correct screen without polling or manual state management.
+ 
+- **Profile Bootstrap on Registration:** On successful registration, `AuthRepository` creates a Firestore user document containing role, semester, academic program, primary sport, and an initialized `inferredPreferences` map. This seeds the personalization engine from the first session.
+ 
+> **Note:** The current Flutter implementation supports email/password authentication. A Google Sign-In flow is not evidenced in this repository for Sprint 2.
  
 ---
  
-## 3.4 Feature Architecture — Smart Features (Running, Calisthenics, NFC Football)
+## 3.4 Feature Architecture — Smart Features (Personalized Event Recommendations)
  
 <p align="center">
   <img width="700" alt="Smart Features Architecture" src="[INSERT_SMART_FEATURES_DIAGRAM_URL_HERE]" />
@@ -127,67 +126,87 @@ On the mobile device, the **Firebase SDK** is integrated into both the Flutter a
  
 **Design Patterns and Tactics Applied:**
  
-- **Strategy Pattern (Smart Feature Dispatcher):** Each smart feature (Running Analysis, NFC Football Recommendations, Calisthenics AI Feedback) implements a shared `SmartFeatureStrategy` interface. The dispatcher selects the appropriate strategy based on the user's active sport context. This allows new smart features to be added without modifying existing ones.
+- **Rule-Based Personalization:** Cloud Functions implement explicit scoring rules that adjust each user's `inferredPreferences` map based on behavioral signals (creation, registration, cancellation, search, inactivity). This provides deterministic, auditable personalization without a black-box ML model.
  
-- **Sensor Abstraction Layer:** GPS (for running), NFC reader, and camera (for calisthenics video upload) are accessed through abstracted service classes rather than called directly from ViewModels. This isolates platform-specific sensor APIs and makes the feature portable between Flutter and Kotlin implementations.
+- **Scoring-Driven Ranking:** The Home recommendation query retrieves the user's top sport preferences by score, then fetches active events in those categories ordered by score and recency. Higher-affinity sports surface first.
  
-- **Offline-First with Local Cache (QS-04, QS-07):** Running session data and calisthenics exercise logs are first written to a local SQLite/Room cache. A background sync service uploads them to Firestore when connectivity is restored. This ensures no data is lost during offline workouts or low-battery situations.
+- **Diversity Tactic:** The final recommendation selection enforces variety across sport categories, preventing the feed from becoming monotonous if the user has a strong single-sport affinity.
+ 
+- **Exclusion Filters:** Events created by the user or events where the user is already registered are excluded from recommendations at query time, ensuring all surfaced content is actionable.
  
 ---
  
-## 3.5 Feature Architecture — Context-Aware Recommendations (Home View)
+## 3.5 Feature Architecture — Home View
  
 <p align="center">
-  <img width="700" alt="Context-Aware Architecture" src="[INSERT_CONTEXT_DIAGRAM_URL_HERE]" />
+  <img width="700" alt="Home Architecture" src="[INSERT_HOME_DIAGRAM_URL_HERE]" />
 </p>
  
 **Design Patterns and Tactics Applied:**
  
-- **Context Object Pattern:** A `UserContext` object aggregates all situational data — GPS coordinates, time of day, battery level, connectivity type, and active sport preferences — into a single, immutable snapshot. This snapshot is passed to the recommendation engine on each refresh, making the feature's behavior fully reproducible and testable.
+- **Reactive UI with Async Data:** The recommended events section performs an asynchronous Firestore query on load and rebuilds reactively using `FutureBuilder`. Loading and empty states are handled explicitly in the widget tree.
  
-- **Observer + Reactive UI:** The Home ViewModel subscribes to context changes (location updates, time changes) and triggers a recommendation refresh whenever a significant context shift is detected. The View reacts to the updated recommendation list without any imperative refresh calls.
+- **Card-Based Composition:** Home organizes its content — stats, Quick Activity cards, active challenges, recommended events, and upcoming matches — as independently composed widget components. This allows each section to be updated or reordered without affecting sibling components.
+ 
+- **Personalization-Driven Content:** The recommended events section is driven entirely by the user's `inferredPreferences` profile, making the Home screen output unique per user from the first session.
+ 
+> **Note:** The Quick Activity section in the current Flutter implementation is rendered with static interface content. Real-time integration with GPS location or device time sensors is not evidenced in this repository for Sprint 2 and is scoped as a future iteration.
  
 ---
  
 # 4. List of Implemented Features (IF)
  
-> This section lists all features implemented in Sprint 2. All features must be completed before the Viva-Voce.
- 
----
- 
-### ✅ Sensors
-**Feature: NFC-Based Match Check-In (Play View)**
-When a user arrives at a football match location, they tap their phone against an NFC tag placed at the venue. The app reads the NFC tag ID, validates it against the registered match location in Firestore, and confirms the player's attendance. The system then uses the confirmed roster to generate smart team composition recommendations (positions and team balance) based on each player's stored profile. This uses the device's **NFC sensor** and directly supports **Smart Feature 3.2** (Football Player Recommendations).
- 
----
- 
-### ✅ Type 2 Business Questions
-**Feature: Personalized Home Feed (Home View)**
-The home screen displays events and challenges dynamically ordered based on BQ3 — the user's most frequently scheduled sport derived from their historical training and coaching interactions. The ViewModel queries the user's activity log from Firestore and surfaces events matching their primary sport at the top of the Recommended For You section. This answers BQ3 in real time at the individual user level and is refreshed on each app open.
- 
----
- 
-### ✅ Context-Aware
-**Feature: Quick Activity Recommendations (Home View)**
-The app reads the device's **GPS location** and the current **time of day** to generate the Quick Activity section on the Home screen. It cross-references the user's location with the schedule of nearby campus facilities stored in Firestore and presents only activities that are realistically accessible given the user's available time and physical proximity. If the user is near "La Caneca" at 3:00 PM with an open 45-minute gap, the system surfaces the 5v5 match starting in 10 minutes rather than a 90-minute tournament. This feature directly implements **CAS Feature 1.3.1** from the MS7 value proposition.
- 
----
- 
-### ✅ Smart Feature
-**Feature: Recommended Events (Home View)**
-Given the preferences and interactions of a user, the backend builds a set of inferred sport preferences that are used to personalize the active sport events displayed in the Home section. The system analyzes event views, registrations, and challenge completions to weight sport categories and surfaces the most relevant events for each user. This implements **Smart Feature 3.1** (Running Performance Analysis) recommendations and the general personalization engine described in BQ3.
+> This list reflects the features observable in the current repository. Status annotations clarify what is fully implemented vs. scoped for a future sprint.
  
 ---
  
 ### ✅ Authentication
-**Feature: Firebase Authentication (Login / Register Flow)**
-Users can create an account using email and password or sign in with their Google account via Firebase Authentication. On first login, the app collects the user's sport preferences (used to seed the recommendation engine) and university information. Session state is persisted across app relaunches using Firebase's built-in token management. Unauthenticated users are redirected to the login screen on any attempt to access a protected feature (event registration, community join, coaching booking).
+**Feature: Firebase Authentication — Email/Password + Profile Creation**
+ 
+Users can register and sign in using email and password via Firebase Authentication. On registration, a Firestore user document is created containing role, semester, academic program, primary sport, and an initialized `inferredPreferences` map. All protected features sit behind a reactive `AuthGate` that redirects unauthenticated users to the login screen automatically.
  
 ---
  
 ### ✅ External Services
 **Feature: Sport Events — Play View (Firestore Integration)**
-The Play screen allows users to search for open matches filtered by sport (Soccer, Basketball, Tennis) and modality (Casual / Tournament). Available matches are fetched in real time from Firestore. Users can join an existing match (which updates the participant count atomically in Firestore) or create a new match using the creation wizard. The FAB triggers the creation flow, which writes a new document to the `sport_events` Firestore collection and notifies relevant community members via Firebase Cloud Messaging.
+ 
+The Play screen fetches active sport events from Firestore and allows users to filter by sport and modality. From the results list, users can:
+- **Join an event** — a Firestore transaction validates capacity and duplicate registration before confirming
+- **Create a casual event** — a form collects sport, modality, location, date, and participant limit, writing a new document to the `sport_events` collection
+- **Receive explicit feedback** — registration and creation results are communicated directly in the UI
+ 
+---
+ 
+### ✅ Smart Feature
+**Feature: Recommended Events — Home View (Preference-Based Personalization)**
+ 
+The Home screen's recommended events section queries the user's `inferredPreferences` and surfaces active events ranked by sport affinity. Events created by the user or already joined are excluded. A diversity selection tactic ensures variety across sport categories. Recommendations refresh on each screen load and support direct registration from the card.
+ 
+---
+ 
+### ✅ Rule-Based Personalization Backend
+**Feature: Cloud Functions for Preference Inference and Maintenance**
+ 
+Five Cloud Functions implement the personalization backend:
+- `onEventCreated` — increases creator's sport affinity
+- `onUserRegistered` / `onUserCancelled` — adjusts affinity on registration and cancellation
+- `onSportSearched` — registers an affinity signal from search behavior
+- `decayInactivePreferences` (scheduled) — applies periodic penalty to prevent preference staleness
+- `deactivatePastEvents` (scheduled) — marks past events as inactive automatically
+ 
+---
+ 
+### ⚠️ Context-Aware (Baseline Implemented — Full Integration Pending)
+**Feature: Quick Activity Section — Home View**
+ 
+A Quick Activity section is present in the Home screen presenting activity cards with contextual messaging (sport, duration, location label). The current implementation uses static interface content. Integration with live device sensors (GPS location, time-of-day) to dynamically filter and rank suggestions is scoped as the next implementation iteration.
+ 
+---
+ 
+### ⚠️ Sensors (Scoped for Next Iteration)
+**Feature: NFC-Based Match Check-In**
+ 
+NFC-based match attendance registration — where players tap their phone at a venue NFC tag to confirm participation and trigger smart team composition — is not evidenced in the current Flutter repository for Sprint 2. This feature is scoped for a future sprint or the parallel Kotlin implementation.
  
 ---
  
@@ -195,10 +214,9 @@ The Play screen allows users to search for open matches filtered by sport (Socce
  
 | Member | Sprint 2 Contributions |
 |---|---|
-| Andrés Charry | BQ implementation (BQ1, BQ2); Looker Studio dashboard setup; Architecture diagram — General Architecture |
-| Sebastian Rodriguez | Analytics pipeline design and BigQuery query implementation; Architecture diagram — Play View |
-| Juan Cardenas | Flutter implementation — Play View (sport events, match creation, Firestore integration); Architecture diagram — Smart Features |
-| Santiago Prieto | Flutter implementation — Home View (Quick Activity context-aware recommendations, personalized feed); Authentication flow |
-| Julian Gonzalez | Kotlin implementation — Social View and NFC match check-in sensor feature; Architecture diagram — Authentication |
-| Juan Hernandez | Kotlin implementation — Profes View and User Profile; BQ implementation (BQ3, BQ4); Architecture diagram — Context-Aware |
-[cite_start]*(Nota interna para el equipo: Si tu subgrupo es de 2 personas, pueden elegir entre implementar la funcionalidad de sensores o la de context-aware [cite: 132]).*
+| Andrés Charry | BQ definition and telemetry tracking strategy; general architecture documentation |
+| Sebastian Rodriguez | Analytics and personalization pipeline design; Play View architecture documentation |
+| Juan Cardenas | Flutter implementation — Play View: event search, creation, and Firestore registration with transactional integrity |
+| Santiago Prieto | Flutter implementation — Home View: recommended events section, Quick Activity UI, and main navigation shell |
+| Julian Gonzalez | Social/UX component support; technical wiki documentation and formatting |
+| Juan Hernandez | User profile and role implementation; personalization logic support aligned with BQ3 and BQ6 |
