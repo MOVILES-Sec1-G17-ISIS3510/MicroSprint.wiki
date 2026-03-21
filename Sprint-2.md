@@ -5,7 +5,7 @@
 **Team Members:** Andres Charry, Sebastian Rodriguez, Juan Cardenas, Santiago Prieto, Julian Gonzalez, Juan Hernandez  
 **Repository Flutter:** https://github.com/MOVILES-Sec1-G17-ISIS3510/UniandesSport-Flutter.git
 
-**Repository Kodlin:** https://github.com/MOVILES-Sec1-G17-ISIS3510/UniadesSport-Kotlin.git
+**Repository Kotlin:** https://github.com/MOVILES-Sec1-G17-ISIS3510/uniandesSports-Kotlin
 
 **Deadline:** March 14th, 2025
 
@@ -66,7 +66,7 @@ The Home screen queries the user's `inferredPreferences` and prioritizes active 
 
 > All diagrams must be accompanied by a rationale. A diagram without rationale is not valid per course guidelines.
 
-## 3.1 General Architecture Diagram
+## General Architecture Pattern
 
 <p align="center">
   <img width="700" alt="General Architecture Diagram" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/general_architecture.svg" />
@@ -82,9 +82,9 @@ The solution follows a client-managed-backend architecture built on Firebase:
 
 This architecture eliminates the need to manage custom servers, scales automatically under event load (relevant to QS-12), and centralizes personalization logic in the backend without requiring a dedicated ML infrastructure.
 
----
+## Flutter Design Patterns
 
-## 3.2 Feature Architecture - Sport Events (Play View)
+### Feature Architecture - Sport Events (Play View)
 
 <p align="center">
   <img width="700" alt="Play View Architecture" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/play_view_architecture.svg" />
@@ -97,9 +97,7 @@ This architecture eliminates the need to manage custom servers, scales automatic
 - **Transactional Integrity:** User registration for an event uses a Firestore transaction that validates event existence, checks duplicate registration, and verifies available capacity before confirming.
 - **Separation of Concerns:** UI components, domain models (`SportEvent`, participant maps), data access (`EventsRepository`), and personalization rules (Cloud Functions) are maintained as independent layers with clearly defined interfaces.
 
----
-
-## 3.3 Feature Architecture - User Authentication
+### Feature Architecture - User Authentication
 
 <p align="center">
   <img width="700" alt="Authentication Architecture" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/auth_architecture.svg" />
@@ -114,9 +112,7 @@ This architecture eliminates the need to manage custom servers, scales automatic
 
 > **Note:** The current Flutter implementation supports email/password authentication. A Google Sign-In flow is not evidenced in this repository for Sprint 2.
 
----
-
-## 3.4 Feature Architecture - Smart Features (Personalized Event Recommendations)
+### Feature Architecture - Smart Features (Personalized Event Recommendations)
 
 <p align="center">
   <img width="700" alt="Smart Features Architecture" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/smart_features_architecture.svg" />
@@ -129,9 +125,7 @@ This architecture eliminates the need to manage custom servers, scales automatic
 - **Diversity Tactic:** Final recommendation selection enforces variety across sport categories.
 - **Exclusion Filters:** Events created by the user or already joined are excluded from recommendations at query time.
 
----
-
-## 3.5 Feature Architecture - Home View
+### Feature Architecture - Home View
 
 <p align="center">
   <img width="700" alt="Home Architecture" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/home_view_architecture.svg" />
@@ -145,125 +139,138 @@ This architecture eliminates the need to manage custom servers, scales automatic
 
 > **Note:** The Quick Activity section in the current Flutter implementation is rendered with static interface content. Live integration with GPS/time sensors is not evidenced in this repository for Sprint 2 and is scoped for a future iteration.
 
----
+## Kotlin design patterns
 
-## 3.6 MVVM + DAO (General Architectural Pattern)
+### Cross-Cutting Kotlin Patterns
 
-### 3.6.1 MVVM Architecture (App-Wide)
-
-```mermaid
-flowchart TB
-    subgraph P["Presentation Layer (Jetpack Compose)"]
-        UI1["Auth Screens"]
-        UI2["Main Tabs / Play / Social / Coaching / Wall"]
-        UI3["Feature Screens"]
-    end
-
-    subgraph VM["ViewModel Layer (MVVM)"]
-        AVM["AuthViewModel"]
-        FVM["Feature ViewModels"]
-        LVM["LogViewModel"]
-    end
-
-    subgraph D["Data Layer"]
-        direction TB
-        subgraph LOCAL["Local Data (Room Cache)"]
-            DAO["Feature DAOs"]
-            ROOM["Room Database (SQLite)"]
-        end
-        subgraph REMOTE["Remote Data (Firebase)"]
-            AUTH["Firebase Auth"]
-            FS["Firestore"]
-            ST["Firebase Storage"]
-            FCM["Firebase Messaging (Push)"]
-            AN["Firebase Analytics / Crashlytics"]
-        end
-    end
-
-    UI1 --> AVM
-    UI2 --> FVM
-    UI3 --> FVM
-    UI2 --> LVM
-
-    FVM --> DAO
-    DAO --> ROOM
-    ROOM --> FVM
-
-    AVM --> AUTH
-    FVM --> FS
-    FVM --> ST
-    FVM --> FCM
-    LVM --> AN
-    FS --> FVM
-```
+The Kotlin app uses MVVM with reactive state and interface-based ViewModel contracts across tabs.
 
 ```mermaid
 flowchart LR
-    U["User Interaction"]
-    V["View (Compose)"]
-    VM["ViewModel (StateFlow)"]
-    M["Model (Data)"]
+  UI[Compose Screen]
+  VMIF[ViewModel Interface]
+  VMFB[Firestore ViewModel]
+  VMDummy[Dummy ViewModel]
+  Data[Firebase and/or Room]
 
-    U -->|input| V
-    V -->|observe| VM
-    VM -->|state update| V
-    V -->|actions| VM
-    VM -->|business logic| M
-    M -->|changes| VM
+  UI --> VMIF
+  VMIF --> VMFB
+  VMIF --> VMDummy
+  VMFB --> Data
 ```
 
-**Rationale:**  
-MVVM separates rendering, state/business logic, and data concerns. This improves maintainability, testability, and feature scalability. `StateFlow` keeps UI synchronized with state changes without manual refresh logic.
+### 1. MVVM + Observer (StateFlow)
 
-### 3.6.2 DAO + Room Cache Pattern (General)
+**What it solves:** separates UI rendering from business logic and keeps screens reactive through `collectAsState`.
+
+**Rationale:** this pattern improves maintainability and testability by isolating presentation logic in ViewModels and keeping Compose screens focused on rendering. It also reduces UI inconsistency because StateFlow propagates a single source of truth.
+
+```mermaid
+flowchart LR
+  Screen[Compose Screen] --> VMInterface[ViewModel Interface]
+  VMInterface --> VMImpl[Firestore or Dummy ViewModel]
+  VMImpl --> State[StateFlow]
+  State --> Screen
+```
+
+Used in screens:
+- `CommunitiesMainScreen`
+- `CommunityDetailModal`
+- `RetosScreen`
+- `ProfesoresScreen`
+
+### 2. Strategy via Interface Contract (Dependency Inversion)
+
+**What it solves:** screens depend on abstractions, not concrete data providers, enabling test/demo swaps (`Firestore` vs `Dummy`).
+
+**Rationale:** depending on interfaces lowers coupling and enables replacement of implementations without changing screen code. This supports faster testing, easier prototyping, and cleaner long-term evolution of data access logic.
 
 ```mermaid
 flowchart TB
-    subgraph ROOM["Room Database (SQLite)"]
-        TABLE1["Communities Table"]
-        TABLE2["Posts Table"]
-        TABLE3["Messages Table"]
-        TABLE4["Members Table"]
-    end
-
-    subgraph DAOS["DAO Interfaces"]
-        DAO1["CommunitiesDao"]
-        DAO2["PostsDao"]
-        DAO3["MessagesDao"]
-        DAO4["MembersDao"]
-    end
-
-    TABLE1 --> DAO1
-    TABLE2 --> DAO2
-    TABLE3 --> DAO3
-    TABLE4 --> DAO4
+  UI[Screen] --> IF[ViewModel Interface]
+  IF --> FB[Firestore Implementation]
+  IF --> DM[Dummy Implementation]
 ```
+
+Used in screens:
+- `CommunitiesMainScreen`
+- `CommunityDetailModal`
+- `RetosScreen`
+- `ProfesoresScreen`
+
+### 3. DAO + Cache-First (Room)
+
+**What it solves:** fast first paint from local cache and background sync from Firestore for Social data.
+
+**Rationale:** local-first reads improve perceived performance and user experience under unstable networks, while background synchronization preserves data freshness. Separating persistence in DAO keeps SQL concerns outside UI and domain flows.
 
 ```mermaid
 sequenceDiagram
-    participant UI as Compose Screen
-    participant VM as ViewModel
-    participant DAO as Feature DAO
-    participant Room as Room SQLite
-    participant FS as Firestore
+  participant UI as Community Screens
+  participant VM as FirestoreCommunitiesViewModel
+  participant DAO as CommunitiesCacheDao
+  participant FS as Firestore
 
-    UI->>VM: loadData(id)
-    VM->>DAO: query(id)
-    DAO->>Room: SELECT * FROM table
-    Room-->>DAO: cached data
-    DAO-->>VM: Flow<Data>
-    VM-->>UI: render cached state
-
-    Note over VM: Background refresh
-    VM->>FS: fetch fresh data
-    FS-->>VM: latest data
-    VM->>DAO: insertOrUpdate()
-    DAO->>Room: UPDATE table
-    VM-->>UI: emit updated state
+  UI->>VM: load data
+  VM->>DAO: read cache
+  DAO-->>VM: cached data
+  VM-->>UI: render fast
+  VM->>FS: fetch fresh
+  VM->>DAO: update cache
+  VM-->>UI: refresh state
 ```
 
-**Rationale:**  
-DAO interfaces centralize local persistence operations and keep SQL concerns out of UI/business layers. Combined with cache-first reads from Room and background sync from Firestore, this pattern improves perceived performance, resilience under unstable connectivity, and long-term maintainability.
+Used in screens:
+- `CommunitiesMainScreen`
+- `CommunityDetailModal`
+
+### 4. Strategy Pattern (Retos)
+
+**What it solves:** encapsulates progress calculation logic so it can change without touching card UI.
+
+**Rationale:** encapsulating calculation rules in a strategy class avoids duplicating progress logic in UI components and allows future extension (different progress formulas per challenge type) with minimal impact.
+
+```mermaid
+flowchart LR
+  Card[ChallengeCard] --> Strategy[ProgressStrategy]
+  Strategy --> Default[DefaultProgressStrategy]
+```
+
+Used in screens:
+- `RetosScreen`
+
+### 5. Factory Method (Retos)
+
+**What it solves:** centralizes challenge creation rules for different challenge types.
+
+**Rationale:** challenge construction logic is concentrated in creator classes, which improves consistency and prevents invalid object initialization across the app. It also simplifies adding new challenge variants.
+
+```mermaid
+flowchart LR
+  Creator[RetoCreator] --> Individual[IndividualRetoCreator]
+  Creator --> Team[TeamRetoCreator]
+  Individual --> Reto[Reto]
+  Team --> Reto
+```
+
+Used in screens:
+- `RetosScreen`
+
+### 6. Builder Pattern (Profes)
+
+**What it solves:** creates complex `Profesor` objects step-by-step and enforces required fields/rules before submit.
+
+**Rationale:** a builder makes multi-field object creation explicit and safer by validating required inputs before object creation. This reduces errors in form flows and preserves domain invariants for new coach profiles.
+
+```mermaid
+flowchart LR
+  Screen[ProfesoresScreen] --> Builder[ProfesorBuilder]
+  Builder --> Coach[Profesor]
+  Coach --> VM[ProfesoresViewModel]
+```
+
+Used in screens:
+- `ProfesoresScreen`
 
 ---
 
@@ -271,15 +278,11 @@ DAO interfaces centralize local persistence operations and keep SQL concerns out
 
 > This list reflects the features observable in the current repository. Status annotations clarify what is fully implemented vs. scoped for a future sprint.
 
----
-
 ### Authentication
 
 **Feature: Firebase Authentication - Email/Password + Profile Creation**
 
 Users can register and sign in using email and password via Firebase Authentication. On registration, a Firestore user document is created containing role, semester, academic program, primary sport, and an initialized `inferredPreferences` map. All protected features sit behind a reactive `AuthGate` that redirects unauthenticated users to the login screen automatically.
-
----
 
 ### External Services
 
@@ -291,15 +294,11 @@ The Play screen fetches active sport events from Firestore and allows users to f
 - Create a casual event (form writes to `sport_events`)
 - Receive explicit feedback in the UI for registration and creation results
 
----
-
 ### Smart Feature
 
 **Feature: Recommended Events - Home View (Preference-Based Personalization)**
 
 The Home screen recommended events section queries `inferredPreferences` and surfaces active events ranked by sport affinity. Events created by the user or already joined are excluded. A diversity tactic ensures variety across categories. Recommendations refresh on each screen load and support direct registration from the card.
-
----
 
 ### Rule-Based Personalization Backend
 
@@ -313,15 +312,11 @@ Implemented Cloud Functions include:
 - `decayInactivePreferences` (scheduled)
 - `deactivatePastEvents` (scheduled)
 
----
-
 ### Context-Aware (Baseline Implemented - Full Integration Pending)
 
 **Feature: Quick Activity Section - Home View**
 
 A Quick Activity section exists in Home with contextual messaging. The current implementation uses static interface content. Integration with live device sensors (GPS location, time-of-day) is scoped for the next iteration.
-
----
 
 ### Sensors (Scoped for Next Iteration)
 
