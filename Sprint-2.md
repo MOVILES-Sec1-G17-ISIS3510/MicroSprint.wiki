@@ -177,6 +177,7 @@ flowchart LR
 ```
 
 **Design patterns and tactics implemented in Play (Kotlin):**
+
 - **MVVM + Observer:** `PlayScreen` consumes `events`, `isLoading`, and `selectedSport` via `collectAsState` from `PlayViewModelInterface`.
 - **Strategy Pattern:** filter behavior is selected dynamically with `AllActiveEventsStrategy` and `SportFilterStrategy` via `EventFilterStrategy`.
 - **Factory Method:** event creation is centralized in `EventFactory.createEvent(...)`, ensuring consistent defaults (timestamps, status, creator as first participant).
@@ -185,6 +186,7 @@ flowchart LR
 - **Transactional Integrity:** `joinEvent(...)` uses Firestore `runTransaction` to validate capacity and prevent duplicate participants.
 
 Used in screens:
+
 - `PlayScreen`
 
 ### 1. MVVM + Observer (StateFlow)
