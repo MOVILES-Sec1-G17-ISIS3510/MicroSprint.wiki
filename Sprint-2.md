@@ -1,221 +1,26 @@
-# Sprint 2 – App Implementation
- 
-**Course:** ISIS-3510: Construcción de Aplicaciones Móviles
-**Team Members:** Andrés Charry, Sebastian Rodriguez, Juan Cardenas, Santiago Prieto, Julian Gonzalez, Juan Hernandez
-**Deadline:** March 14th, 2025
- 
----
- 
-# 1. Business Questions (BQs)
- 
-> All BQs are carried forward from Sprint 1. Implementation status below reflects evidence from the current repository codebase.
- 
-| ID | Business Question | Type | Implementation Status |
-| :--- | :--- | :--- | :--- |
-| BQ1 | What is the daily count of unique users interacting with each specific sport category (Soccer, Running, etc.)? | Type 1 | Partial. Sport search signals are registered in the backend via Cloud Function, but daily aggregation tables are not yet present in this repository. |
-| BQ2 | What is the daily count of successful event registrations across all sport categories? | Type 1 | Partial. Transactional registration records and participant count updates exist in Firestore; a dedicated daily analytics table is not yet implemented. |
-| BQ3 | What is the most frequently scheduled sport by the user in their training and coaching history? | Type 2 | **Implemented.** The Home screen uses inferred user preferences (`inferredPreferences`) to personalize and rank recommended events by sport affinity. |
-| BQ4 | What is the conversion percentage of automated notifications into effective tournament registrations? | Type 2 | Not evidenced in this repository for Sprint 2. |
-| BQ5 | How much time has elapsed since the last coaching or tutoring session for users with an upcoming tournament or challenge? | Type 2 | Not evidenced in this repository for Sprint 2. |
-| BQ6 | What is the available capacity of upcoming tournaments within the sport categories the user interacts with most? | Type 2 | Partial. The system manages available spots and validates capacity at registration time via a Firestore transaction. |
- 
-> **Note:** The BQ list is unchanged from Sprint 1. This table reflects the implementation state as observed in the current codebase.
- 
----
- 
-# 2. Analytics and Personalization Pipeline
- 
-## Diagram
- 
-<p align="center">
-  <img width="700" alt="Analytics and personalization pipeline" src="[INSERT_PIPELINE_DIAGRAM_URL_HERE]" />
-</p>
- 
-## Pipeline Description
- 
-The pipeline implemented in Sprint 2 is oriented toward **real-time personalization** using Firebase, rather than a batch BI export. It operates across three zones:
- 
-**Zone 1 — Client Side (Flutter App)**
-The app captures relevant user interactions across the Play and Home flows — sport searches, event creation, registration, and cancellation — and executes operations against Firestore and Cloud Functions via HTTPS.
- 
-**Zone 2 — Firebase Backend (Firestore + Cloud Functions)**
-Firestore stores user profiles and sport events. Cloud Functions apply personalization business rules that update each user's `inferredPreferences` map by sport:
-- **Event creation** → increases affinity for the creator's sport
-- **Registration** → increases affinity for the registered event's sport
-- **Cancellation** → decreases affinity for the cancelled event's sport
-- **Sport search** → registers an additional affinity signal
-- **Inactivity** → applies a periodic penalty to decay stale preferences
-- **Past events** → deactivated automatically by a scheduled function
- 
-These rules feed the personalization engine without relying on external batch processing.
- 
-**Zone 3 — In-App Consumption (Home Recommendations)**
-The Home screen queries the user's `inferredPreferences` and prioritizes active events by highest sport affinity, excluding events the user created or already joined. A diversity tactic is applied to ensure variety across sport categories. Recommendations refresh on each screen load and support direct registration from the card.
- 
-> **Clarification:** A full export to BigQuery and Looker dashboards for BI consumption is not evidenced in this repository for Sprint 2. The pipeline currently runs end-to-end within the Firebase ecosystem.
- 
----
- 
-# 3. Architectural Design (AD)
- 
-> All diagrams must be accompanied by a rationale. A diagram without rationale is not valid per course guidelines.
- 
-## 3.1 General Architecture Diagram
- 
-<p align="center">
-  <img width="700" alt="General Architecture Diagram" src="[INSERT_ARCHITECTURE_DIAGRAM_URL_HERE]" />
-</p>
- 
-**Rationale:**
-The solution follows a **client–managed-backend** architecture built on Firebase:
- 
-- **Flutter** as the cross-platform mobile client (iOS and Android)
-- **Firebase Authentication** for session management and access control — unauthenticated users are redirected to the login screen via a reactive `AuthGate`
-- **Cloud Firestore** for persistent storage of user profiles, sport events, and inferred preferences
-- **Cloud Functions** for personalization business rules and scheduled maintenance tasks (past event deactivation, inactivity penalties)
- 
-This architecture eliminates the need to manage custom servers, scales automatically under event load (relevant to QS-12), and centralizes personalization logic in the backend without requiring a dedicated ML infrastructure.
- 
----
- 
-## 3.2 Feature Architecture — Sport Events (Play View)
- 
-<p align="center">
-  <img width="700" alt="Play View Architecture" src="[INSERT_PLAY_ARCHITECTURE_DIAGRAM_URL_HERE]" />
-</p>
- 
-**Design Patterns and Tactics Applied:**
- 
-- **Repository Pattern:** All Firestore interactions and Cloud Function calls within the events domain are encapsulated in `EventsRepository`. Presentation layers never reference Firestore directly — they request data and trigger operations exclusively through the repository interface. This decouples the data source from UI logic and makes the data layer independently replaceable.
- 
-- **Presentation State in UI:** The Play screen manages filter state, search state, and registration results using `StatefulWidget` and `Future`-based rendering. Loading and error states are handled explicitly in the UI without a separate ViewModel layer, keeping the feature self-contained.
- 
-- **Transactional Integrity:** User registration for an event uses a Firestore transaction that validates event existence, checks for duplicate registration, and verifies available capacity before confirming — ensuring no race conditions under concurrent access (directly addressing QS-10).
- 
-- **Separation of Concerns:** UI components (screens and widgets), domain models (`SportEvent`, participant maps), data access (`EventsRepository`), and personalization rules (Cloud Functions) are maintained as independent layers with clearly defined interfaces.
- 
----
- 
-## 3.3 Feature Architecture — User Authentication
- 
-<p align="center">
-  <img width="700" alt="Authentication Architecture" src="[INSERT_AUTH_DIAGRAM_URL_HERE]" />
-</p>
- 
-**Design Patterns and Tactics Applied:**
- 
-- **Repository Pattern:** `AuthRepository` encapsulates all Firebase Authentication calls and Firestore profile operations, translating Firebase-specific exceptions into domain-level errors that the controller can interpret without coupling to Firebase types.
- 
-- **Controller + Provider:** `AuthController` manages loading state, error messages, and all login/register operations, exposing clean methods to the presentation layer. `ChangeNotifier` with Provider propagates state changes reactively to the UI.
- 
-- **Reactive Session Gate:** `AuthGate` listens to Firebase's `authStateChanges` stream. Any transition between authenticated and unauthenticated state — login, logout, token expiry — automatically navigates the user to the correct screen without polling or manual state management.
- 
-- **Profile Bootstrap on Registration:** On successful registration, `AuthRepository` creates a Firestore user document containing role, semester, academic program, primary sport, and an initialized `inferredPreferences` map. This seeds the personalization engine from the first session.
- 
-> **Note:** The current Flutter implementation supports email/password authentication. A Google Sign-In flow is not evidenced in this repository for Sprint 2.
- 
----
- 
-## 3.4 Feature Architecture — Smart Features (Personalized Event Recommendations)
- 
-<p align="center">
-  <img width="700" alt="Smart Features Architecture" src="[INSERT_SMART_FEATURES_DIAGRAM_URL_HERE]" />
-</p>
- 
-**Design Patterns and Tactics Applied:**
- 
-- **Rule-Based Personalization:** Cloud Functions implement explicit scoring rules that adjust each user's `inferredPreferences` map based on behavioral signals (creation, registration, cancellation, search, inactivity). This provides deterministic, auditable personalization without a black-box ML model.
- 
-- **Scoring-Driven Ranking:** The Home recommendation query retrieves the user's top sport preferences by score, then fetches active events in those categories ordered by score and recency. Higher-affinity sports surface first.
- 
-- **Diversity Tactic:** The final recommendation selection enforces variety across sport categories, preventing the feed from becoming monotonous if the user has a strong single-sport affinity.
- 
-- **Exclusion Filters:** Events created by the user or events where the user is already registered are excluded from recommendations at query time, ensuring all surfaced content is actionable.
- 
----
- 
-## 3.5 Feature Architecture — Home View
- 
-<p align="center">
-  <img width="700" alt="Home Architecture" src="[INSERT_HOME_DIAGRAM_URL_HERE]" />
-</p>
- 
-**Design Patterns and Tactics Applied:**
- 
-- **Reactive UI with Async Data:** The recommended events section performs an asynchronous Firestore query on load and rebuilds reactively using `FutureBuilder`. Loading and empty states are handled explicitly in the widget tree.
- 
-- **Card-Based Composition:** Home organizes its content — stats, Quick Activity cards, active challenges, recommended events, and upcoming matches — as independently composed widget components. This allows each section to be updated or reordered without affecting sibling components.
- 
-- **Personalization-Driven Content:** The recommended events section is driven entirely by the user's `inferredPreferences` profile, making the Home screen output unique per user from the first session.
- 
-> **Note:** The Quick Activity section in the current Flutter implementation is rendered with static interface content. Real-time integration with GPS location or device time sensors is not evidenced in this repository for Sprint 2 and is scoped as a future iteration.
- 
----
- 
-# 4. List of Implemented Features (IF)
- 
-> This list reflects the features observable in the current repository. Status annotations clarify what is fully implemented vs. scoped for a future sprint.
- 
----
- 
-### ✅ Authentication
-**Feature: Firebase Authentication — Email/Password + Profile Creation**
- 
-Users can register and sign in using email and password via Firebase Authentication. On registration, a Firestore user document is created containing role, semester, academic program, primary sport, and an initialized `inferredPreferences` map. All protected features sit behind a reactive `AuthGate` that redirects unauthenticated users to the login screen automatically.
- 
----
- 
-### ✅ External Services
-**Feature: Sport Events — Play View (Firestore Integration)**
- 
-The Play screen fetches active sport events from Firestore and allows users to filter by sport and modality. From the results list, users can:
-- **Join an event** — a Firestore transaction validates capacity and duplicate registration before confirming
-- **Create a casual event** — a form collects sport, modality, location, date, and participant limit, writing a new document to the `sport_events` collection
-- **Receive explicit feedback** — registration and creation results are communicated directly in the UI
- 
----
- 
-### ✅ Smart Feature
-**Feature: Recommended Events — Home View (Preference-Based Personalization)**
- 
-The Home screen's recommended events section queries the user's `inferredPreferences` and surfaces active events ranked by sport affinity. Events created by the user or already joined are excluded. A diversity selection tactic ensures variety across sport categories. Recommendations refresh on each screen load and support direct registration from the card.
- 
----
- 
-### ✅ Rule-Based Personalization Backend
-**Feature: Cloud Functions for Preference Inference and Maintenance**
- 
-Five Cloud Functions implement the personalization backend:
-- `onEventCreated` — increases creator's sport affinity
-- `onUserRegistered` / `onUserCancelled` — adjusts affinity on registration and cancellation
-- `onSportSearched` — registers an affinity signal from search behavior
-- `decayInactivePreferences` (scheduled) — applies periodic penalty to prevent preference staleness
-- `deactivatePastEvents` (scheduled) — marks past events as inactive automatically
- 
----
- 
-### ⚠️ Context-Aware (Baseline Implemented — Full Integration Pending)
-**Feature: Quick Activity Section — Home View**
- 
-A Quick Activity section is present in the Home screen presenting activity cards with contextual messaging (sport, duration, location label). The current implementation uses static interface content. Integration with live device sensors (GPS location, time-of-day) to dynamically filter and rank suggestions is scoped as the next implementation iteration.
- 
----
- 
-### ⚠️ Sensors (Scoped for Next Iteration)
-**Feature: NFC-Based Match Check-In**
- 
-NFC-based match attendance registration — where players tap their phone at a venue NFC tag to confirm participation and trigger smart team composition — is not evidenced in the current Flutter repository for Sprint 2. This feature is scoped for a future sprint or the parallel Kotlin implementation.
- 
----
- 
-# 5. Team Member Contributions
- 
-| Member | Sprint 2 Contributions |
-|---|---|
-| Andrés Charry | BQ definition and telemetry tracking strategy; general architecture documentation |
-| Sebastian Rodriguez | Analytics and personalization pipeline design; Play View architecture documentation |
-| Juan Cardenas | Flutter implementation — Play View: event search, creation, and Firestore registration with transactional integrity |
-| Santiago Prieto | Flutter implementation — Home View: recommended events section, Quick Activity UI, and main navigation shell |
-| Julian Gonzalez | Social/UX component support; technical wiki documentation and formatting |
-| Juan Hernandez | User profile and role implementation; personalization logic support aligned with BQ3 and BQ6 |
-[cite_start]*(Nota interna para el equipo: Si tu subgrupo es de 2 personas, pueden elegir entre implementar la funcionalidad de sensores o la de context-aware [cite: 132]).*
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Sprint 2 – App Implementation</h1>
+<p><strong>Course:</strong> ISIS-3510: Construcción de Aplicaciones Móviles
+<strong>Team Name:</strong> MOVILES-Sec1-G17-ISIS3510
+<strong>Team Members:</strong> Andrés Charry, Sebastian Rodriguez, Juan Cardenas, Santiago Prieto, Julian Gonzalez, Juan Hernandez
+<strong>Repository Link:</strong> https://github.com/MOVILES-Sec1-G17-ISIS3510/UniandesSport-Flutter
+<strong>Deadline:</strong> March 14th, 2025</p>
+<hr>
+<h1>1. Business Questions (BQs)</h1>
+<blockquote>
+<p>All BQs are carried forward from Sprint 1. Implementation status below reflects evidence from the current repository codebase.</p>
+</blockquote>
+
+ID | Business Question | Type | Implementation Status
+-- | -- | -- | --
+BQ1 | What is the daily count of unique users interacting with each specific sport category (Soccer, Running, etc.)? | Type 1 | Partial. Sport search signals are registered in the backend via Cloud Function, but daily aggregation tables are not yet present in this repository.
+BQ2 | What is the daily count of successful event registrations across all sport categories? | Type 1 | Partial. Transactional registration records and participant count updates exist in Firestore; a dedicated daily analytics table is not yet implemented.
+BQ3 | What is the most frequently scheduled sport by the user in their training and coaching history? | Type 2 | Implemented. The Home screen uses inferred user preferences (inferredPreferences) to personalize and rank recommended events by sport affinity.
+BQ4 | What is the conversion percentage of automated notifications into effective tournament registrations? | Type 2 | Not evidenced in this repository for Sprint 2.
+BQ5 | How much time has elapsed since the last coaching or tutoring session for users with an upcoming tournament or challenge? | Type 2 | Not evidenced in this repository for Sprint 2.
+BQ6 | What is the available capacity of upcoming tournaments within the sport categories the user interacts with most? | Type 2 | Partial. The system manages available spots and validates capacity at registration time via a Firestore transaction.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
