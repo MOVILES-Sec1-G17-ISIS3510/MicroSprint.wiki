@@ -84,7 +84,7 @@ This architecture eliminates the need to manage custom servers, scales automatic
 ## 3.2 Feature Architecture - Sport Events (Play View)
 
 <p align="center">
-  <img width="700" alt="Play View Architecture" src="[INSERT_PLAY_ARCHITECTURE_DIAGRAM_URL_HERE]" />
+  <img width="700" alt="Play View Architecture" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/play_view_architecture.svg" />
 </p>
 
 **Design Patterns and Tactics Applied:**
@@ -99,7 +99,7 @@ This architecture eliminates the need to manage custom servers, scales automatic
 ## 3.3 Feature Architecture - User Authentication
 
 <p align="center">
-  <img width="700" alt="Authentication Architecture" src="[INSERT_AUTH_DIAGRAM_URL_HERE]" />
+  <img width="700" alt="Authentication Architecture" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/auth_architecture.svg" />
 </p>
 
 **Design Patterns and Tactics Applied:**
@@ -116,7 +116,7 @@ This architecture eliminates the need to manage custom servers, scales automatic
 ## 3.4 Feature Architecture - Smart Features (Personalized Event Recommendations)
 
 <p align="center">
-  <img width="700" alt="Smart Features Architecture" src="[INSERT_SMART_FEATURES_DIAGRAM_URL_HERE]" />
+  <img width="700" alt="Smart Features Architecture" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/smart_features_architecture.svg" />
 </p>
 
 **Design Patterns and Tactics Applied:**
@@ -131,7 +131,7 @@ This architecture eliminates the need to manage custom servers, scales automatic
 ## 3.5 Feature Architecture - Home View
 
 <p align="center">
-  <img width="700" alt="Home Architecture" src="[INSERT_HOME_DIAGRAM_URL_HERE]" />
+  <img width="700" alt="Home Architecture" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/home_view_architecture.svg" />
 </p>
 
 **Design Patterns and Tactics Applied:**
