@@ -3,8 +3,10 @@
 **Course:** ISIS-3510: Construccion de Aplicaciones Moviles  
 **Team Number:** 17  
 **Team Members:** Andres Charry, Sebastian Rodriguez, Juan Cardenas, Santiago Prieto, Julian Gonzalez, Juan Hernandez  
-**Repository Flutter:** https://github.com/MOVILES-Sec1-G17-ISIS3510/UniandesSport-Flutter.git 
-**Repository Kodlin:** https://github.com/MOVILES-Sec1-G17-ISIS3510/UniadesSport-Kotlin.git 
+**Repository Flutter:** https://github.com/MOVILES-Sec1-G17-ISIS3510/UniandesSport-Flutter.git
+
+**Repository Kodlin:** https://github.com/MOVILES-Sec1-G17-ISIS3510/UniadesSport-Kotlin.git
+
 **Deadline:** March 14th, 2025
 
 ---
