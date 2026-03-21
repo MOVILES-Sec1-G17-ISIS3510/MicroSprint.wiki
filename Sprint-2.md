@@ -174,6 +174,7 @@ flowchart LR
 ```
 
 Used in screens:
+
 - `CommunitiesMainScreen`
 - `CommunityDetailModal`
 - `RetosScreen`
@@ -193,6 +194,7 @@ flowchart TB
 ```
 
 Used in screens:
+
 - `CommunitiesMainScreen`
 - `CommunityDetailModal`
 - `RetosScreen`
@@ -221,6 +223,7 @@ sequenceDiagram
 ```
 
 Used in screens:
+
 - `CommunitiesMainScreen`
 - `CommunityDetailModal`
 
@@ -237,6 +240,7 @@ flowchart LR
 ```
 
 Used in screens:
+
 - `RetosScreen`
 
 ### 5. Factory Method (Retos)
@@ -254,6 +258,7 @@ flowchart LR
 ```
 
 Used in screens:
+
 - `RetosScreen`
 
 ### 6. Builder Pattern (Profes)
@@ -270,6 +275,7 @@ flowchart LR
 ```
 
 Used in screens:
+
 - `ProfesoresScreen`
 
 ---
