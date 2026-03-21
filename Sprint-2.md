@@ -7,6 +7,8 @@
 
 **Repository Kotlin:** https://github.com/MOVILES-Sec1-G17-ISIS3510/uniandesSports-Kotlin
 
+**Kanban:** https://github.com/orgs/MOVILES-Sec1-G17-ISIS3510/projects/4/views/1
+
 **Deadline:** March 14th, 2025
 
 ---
