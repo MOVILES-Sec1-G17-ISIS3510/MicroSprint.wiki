@@ -1,9 +1,10 @@
 # Sprint 2 - App Implementation
 
 **Course:** ISIS-3510: Construccion de Aplicaciones Moviles  
-**Team Name:** [Nombre del equipo]  
+**Team Number:** 17  
 **Team Members:** Andres Charry, Sebastian Rodriguez, Juan Cardenas, Santiago Prieto, Julian Gonzalez, Juan Hernandez  
-**Repository Link:** [Link al repositorio]  
+**Repository Flutter:** https://github.com/MOVILES-Sec1-G17-ISIS3510/UniandesSport-Flutter.git 
+**Repository Kodlin:** https://github.com/MOVILES-Sec1-G17-ISIS3510/UniadesSport-Kotlin.git 
 **Deadline:** March 14th, 2025
 
 ---
