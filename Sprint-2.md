@@ -159,6 +159,34 @@ flowchart LR
   VMFB --> Data
 ```
 
+### Play Feature (Kotlin) - Implemented Architecture
+
+**What it solves:** defines a reactive and performant flow for listing, filtering, joining, and creating sport events in the Play tab.
+
+**Rationale:** the current Kotlin implementation combines maintainability and runtime efficiency: screens consume reactive state from a ViewModel contract, filtering logic is encapsulated as strategies, event creation is centralized through a factory, UI formatting is adapted from domain models, and reads are optimized through cache with TTL.
+
+```mermaid
+flowchart LR
+  UI[PlayScreen] --> VMIF[PlayViewModelInterface]
+  VMIF --> VM[FirestorePlayViewModel]
+  VM --> Cache[EventCacheRepository]
+  Cache --> FS[Firestore events]
+  VM --> Strat[EventFilterStrategy]
+  VM --> Factory[EventFactory]
+  UI --> Adapter[EventUIAdapter]
+```
+
+**Design patterns and tactics implemented in Play (Kotlin):**
+- **MVVM + Observer:** `PlayScreen` consumes `events`, `isLoading`, and `selectedSport` via `collectAsState` from `PlayViewModelInterface`.
+- **Strategy Pattern:** filter behavior is selected dynamically with `AllActiveEventsStrategy` and `SportFilterStrategy` via `EventFilterStrategy`.
+- **Factory Method:** event creation is centralized in `EventFactory.createEvent(...)`, ensuring consistent defaults (timestamps, status, creator as first participant).
+- **Adapter (and UI formatting layer):** `EventUIAdapter` transforms raw `Event` data into UI-ready values (`formattedDate`, participants fraction, `isFull`).
+- **Cache Proxy / Repository with TTL:** `EventCacheRepository` avoids redundant Firestore reads and supports invalidation after writes.
+- **Transactional Integrity:** `joinEvent(...)` uses Firestore `runTransaction` to validate capacity and prevent duplicate participants.
+
+Used in screens:
+- `PlayScreen`
+
 ### 1. MVVM + Observer (StateFlow)
 
 **What it solves:** separates UI rendering from business logic and keeps screens reactive through `collectAsState`.
