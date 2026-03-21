@@ -429,8 +429,13 @@ The Kotlin Wall screen supports publishing text and image posts. Image posts are
 The Kotlin app requests Android notification runtime permission (API 33+) and subscribes the device to the `all` FCM topic when permission is granted. This provides the baseline notification plumbing for future targeted notification flows.
 
 ---
+# 5. Ethics Video
 
-# 5. Team Member Contributions
+
+**Video link:** [Sprint 2 Ethics Reflection – YouTube](https://youtu.be/SMr8N1QkERU)
+
+---
+# 6. Team Member Contributions
 
 | Member              | Sprint 2 Contributions                                                                                              |
 | ------------------- | ------------------------------------------------------------------------------------------------------------------- |
