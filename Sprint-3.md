@@ -76,6 +76,7 @@
 | Stored Data | Mechanism | Justification |
 |-------------|-----------|---------------|
 | Pending channel messages | Room database | Keeps the latest app data available offline and stores pending messages until they can be synchronized on reconnect. |
+| FCM topic subscriptions | SharedPreferences | Stores the subscribed community topics so the app can restore FCM subscriptions across launches without using a full database. |
  
 ---
  
