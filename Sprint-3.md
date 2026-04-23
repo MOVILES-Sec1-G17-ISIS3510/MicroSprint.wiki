@@ -41,11 +41,11 @@
  
 > Describe each scenario where the app must operate without internet access or under intermittent connectivity. Show how the app behaves in each case.
  
-#### Scenario 1 – [Name]
+#### Scenario 1 – Channel chat while offline
  
-- **Description:** 
-- **Expected behavior:** 
-- **Evidence (screenshot / screen recording):** 
+- **Description:** The user opens a community channel after losing internet connection, or loses connectivity while already inside the channel. The chat must continue showing the last cached messages from Room and the composer must remain available so the user can keep writing and sending messages.
+- **Expected behavior:** A yellow "Trying to reconnect" banner appears below the message list with a loading indicator. The message composer stays enabled, and any new message the user sends is stored locally as a pending message until the app can sync it.
+- **Evidence (screenshot / screen recording):** Screenshot or recording of the channel view showing the offline banner, cached messages, and the enabled message composer while the device has no internet.
 #### Scenario 2 – [Name]
  
 - **Description:** 
@@ -57,7 +57,9 @@
  
 | Decision | Rationale |
 |----------|-----------|
-| | |
+| Local queue + optimistic updates + sync on reconnect | When the user sends a message offline, the app stores it locally in Room as a pending message and shows it immediately in the UI. Once connectivity is restored, WorkManager syncs the queued messages with Firebase and the channel is refreshed so the latest server data is visible. |
+|||
+|||
  
 ---
  
@@ -67,7 +69,7 @@
  
 | Stored Data | Mechanism | Justification |
 |-------------|-----------|---------------|
-| | | |
+| Pending channel messages | Room database | Keeps the latest app data available offline and stores pending messages until they can be synchronized on reconnect. |
  
 ---
  
