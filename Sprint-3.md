@@ -45,8 +45,11 @@
  
 - **Description:** The user opens a community channel after losing internet connection, or loses connectivity while already inside the channel. The chat must continue showing the last cached messages from Room and the composer must remain available so the user can keep writing and sending messages.
 - **Expected behavior:** A yellow "Trying to reconnect" banner appears below the message list with a loading indicator. The message composer stays enabled, and any new message the user sends is stored locally as a pending message until the app can sync it.
-- **Evidence (screenshot / screen recording):** Screenshot or recording of the channel view showing the offline banner, cached messages, and the enabled message composer while the device has no internet.
-#### Scenario 2 – [Name]
+- **Evidence (screenshot / screen recording):**
+<img width="738" height="225" alt="image" src="https://github.com/user-attachments/assets/e13223ec-927c-44e3-aecc-25d43e4e9fc4" />
+<img width="738" height="242" alt="image" src="https://github.com/user-attachments/assets/5c621441-e28c-4168-8190-12a78468e13b" />
+
+
  
 - **Description:** 
 - **Expected behavior:** 
