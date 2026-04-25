@@ -12,6 +12,8 @@
 
 **Kanban:** https://github.com/orgs/MOVILES-Sec1-G17-ISIS3510/projects/4/views/1
 
+**Ethics video:** https://www.youtube.com/watch?v=mFDnPPlPAW0
+
 **Deadline:** April 25th, 2025
 
 ---
