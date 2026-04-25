@@ -138,5 +138,25 @@ Kodlin
   <img alt="Channel offline banner" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint3/flutterissues.png" style="max-width:100%; height:auto; display:block; margin:12px auto;" />
 <p align="center">
   <img alt="Channel offline banner" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint3/usegitprojects.png" style="max-width:100%; height:auto; display:block; margin:12px auto;" />
+
 - Linked issues and PRs per delivered functionality
+<p align="center">
+  <img alt="Channel offline banner" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint3/flutterpullrequest.png" style="max-width:100%; height:auto; display:block; margin:12px auto;" />
+
+<p align="center">
+  <img alt="Channel offline banner" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint3/flutterpullrequest2.png" style="max-width:100%; height:auto; display:block; margin:12px auto;" />
+
+<p align="center">
+  <img alt="Channel offline banner" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint3/flutterpullrequest3.png" style="max-width:100%; height:auto; display:block; margin:12px auto;" />
+
 - Merge history with reviewers and branch policy evidence
+
+<p align="center">
+  <img alt="Channel offline banner" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint3/flutterbranches.png" style="max-width:100%; height:auto; display:block; margin:12px auto;" />
+
+<p align="center">
+  <img alt="Channel offline banner" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint3/flutterhistoryofbranches.png" style="max-width:100%; height:auto; display:block; margin:12px auto;" />
+
+<p align="center">
+  <img alt="Channel offline banner" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint3/flutterhistoryofbranches2.png" style="max-width:100%; height:auto; display:block; margin:12px auto;" />
+
