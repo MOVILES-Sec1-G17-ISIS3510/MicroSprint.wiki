@@ -125,41 +125,27 @@
 > Include screenshots of the Kanban board, milestones, issues, and merge requests used throughout the sprint.
 
 **Kotlin**
-- Kanban board with Sprint 3 columns and issue movement
-<img width="1918" height="969" alt="image" src="https://github.com/user-attachments/assets/ca13c5f7-29f6-41be-9318-5292b922c52d" />
+- Kanban board with Sprint 3 columns and issue movement  
+  ![Kanban Board](https://github.com/user-attachments/assets/ca13c5f7-29f6-41be-9318-5292b922c52d)
 
-- Linked issues and PRs per delivered functionality
-<img width="1919" height="927" alt="image" src="https://github.com/user-attachments/assets/bba3c8df-f339-4809-a92c-aa1007b85cda" />
-<img width="1919" height="967" alt="image" src="https://github.com/user-attachments/assets/c5b0151e-3b2f-4d94-b72d-8958c9fe28ec" />
+- Linked issues and PRs per delivered functionality  
+  ![Issues 1](https://github.com/user-attachments/assets/bba3c8df-f339-4809-a92c-aa1007b85cda)  
+  ![Issues 2](https://github.com/user-attachments/assets/c5b0151e-3b2f-4d94-b72d-8958c9fe28ec)
 
-- Merge history with reviewers and branch policy evidence
-<img width="379" height="701" alt="image" src="https://github.com/user-attachments/assets/9101f1bf-317c-4821-a697-761a4a28976a" />
-
+- Merge history with reviewers and branch policy evidence  
+  ![Merge History](https://github.com/user-attachments/assets/9101f1bf-317c-4821-a697-761a4a28976a)
 
 **Flutter**
-- Kanban board with Sprint 3 columns and issue movement
-<p align="center">
-  <img alt="Flutter Issues" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint3/flutterissues.png" style="max-width:100%; height:auto; display:block; margin:12px auto;" />
-<p align="center">
-  <img alt="Git Projects" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint3/usegitprojects.png" style="max-width:100%; height:auto; display:block; margin:12px auto;" />
+- Kanban board with Sprint 3 columns and issue movement  
+  ![Flutter Issues](https://raw.githubusercontent.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/main/images/Sprint3/flutterissues.png)  
+  ![Git Projects](https://raw.githubusercontent.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/main/images/Sprint3/usegitprojects.png)
 
-- Linked issues and PRs per delivered functionality
-<p align="center">
-  <img alt="Flutter PR 1" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint3/flutterpullrequest.png" style="max-width:100%; height:auto; display:block; margin:12px auto;" />
+- Linked issues and PRs per delivered functionality  
+  ![Flutter PR 1](https://raw.githubusercontent.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/main/images/Sprint3/flutterpullrequest.png)  
+  ![Flutter PR 2](https://raw.githubusercontent.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/main/images/Sprint3/flutterpullrequest2.png)  
+  ![Flutter PR 3](https://raw.githubusercontent.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/main/images/Sprint3/flutterpullrequest3.png)
 
-<p align="center">
-  <img alt="Flutter PR 2" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint3/flutterpullrequest2.png" style="max-width:100%; height:auto; display:block; margin:12px auto;" />
-
-<p align="center">
-  <img alt="Flutter PR 3" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint3/flutterpullrequest3.png" style="max-width:100%; height:auto; display:block; margin:12px auto;" />
-
-- Merge history with reviewers and branch policy evidence
-
-<p align="center">
-  <img alt="Flutter Branches" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint3/flutterbranches.png" style="max-width:100%; height:auto; display:block; margin:12px auto;" />
-
-<p align="center">
-  <img alt="Flutter History 1" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint3/flutterhistoryofbranches.png" style="max-width:100%; height:auto; display:block; margin:12px auto;" />
-
-<p align="center">
-  <img alt="Flutter History 2" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint3/flutterhistoryofbranches2.png" style="max-width:100%; height:auto; display:block; margin:12px auto;" />
+- Merge history with reviewers and branch policy evidence  
+  ![Flutter Branches](https://raw.githubusercontent.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/main/images/Sprint3/flutterbranches.png)  
+  ![Flutter History 1](https://raw.githubusercontent.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/main/images/Sprint3/flutterhistoryofbranches.png)  
+  ![Flutter History 2](https://raw.githubusercontent.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/main/images/Sprint3/flutterhistoryofbranches2.png)
