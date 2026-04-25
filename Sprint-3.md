@@ -126,8 +126,15 @@
 
 **Kotlin**
 - Kanban board with Sprint 3 columns and issue movement
+<img width="1918" height="969" alt="image" src="https://github.com/user-attachments/assets/ca13c5f7-29f6-41be-9318-5292b922c52d" />
+
 - Linked issues and PRs per delivered functionality
+<img width="1919" height="927" alt="image" src="https://github.com/user-attachments/assets/bba3c8df-f339-4809-a92c-aa1007b85cda" />
+<img width="1919" height="967" alt="image" src="https://github.com/user-attachments/assets/c5b0151e-3b2f-4d94-b72d-8958c9fe28ec" />
+
 - Merge history with reviewers and branch policy evidence
+<img width="379" height="701" alt="image" src="https://github.com/user-attachments/assets/9101f1bf-317c-4821-a697-761a4a28976a" />
+
 
 **Flutter**
 - Kanban board with Sprint 3 columns and issue movement
