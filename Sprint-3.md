@@ -126,10 +126,13 @@
 ## 7. Git Flow Evidence
 > Include screenshots of the Kanban board, milestones, issues, and merge requests used throughout the sprint.
 
+Kodlin
 - Kanban board with Sprint 3 columns and issue movement
 - Linked issues and PRs per delivered functionality
 - Merge history with reviewers and branch policy evidence
-- Milestone completion snapshot
-- Evidence of commits tied to offline/caching/concurrency tasks
 
-*(Add images here)*
+Flutter
+Kodlin
+- Kanban board with Sprint 3 columns and issue movement
+- Linked issues and PRs per delivered functionality
+- Merge history with reviewers and branch policy evidence
