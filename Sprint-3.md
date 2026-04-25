@@ -134,5 +134,9 @@ Kodlin
 Flutter
 Kodlin
 - Kanban board with Sprint 3 columns and issue movement
+<p align="center">
+  <img alt="Channel offline banner" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint3/flutterissues.png" style="max-width:100%; height:auto; display:block; margin:12px auto;" />
+<p align="center">
+  <img alt="Channel offline banner" src="https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint3/usegitprojects.png" style="max-width:100%; height:auto; display:block; margin:12px auto;" />
 - Linked issues and PRs per delivered functionality
 - Merge history with reviewers and branch policy evidence
