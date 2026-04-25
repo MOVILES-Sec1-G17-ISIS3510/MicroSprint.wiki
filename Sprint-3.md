@@ -17,7 +17,7 @@
 ---
 
 ## 1. Delivered Functionalities
-> List all features delivered in this sprint, including those carried over from Sprint 2.
+> List all features delivered in this sprint, including those carried over from Sprint 2. Focus on architecture strategies (Caching, Concurrency, Connectivity, Local Storage).
 
 | # | Functionality | Status | Owner |
 |---|---|---|---|
@@ -26,14 +26,14 @@
 | 3 | Local persistence of community topic subscriptions for FCM notifications | ✅ Done | Sebastian Rodriguez |
 | 4 | Step-based challenge progress (permission + sensor baseline + sync flow) | ✅ Done | Juan Cardenas |
 | 5 | Smart challenge recommendation engine (scoring + explainable reason) | ✅ Done | Sebastian Rodriguez |
-| **6** | **AI-Driven Progress Tracking for Challenges (Text/Voice to Progress sync)** | **✅ Done** | **Andres Charry** |
+| **6** | **Offline-First Challenge Tracking Queue (Eventual Connectivity & Local Storage)** | **✅ Done** | **Andres Charry** |
 | 7 | Challenge reviews with stars, comments, optional image, and voice input | ✅ Done | Julian Gonzalez |
 | 8 | Smart real-time challenge notification on creation (Cloud Functions + FCM targeting) | ✅ Done | Santiago Prieto |
 | 9 | FCM token lifecycle sync to user profile (initial token + refresh updates) | ✅ Done | Sebastian Rodriguez |
-| **10** | **Vision AI for Calisthenics Pose Feedback in Play module** | **✅ Done** | **Andres Charry** |
+| **10** | **Asynchronous Vision AI Pose Analysis (Multi-threading & LRU Caching)** | **✅ Done** | **Andres Charry** |
 | 11 | Pending reviews local queue with sync on reconnect (offline-first write) | ✅ Done | Juan Hernandez |
 | 12 | Connectivity-aware UX in coaches/challenges (offline banner + sync feedback) | ✅ Done | Santiago Prieto |
-| **13** | **Retos Tab feed with filtering, joining, and real-time offline-first support** | **✅ Done** | **Andres Charry** |
+| **13** | **Challenge Feed RAM/Disk Caching (Network falling back to cache strategy)** | **✅ Done** | **Andres Charry** |
 
 ---
 
@@ -66,11 +66,11 @@
 
 #### Scenario 3 - Submitting a Track Record for Challenge Progress while Offline (Andres Charry)
 - **Description:** The user finishes a workout in an area with poor signal and tries to use the AI "Track Record" feature to update their challenge progress.
-- **Expected behavior:** Applying the **Cache then network** strategy. The app avoids *Anti-pattern #1 (Blocked App)* and *Anti-pattern #9 (Unexpected background result)*. The UI immediately shows a "Syncing..." state. The track text is queued locally. Once the connection is restored, the `AiReviewViewModel` processes the track in the background and a notification informs the user that their progress was successfully updated. 
+- **Expected behavior:** Applying the **Cache then network** strategy. The app avoids *Anti-pattern #1 (Blocked App)* and *Anti-pattern #9 (Unexpected background result)*. The UI immediately shows a "Syncing..." state. The track text is queued locally using SharedPreferences/Room. Once the connection is restored, the track is processed in the background and a notification informs the user that their progress was successfully updated. 
 
 #### Scenario 4 - Calisthenics Pose Analysis with no Connection (Andres Charry)
 - **Description:** The user takes a photo of their calisthenics pose and requests AI feedback, but the device loses internet connectivity.
-- **Expected behavior:** Applying the **Network Only** strategy (since the heavy OpenAI Vision model runs in the cloud). To avoid *Anti-pattern #3 (Non-informative message)* and *Anti-pattern #8 (Unclear behavior)*, the app explicitly warns the user immediately: *"No internet connection. The AI needs the cloud to analyze your pose. Please try again later."* The image is **not** queued for later to prevent excessive local storage consumption and potential OOM errors.
+- **Expected behavior:** Applying the **Network Only** strategy (since the heavy OpenAI Vision model strictly runs in the cloud). To avoid *Anti-pattern #3 (Non-informative message)* and *Anti-pattern #8 (Unclear behavior)*, the app explicitly warns the user immediately: *"No internet connection. The AI needs the cloud to analyze your pose. Please try again later."* The image is **not** queued for later to prevent excessive local storage consumption and potential OOM errors.
 
 ### 3.2 Design Decisions
 > Justify why you chose this strategy (e.g., local queue + sync on reconnect, optimistic updates, cache-first, etc.).
@@ -90,8 +90,8 @@
 | Stored Data | Mechanism | Justification |
 |---|---|---|
 | Pending channel messages | Room database | Keeps messaging usable offline and preserves pending sends until replay. |
-| **Active Challenge Filters (e.g., Sport, Difficulty)** | **SharedPreferences** | **Storing small, private key-value UI state data. Written asynchronously using `.apply()` instead of `.commit()` to prevent blocking the Main Thread.** *(Andres Charry)* |
-| **Temporary Track Audio/Photos** | **App-specific internal files** | **Prevents exposing temporary user media to other apps. Files are automatically cleared by the OS if space is needed.** *(Andres Charry)* |
+| **Offline Challenge Progress Queue (Tracks)** | **SharedPreferences / DataStore** | **Stores user text/voice tracks locally when offline. Written asynchronously using `.apply()` to prevent blocking the Main Thread until network recovery.** *(Andres Charry)* |
+| **Temporary Pose Photos for AI Analysis** | **App-specific internal files** | **Prevents exposing temporary user media to other apps. Avoids bloating external storage.** *(Andres Charry)* |
 | FCM topic subscriptions | SharedPreferences | Persists notification preferences across app restarts with low overhead. |
 | Pending reviews queue (coach/challenge) | SharedPreferences (JSON queue) | Supports eventual consistency for offline user-generated content. |
 
@@ -103,7 +103,7 @@
 | Operation | Mechanism | Justification |
 |---|---|---|
 | Sync pending messages/reviews on connectivity recovery | WorkManager + Coroutines / async queue replay | Reliable deferred execution, even after app background/termination. |
-| **AI API Consumption (OpenAI) & Firestore Sync** | **Kotlin `Coroutines` (`Dispatchers.IO`) & `StateFlow`** | **Prevents ANRs. The AI strategy can take 2-5s; running it on `Dispatchers.IO` keeps the Main Thread free. `StateFlow` safely posts the results back to the UI.** *(Andres Charry)* |
+| **AI Vision Encoding & API Consumption (OpenAI)** | **Kotlin `Coroutines` (`Dispatchers.IO`)** | **Prevents ANRs. Encoding Bitmaps to Base64 and waiting for the AI can take 3-6s; running it on `Dispatchers.IO` keeps the Main Thread free. `StateFlow` safely posts the results back to the UI.** *(Andres Charry)* |
 | API consumption and Firestore operations in Flutter | `Future` + `async/await` | Keeps Flutter UI thread responsive. |
 | Challenge ranking/scoring and media preprocessing | Isolates (Flutter) / worker thread | Offloads CPU-heavy work to reduce jank. |
 
@@ -115,8 +115,8 @@
 | Resource | Cache Type | Invalidation Policy | Justification |
 |---|---|---|---|
 | Recent channel messages | Memory (`LruCache`) + Disk (Room) | Short in-memory TTL (5-10 min), disk retained until successful refresh/sync | Fast navigation + offline resilience. |
-| **Calisthenics Pose Photos** | **Memory (`LruCache` via Glide/Coil)** | **LRU (Least Recently Used) eviction** | **Prevents Out-Of-Memory (OOM) exceptions by strictly bounding the memory used by heavy Bitmaps before encoding them to Base64.** *(Andres Charry)* |
-| **Challenges Feed (Retos)** | **Memory + Disk (Firestore cache)** | **Event-driven (Snapshot Listeners)** | **Implements a *Network falling back to cache* strategy. Ensures the user sees their last known challenges instantly.** *(Andres Charry)* |
+| **Calisthenics Pose Photos (Bitmaps)** | **Memory (`LruCache`)** | **LRU (Least Recently Used) eviction** | **Prevents Out-Of-Memory (OOM) exceptions by strictly bounding the memory used by heavy Bitmaps before they are sent to the AI.** *(Andres Charry)* |
+| **Challenges Feed (Retos)** | **Memory + Disk (Firestore cache)** | **Event-driven (Snapshot Listeners)** | **Implements a *Network falling back to cache* strategy. Ensures the user sees their last known challenges instantly, avoiding empty screens (Anti-pattern 4).** *(Andres Charry)* |
 | Lightweight configuration/catalogs | Disk (SharedPreferences/DataStore) | Refresh on app/version/config changes | Efficient persistence for small frequently-read data. |
 
 ---
