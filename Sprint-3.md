@@ -48,7 +48,7 @@
 | 2 | What percentage of pending offline actions (messages/reviews) sync successfully within 60 seconds after reconnection? | Engineering | Sebastian Rodriguez |
 | 3 | What percentage of users keep push notifications enabled 14 days after first grant? | Growth | Juan Cardenas |
 | 4 | What loading-time difference do users perceive when opening cached coaches/challenges versus remote-only load? | UX | Santiago Prieto |
-| 5 | Which challenge content type (manual vs steps-based) drives higher interaction and completion under intermittent connectivity? | Business | Julian Gonzalez |
+| 5 | Which sports or physical activities are being searched for by users that the platform currently lacks, and how should we prioritize recruiting new specialized coaches to capture this unmet demand? | Business | Julian Gonzalez |
 | 6 | Which sync failures (token, queue replay, transaction conflicts, permissions) most affect trust and should be prioritized first? | Reliability | Juan Hernandez |
 
 ---
