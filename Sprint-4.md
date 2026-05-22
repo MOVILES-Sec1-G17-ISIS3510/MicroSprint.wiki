@@ -42,7 +42,7 @@ To keep the documentation aligned with the real implementation ownership across 
 
 | Member | Main scope in Flutter | Notes |
 |---|---|---|
-| Juan Cardenas | Home view, events/play view, competition statistics, team composition, and analytics-driven screens | Owns the Home/Eventos/Game side of the app and the core user-facing metrics for the Flutter branch |
+| Juan Cardenas | Home view (event recommendations and calisthenics AI assistant) and events/play view with personal schedule section | Owns the Home/Eventos/Game side of the app and the core user-facing metrics for the Flutter branch |
 | Sebastian Rodriguez | Coaches view and all coach-comparison experiences | Owns the full coaches flow, including comparison, cached snapshots, and profile navigation |
 | Manuel Santiago Prieto | All challenges-related Flutter views and challenge UX | Owns the full Challenges flow, including challenge feed, progress, recommendations, comparison, and related offline UX |
 
