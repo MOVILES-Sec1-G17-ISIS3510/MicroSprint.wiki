@@ -141,9 +141,6 @@ _Resources cached, location (memory/disk), and invalidation policy._
 
 ## 8. Implemented Views
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h2>8. Implemented Views</h2>
 View / Screen | Description | Main Features | Platform | Owner
 -- | -- | -- | -- | --
 Login View | User authentication and session start screen | Email/password login, Firebase Authentication, validation handling | Flutter / Kotlin | pendiente
@@ -163,9 +160,6 @@ Notifications View | Displays smart challenge and app notifications | Real-time 
 Connectivity Status Components | Connectivity-aware UI feedback across the app | Offline banners, retry actions, sync indicators | Flutter | Santiago Prieto
 AI Pose Analysis View | Visual analysis for sports posture/challenges | Asynchronous Vision AI processing, result visualization | Flutter | Andres Charry
 
-</body></html><!--EndFragment-->
-</body>
-</html>
  
 ## 9. Micro-optimization
  
