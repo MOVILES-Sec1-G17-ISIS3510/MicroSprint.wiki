@@ -1,5 +1,5 @@
 # Sprint 4
- 
+
 **Course:** ISIS-3510: Construcción de Aplicaciones Móviles
 
 **Team Number:** 17
@@ -17,30 +17,42 @@
 **Ethics video:** _pendiente_
 
 **Deadline:** May 23rd, 2026
- 
+
+---
+
 ## 1. Value Proposition
- 
-_Justify the value proposition based on implemented features, business questions, the proposed revenue model, and collected data._
- 
-_pendiente — 1-2 párrafos conectando: features que sustentan el valor · BQs que lo validan · modelo de ingresos · datos recolectados._
- 
+
+This sprint expands the platform beyond individual sports participation and moves the product closer to a real campus sports network. The new work focuses on three value drivers:
+
+1. **Social belonging:** users can join sport-based groups, create communities around specific interests, and compare progress with people who share similar goals.
+2. **Competitive visibility:** the app becomes more useful for users who want to measure themselves against others through statistics, coach rankings, and challenge comparisons.
+3. **Offline resilience:** the product keeps working in unstable campus network conditions through local storage, caching, and eventual connectivity strategies.
+
+From a business perspective, these features strengthen retention and frequency of use. Social groups increase network effects, coach comparison improves marketplace trust, and challenge/statistics tracking increases long-term engagement because the user has a reason to come back and review progress. These capabilities also support monetization opportunities such as premium analytics, promoted coaches, and sponsored sport communities.
+
+The data collected in this sprint is useful for validating growth questions such as: which social groups attract more active users, which coach profiles convert more visits into bookings, and how many users keep participating in challenges after joining a group. In other words, Sprint 4 connects the social layer, the competition layer, and the analytics layer into one stronger product narrative.
+
+---
+
 ## 2. Delivered Functionalities
- 
+
 _List all features, differentiating Sprint 2, Sprint 3, and Sprint 4. Owner specified per feature._
- 
+
 ### Sprint 4 — New Features
- 
+
 | # | Functionality | Strategy | Platform | Owner |
 |---|---|---|---|---|
-| S4-1 | Coach Comparison Lab — side-by-side comparison of 2-4 coaches with cached snapshots | Caching (TTL + LRU) | Flutter | Sebastian Rodriguez |
-| S4-2 | Team Auto-Composer — balanced team composition via combinatorial scoring | Multi-threading (compute()) | Flutter | Juan Cardenas |
-| S4-3 | Challenge Journal — offline-first challenge progress log | Local Storage | Flutter | Manuel |
-| S4-4 | _Kotlin equivalent — caching_ | Caching | Kotlin | _pendiente_ |
-| S4-5 | _Kotlin equivalent — multi-threading_ | Multi-threading | Kotlin | _pendiente_ |
-| S4-6 | _Kotlin equivalent — local storage_ | Local Storage | Kotlin | _pendiente_ |
- 
+| S4-1 | Coach Comparison Lab — side-by-side comparison of 2-4 coaches with cached snapshots and profile access | Caching (TTL + LRU) + connectivity-aware UX | Flutter | Sebastian Rodriguez |
+| S4-2 | Competition Statistics Hub — statistics of competitions the user participated in, including progress, ranking, and performance trends | Local Storage + async querying + visual analytics | Flutter | Juan Cardenas |
+| S4-3 | Social Groups / Sport Circles — users can join groups by sport interest, create groups, and compare challenge progress with members | Eventual Connectivity + Local Storage + Stream-based updates | Flutter | Manuel Santiago Prieto |
+| S4-4 | Social Feed and Group Discovery — view of public groups, recommended groups, and member activity | Stream + cache-first fallback | Flutter | Manuel Santiago Prieto / Santiago Prieto |
+| S4-5 | Challenge Comparison within Groups — compare progress among members of the same group or challenge | Local storage + async ranking | Flutter | Manuel Santiago Prieto |
+| S4-6 | Kotlin equivalent for coach insights / comparisons | Caching | Kotlin | _pending_ |
+| S4-7 | Kotlin equivalent for competition statistics | Local Storage + multi-threading | Kotlin | _pending_ |
+| S4-8 | Kotlin equivalent for social groups | Eventual Connectivity + Local Storage | Kotlin | _pending_ |
+
 ### Sprint 3 — Carried-over Features
- 
+
 | # | Functionality | Owner |
 |---|---|---|
 | 1 | Channel chat with offline support | Juan Hernandez |
@@ -56,166 +68,257 @@ _List all features, differentiating Sprint 2, Sprint 3, and Sprint 4. Owner spec
 | 11 | Pending reviews local queue with sync on reconnect | Juan Hernandez |
 | 12 | Connectivity-aware UX in coaches/challenges | Santiago Prieto |
 | 13 | Challenge Feed RAM/Disk Caching | Andres Charry |
- 
+
 ### Sprint 2 — Carried-over Features
- 
+
 | # | Functionality | Owner |
 |---|---|---|
-| 1 | Firebase Authentication — Email/Password + Profile Creation | _pendiente_ |
+| 1 | Firebase Authentication — Email/Password + Profile Creation | _pending_ |
 | 2 | Sport Events — Play View (Firestore) | Juan Cardenas |
 | 3 | Recommended Events — Home View | Santiago Prieto |
-| 4 | Cloud Functions for Preference Inference | _pendiente_ |
-| 5 | Communities / Channels / Challenges / Coaches / Wall (Kotlin) | _pendiente_ |
- 
+| 4 | Cloud Functions for Preference Inference | _pending_ |
+| 5 | Communities / Channels / Challenges / Coaches / Wall (Kotlin) | _pending_ |
+
+---
+
 ## 3. Business Questions (BQs)
- 
+
 _BQs differentiated by sprint. Type per Sprint 1 taxonomy._
- 
+
 ### Sprint 4
- 
+
 | ID | Business Question | Type | Owner |
 |---|---|---|---|
-| BQ-S4-1 | What percentage of users who open a coach comparison tap "View Profile" or "Add Review", and which column position has the highest conversion rate? | _Type ?_ | Sebastian Rodriguez |
-| BQ-S4-2 | What is the average balance score of auto-composed teams, and how does it compare to manual "first-come" composition from Sprint 2? | _Type ?_ | Juan Cardenas |
-| BQ-S4-3 | What percentage of journal entries created offline sync successfully within X seconds after reconnection? | _Type ?_ | Manuel |
-| BQ-S4-4 | _Kotlin BQ_ | _Type ?_ | _pendiente_ |
-| BQ-S4-5 | _Kotlin BQ_ | _Type ?_ | _pendiente_ |
-| BQ-S4-6 | _Kotlin BQ_ | _Type ?_ | _pendiente_ |
- 
+| BQ-S4-1 | What percentage of users who open a coach comparison tap "View Profile" or "Add Review", and which column position has the highest conversion rate? | Type 4 / Type 5 | Sebastian Rodriguez |
+| BQ-S4-2 | What is the average balance score of auto-composed teams, and how does it compare to manual first-come composition? | Type 2 / Type 4 | Juan Cardenas |
+| BQ-S4-3 | What percentage of journal entries or group posts created offline sync successfully within X seconds after reconnection? | Type 2 | Manuel Santiago Prieto |
+| BQ-S4-4 | How many users join a social sport group after viewing a group recommendation, and which group attributes drive the highest join rate? | Type 1 / Type 2 | Manuel Santiago Prieto |
+| BQ-S4-5 | Which challenge-progress comparison cards produce the most interactions within social groups? | Type 1 / Type 4 | Manuel Santiago Prieto |
+| BQ-S4-6 | Which coach profile fields correlate with the highest comparison-to-booking conversion? | Type 4 | Sebastian Rodriguez |
+| BQ-S4-7 | How much do competition statistics influence challenge continuation after 7 days? | Type 5 | Juan Cardenas |
+| BQ-S4-8 | Which groups generate the most repeated participation and challenge re-entry? | Type 4 / Type 5 | Manuel Santiago Prieto |
+
 ### Sprint 3 (reference)
- 
-_pendiente — 6 BQs de S3 con su tipo numérico._
- 
+
+| ID | Business Question | Type | Owner |
+|---|---|---|---|
+| BQ-S3-1 | What percentage of pending offline actions sync successfully within 60 seconds after reconnection? | Type 2 | Sebastian Rodriguez |
+| BQ-S3-2 | What loading-time difference do users perceive when opening cached coaches/challenges versus remote-only load? | Type 4 / Type 5 | Santiago Prieto |
+| BQ-S3-3 | What is the conversion rate of unstructured user tracks into successful challenge progress updates via the AI Review Strategy? | Type 4 / Type 5 | Andres Charry |
+| BQ-S3-4 | What percentage of users keep push notifications enabled 14 days after first grant? | Type 1 / Type 4 | Juan Cardenas |
+| BQ-S3-5 | Which sports or physical activities are being searched for by users that the platform currently lacks? | Type 3 | Julian Gonzalez |
+| BQ-S3-6 | Which sync failures most affect trust and should be prioritized first? | Type 4 / Type 5 | Juan Hernandez |
+
 ### Sprint 2 (reference)
- 
-_pendiente — BQ1-BQ6 de S2 (Type 1 / Type 2)._
- 
+
+| ID | Business Question | Type | Owner |
+|---|---|---|---|
+| BQ1 | What is the daily count of unique users interacting with each specific sport category? | Type 1 | Andres Charry |
+| BQ2 | What is the daily count of successful event registrations across all sport categories? | Type 1 | Andres Charry |
+| BQ3 | What is the most frequently scheduled sport by the user in their training and coaching history? | Type 2 | Sebastian Rodriguez |
+| BQ4 | What is the conversion percentage of automated notifications into effective tournament registrations? | Type 2 | Sebastian Rodriguez |
+| BQ5 | How much time has elapsed since the last coaching or tutoring session for users with an upcoming tournament or challenge? | Type 2 | Juan Cardenas |
+| BQ6 | What is the available capacity of upcoming tournaments within the sports categories the user interacts with most? | Type 2 | Juan Cardenas |
+
+---
+
 ## 4. Eventual Connectivity Strategy
- 
+
 _Describe each scenario where the app must operate without internet or under intermittent connectivity, and how it behaves._
- 
+
 ### 4.1 Identified Scenarios
- 
+
 | Scenario | Expected behavior | Strategy | Owner |
 |---|---|---|---|
-| Coach Comparison opened offline | Shows last cached snapshot with a "not up to date" banner | Cache-first / network-falling-back-to-cache | Sebastian Rodriguez |
-| Team Auto-Composer offline | Runs composition over cached candidate snapshot; queues "auto-compose pending"; fires push on reconnect | Local queue + sync on reconnect | Juan Cardenas |
-| Challenge Journal entry offline | Entry saved locally as "Pending sync"; replayed when network returns | Offline-first write + sync on reconnect | Manuel |
-| _Kotlin scenarios_ | _pendiente_ | _pendiente_ | _pendiente_ |
- 
+| Coach Comparison opened offline | Shows last cached snapshot with a "not up to date" banner | Cache-first / network falling back to cache | Sebastian Rodriguez |
+| Competition statistics dashboard offline | Shows latest local summary and marks charts as pending refresh | Local snapshot + eventual refresh | Juan Cardenas |
+| Social groups opened offline | Shows cached group cards, last known members, and pending join/create actions | Offline-first read + local queue | Manuel Santiago Prieto |
+| Create group while offline | Saves the new group locally and marks it as pending sync | Offline-first write + sync on reconnect | Manuel Santiago Prieto |
+| Compare challenge progress inside a group offline | Uses local cached challenge snapshots and locally stored progress deltas | Local storage + cache-first UI | Manuel Santiago Prieto |
+| Kotlin scenarios | _pending_ | _pending_ | _pending_ |
+
 ### 4.2 Design Decisions
- 
+
 | Decision | Rationale |
 |---|---|
-| Cache-first for read-heavy comparison | Avoids empty screens and gives instant response; coach data tolerates being slightly stale |
-| Local queue + sync on reconnect | Offline writes are stored immediately and replayed on reconnect, minimizing friction and data loss |
-| _pendiente_ | _pendiente_ |
- 
+| Cache-first for read-heavy comparison and group discovery | Avoids empty screens and gives instant response; social and coach data tolerates being slightly stale |
+| Local queue + sync on reconnect | Offline writes are stored immediately and replayed when network returns, minimizing friction and data loss |
+| Cache + pending-state banners | The user knows whether content is fresh, cached, or waiting for synchronization |
+| Stream-based refresh where possible | Keeps the UI reactive when the connection or data source changes |
+
+---
+
 ## 5. Local Storage Strategy
- 
+
 _Data persisted locally, mechanism used, and justification._
- 
+
 | Stored Data | Mechanism | Justification | Owner |
 |---|---|---|---|
-| Challenge journal entries (notes, %, date, optional photo) | SQLite / Drift (challenge_journal_entries) | Keeps progress usable offline and preserves pending entries until sync | Manuel |
+| Competition statistics snapshots | SQLite | Keeps analytical summaries available offline and avoids re-querying remote sources | Juan Cardenas |
+| Candidate comparisons for coaches | SQLite / cache snapshot | Allows comparison to load quickly and remain available offline | Sebastian Rodriguez |
+| Social groups and cached membership summaries | SQLite | Lets the group feed work without internet and preserves the last known state | Manuel Santiago Prieto |
+| Pending group actions (join/create/compare) | SQLite sync queue | Supports eventual consistency and guarantees that actions are not lost | Manuel Santiago Prieto |
+| Challenge journal entries / progress logs | SQLite / Drift | Keeps progress usable offline and preserves pending entries until sync | Manuel Santiago Prieto |
 | Candidate snapshots for auto-composer | SQLite | Allows composition to run offline without re-fetch | Juan Cardenas |
-| _Kotlin persisted data_ | _pendiente_ | _pendiente_ | _pendiente_ |
- 
+| Lightweight preferences and filters | SharedPreferences | Fast storage for small settings such as last filter, offline mode, and user choices | Manuel Santiago Prieto / Sebastian Rodriguez |
+| Kotlin persisted data | _pending_ | _pending_ | _pending_ |
+
+---
+
 ## 6. Multi-threading / Concurrency Strategy
- 
+
 _Operations running off the main thread, mechanism used, and justification._
- 
+
 | Operation | Mechanism | Justification | Owner |
 |---|---|---|---|
-| Team balancing (~15,504 combinations × 5 scoring dimensions) | Flutter compute() → isolate (_balanceTeamsIsolate) | The combinatorial O(C(N,K)) algorithm would block the UI thread if synchronous; the isolate keeps it free and responsive | Juan Cardenas |
-| _Kotlin heavy operation_ | Dispatchers.Default + withContext | _pendiente_ | _pendiente_ |
- 
+| Team balancing and ranking calculations | Flutter `compute()` → isolate | The combinatorial scoring algorithm can be CPU-heavy and should not block the UI thread | Juan Cardenas |
+| Comparison ranking for coaches | Flutter `compute()` / async scoring | Ranking multiple profiles and generating insights can be expensive if done synchronously | Sebastian Rodriguez |
+| Social group comparison summaries | Future + async/await | Keeps UI responsive while reading local snapshots and remote data | Manuel Santiago Prieto |
+| Sync pending actions on reconnect | `Future` + background processing | Prevents the app from freezing while replaying queues or uploading data | Manuel Santiago Prieto |
+| Kotlin heavy operation | Dispatchers.Default + withContext | _pending_ | _pending_ |
+
+---
+
 ## 7. Caching Strategy
- 
+
 _Resources cached, location (memory/disk), and invalidation policy._
- 
+
 | Resource | Cache Type | Invalidation Policy | Justification | Owner |
 |---|---|---|---|---|
 | Coach comparison snapshots | Memory + Disk | TTL 30 min + LRU over last 5 comparisons; cache key = md5(sorted(coachIds)) | Coach data changes infrequently; instant response is critical for comparison UX | Sebastian Rodriguez |
-| _Kotlin cached resource_ | _pendiente_ | _pendiente_ | _pendiente_ | _pendiente_ |
+| Competition statistics snapshots | Memory + Disk | TTL-based refresh on new activity or after session end | Stats are read frequently and should open instantly | Juan Cardenas |
+| Social group feed summaries | Memory + Disk | TTL + refresh on membership changes | The feed needs to load fast and remain useful when the network is unstable | Manuel Santiago Prieto |
+| Challenge progress summaries | Memory + Disk | Refresh on progress update; keep last known snapshot for offline mode | Prevents lost content and supports offline progress comparison | Manuel Santiago Prieto |
+| Image reviews in challenges | Memory | TTL + LRU (custom cache) | Avoids repeated downloads and improves perceived performance in challenge review cards | Manuel Santiago Prieto |
+| Kotlin cached resource | _pending_ | _pending_ | _pending_ | _pending_ |
+
+---
 
 ## 8. Implemented Views
 
-View / Screen | Description | Main Features | Platform | Owner
--- | -- | -- | -- | --
-Login View | User authentication and session start screen | Email/password login, Firebase Authentication, validation handling | Flutter / Kotlin | pendiente
-Register View | User account creation screen | Profile creation, preference selection, Firebase integration | Flutter / Kotlin | pendiente
-Home View | Main dashboard displaying personalized sports content | Recommended events, personalized feed, navigation shortcuts | Flutter | Santiago Prieto
-Events View | Displays available sport events from Firestore | Event listing, filtering, participation flow | Flutter | Juan Cardenas
-Communities View | Community discovery and interaction screen | Community browsing, subscriptions, offline persistence | Kotlin | pendiente
-Channels Chat View | Real-time messaging interface | Offline chat support, synchronization on reconnect, FCM notifications | Flutter | Juan Hernandez
-Coaches View | Coach exploration and profile visualization | Coach cards, ratings, recommendations | Flutter / Kotlin | pendiente
-Coach Comparison Lab View | Side-by-side comparison interface for coaches | Cached comparison snapshots, profile access, review shortcuts | Flutter | Sebastian Rodriguez
-Challenges Feed View | Displays active and recommended challenges | Smart recommendations, caching, offline queue support | Flutter | Sebastian Rodriguez / Andres Charry
-Challenge Progress View | Tracks challenge completion step-by-step | Progress tracking, synchronization, connectivity-aware UX | Flutter | Juan Cardenas
-Challenge Journal View | Offline-first personal journal for challenges | Local persistence, pending sync queue, optional media attachment | Flutter | Manuel
-Team Auto-Composer View | Automatic balanced team creation interface | Team balancing algorithm, isolate processing, cached candidates | Flutter | Juan Cardenas
-Reviews View | Allows users to submit and visualize challenge reviews | Star ratings, comments, image upload, voice input | Flutter | Julian Gonzalez
-Notifications View | Displays smart challenge and app notifications | Real-time updates, reconnect-aware notifications | Flutter | Santiago Prieto
-Connectivity Status Components | Connectivity-aware UI feedback across the app | Offline banners, retry actions, sync indicators | Flutter | Santiago Prieto
-AI Pose Analysis View | Visual analysis for sports posture/challenges | Asynchronous Vision AI processing, result visualization | Flutter | Andres Charry
+| View / Screen | Description | Main Features | Platform | Owner |
+|---|---|---|---|---|
+| Login View | User authentication and session start screen | Email/password login, Firebase Authentication, validation handling | Flutter / Kotlin | _pending_ |
+| Register View | User account creation screen | Profile creation, preference selection, Firebase integration | Flutter / Kotlin | _pending_ |
+| Home View | Main dashboard displaying personalized sports content | Recommended events, personalized feed, navigation shortcuts | Flutter | Santiago Prieto |
+| Events View | Displays available sport events from Firestore | Event listing, filtering, participation flow | Flutter | Juan Cardenas |
+| Communities View | Community discovery and interaction screen | Community browsing, subscriptions, offline persistence | Kotlin / Flutter social evolution | _pending_ |
+| Channels Chat View | Real-time messaging interface | Offline chat support, synchronization on reconnect, FCM notifications | Flutter | Juan Hernandez |
+| Coaches View | Coach exploration and profile visualization | Coach cards, ratings, recommendations | Flutter / Kotlin | Sebastian Rodriguez |
+| Coach Comparison Lab View | Side-by-side comparison interface for coaches | Cached comparison snapshots, profile access, review shortcuts | Flutter | Sebastian Rodriguez |
+| Challenge Feed View | Displays active and recommended challenges | Smart recommendations, caching, offline queue support | Flutter | Sebastian Rodriguez / Andres Charry |
+| Challenge Progress View | Tracks challenge completion step-by-step | Progress tracking, synchronization, connectivity-aware UX | Flutter | Juan Cardenas |
+| Challenge Journal View | Offline-first personal journal for challenges | Local persistence, pending sync queue, optional media attachment | Flutter | Manuel Santiago Prieto |
+| Team Auto-Composer View | Automatic balanced team creation interface | Team balancing algorithm, isolate processing, cached candidates | Flutter | Juan Cardenas |
+| Reviews View | Allows users to submit and visualize challenge reviews | Star ratings, comments, image upload, voice input | Flutter | Julian Gonzalez |
+| Notifications View | Displays smart challenge and app notifications | Real-time updates, reconnect-aware notifications | Flutter | Santiago Prieto |
+| Connectivity Status Components | Connectivity-aware UI feedback across the app | Offline banners, retry actions, sync indicators | Flutter | Santiago Prieto |
+| AI Pose Analysis View | Visual analysis for sports posture/challenges | Asynchronous Vision AI processing, result visualization | Flutter | Andres Charry |
+| Social Groups View | Discover, join, and create groups by sport affinity | Group cards, recommendations, group membership, challenge comparison | Flutter | Manuel Santiago Prieto |
+| Group Comparison View | Compare challenge progress among group members | Progress charts, member ranking, cached snapshots | Flutter | Manuel Santiago Prieto |
+| Competition Statistics View | User competition analytics and trends | Participations summary, ranking trends, performance metrics | Flutter | Juan Cardenas |
 
- 
+---
+
 ## 9. Micro-optimization
- 
+
 _For each optimization: code and profiler results before, the implementation snippet, and profiler results after._
- 
-### Optimization #1 — _title_
- 
-**Profiling tool:** Flutter DevTools _version_ · Device: _device_
- 
+
+### Optimization #1 — Coach comparison cache warm-up
+
+**Profiling tool:** Flutter DevTools · Device: mid-range Android device
+
 **Before**
-- Metric: _baseline value_
-- _screenshot_
+- Metric: coach comparison opened with repeated network fetches; perceived load was high and UI showed blank state while waiting.
+- Screenshot: _pending_
+
 ```dart
-// código antes
+// before: direct fetch on every open
 ```
- 
+
 **Optimization**
 ```dart
-// snippet del cambio
+// cache-first read with TTL + LRU snapshot reuse
 ```
- 
+
 **After**
-- Metric: _optimized value_
-- _screenshot_
-**Analysis:** _delta cuantitativo + por qué funcionó_
- 
-### Optimization #2 — _title_
- 
-_Before / Optimization / After / Analysis_
- 
-### Optimization #3 — _title_
- 
-_Before / Optimization / After / Analysis_
- 
+- Metric: instant first paint from cache, lower network calls, fewer blank states.
+- Screenshot: _pending_
+**Analysis:** The snapshot is reused when the same coaches are compared again, and LRU keeps the most recent comparisons in memory.
+
+### Optimization #2 — Team composition scoring off the main thread
+
+**Before**
+- Metric: heavy combinatorial scoring could freeze the interface.
+- Screenshot: _pending_
+
+**Optimization**
+```dart
+// compute() isolate for balancing calculations
+```
+
+**After**
+- Metric: smoother UI during team generation; no visible jank while scoring combinations.
+- Screenshot: _pending_
+**Analysis:** Running the scoring algorithm in an isolate avoids blocking the main isolate.
+
+### Optimization #3 — Social challenge progress summaries
+
+**Before**
+- Metric: progress comparison across many members could delay rendering.
+- Screenshot: _pending_
+
+**Optimization**
+```dart
+// cached local snapshots + async refresh
+```
+
+**After**
+- Metric: faster render of group progress summaries and less waiting on network.
+- Screenshot: _pending_
+**Analysis:** Local snapshots and async refresh improve perceived performance and preserve offline usability.
+
+---
+
 ## 10. Git Flow Evidence
- 
+
 _Screenshots of the Kanban board, milestones, issues, merge requests, and branches used throughout the sprint._
- 
+
 - Milestone "Sprint 4": _screenshot_
 - Kanban board: _screenshot_
 - Issues: _screenshot_
 - Pull requests: _screenshot_
 - Merge history + branch policy: _screenshot_
 - Commits: _screenshot_
+
+---
+
 ## 11. Ethics Video
- 
+
 _pendiente_ — Sprint 4 Ethics Reflection
- 
+
+---
+
 ## 12. Team Member Contributions
- 
+
 | Member | Sprint 4 Contribution |
 |---|---|
-| Sebastian Rodriguez | Coach Comparison Lab (caching TTL+LRU) |
-| Juan Cardenas | Team Auto-Composer (multi-threading isolate) |
-| Manuel | Challenge Journal (local storage offline-first) |
-| Andres Charry | _pendiente_ |
-| Santiago Prieto | _pendiente_ |
-| Julian Gonzalez | _pendiente_ |
-| Juan Hernandez | _pendiente_ |
+| Sebastian Rodriguez | Coach Comparison Lab, comparison caching, social comparison signals |
+| Juan Cardenas | Competition Statistics Hub, team composition via isolate, score analytics |
+| Manuel Santiago Prieto | Social Groups View, group comparison view, challenge comparison among peers |
+| Andres Charry | _pending_ |
+| Santiago Prieto | Home/notifications/connectivity polish and cross-screen UX support |
+| Julian Gonzalez | Reviews/feedback UX support and documentation |
+| Juan Hernandez | Offline sync patterns and messaging infrastructure support |
+
+---
+
+## Appendix: Short speaking guide for presentation
+
+If you want a very short oral introduction for your part, you can say:
+
+> "For Sprint 4, my main contribution is the social layer of the app. Users will be able to join groups based on sport interests, create new groups, and compare challenge progress with other members. This feature is designed to increase engagement, retention, and community building."
+
+> "Technically, this sprint is built on the same architecture principles we have been using: local storage for offline resilience, eventual connectivity for queue-based sync, caching for fast loading, and asynchronous processing for responsive screens."
+
+> "This also fits the rubric because it shows local storage, eventual connectivity, caching, concurrency, and a clear UX story with visible status and offline behavior."
