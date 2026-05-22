@@ -34,6 +34,41 @@ The data collected in this sprint is useful for validating growth questions such
 
 ---
 
+## 1.1 Team Split by Stack
+
+To keep the documentation aligned with the real implementation ownership across the previous sprints, the project is divided by stack as follows:
+
+### Flutter Team
+
+| Member | Main scope in Flutter | Notes |
+|---|---|---|
+| Juan Cardenas | Home view, events/play view, competition statistics, team composition, and analytics-driven screens | Owns the Home/Eventos/Game side of the app and the core user-facing metrics for the Flutter branch |
+| Sebastian Rodriguez | Coaches view and all coach-comparison experiences | Owns the full coaches flow, including comparison, cached snapshots, and profile navigation |
+| Manuel Santiago Prieto | All challenges-related Flutter views and challenge UX | Owns the full Challenges flow, including challenge feed, progress, recommendations, comparison, and related offline UX |
+
+### Kotlin Team
+
+| Member | Main scope in Kotlin | Notes |
+|---|---|---|
+| Andres Charry | Offline challenge tracking queue, AI pose analysis, challenge feed caching | Owns the Kotlin challenge infrastructure and concurrency/caching-heavy features |
+| Julian Gonzalez | Challenge reviews with stars, comments, image, and voice input | Owns the Kotlin review flow and user-generated feedback experience |
+| Juan Hernandez | Channels chat offline support and pending review sync | Owns Kotlin messaging sync and offline queue behavior |
+
+### Shared Cross-Stack Responsibilities
+
+| Member | Shared responsibility |
+|---|---|
+| Sebastian Rodriguez | Firebase/notification alignment and synchronization rules that affect both stacks |
+| Juan Cardenas | Analytics consistency between Flutter screens and the backend event model |
+| Manuel Santiago Prieto | Challenge UX consistency and offline-first behavior across views |
+| Andres Charry | Synchronization logic and caching patterns reused by challenge modules |
+| Julian Gonzalez | Review content model and feedback semantics shared with the Flutter experience |
+| Juan Hernandez | Message/review sync and network resilience patterns reused across the product |
+
+---
+
+---
+
 ## 2. Delivered Functionalities
 
 _List all features, differentiating Sprint 2, Sprint 3, and Sprint 4. Owner specified per feature._
@@ -329,13 +364,13 @@ _pendiente_ — Sprint 4 Ethics Reflection
 
 | Member | Sprint 4 Contribution |
 |---|---|
-| Sebastian Rodriguez | Coach Comparison Lab and all coach-view work, comparison caching, social comparison signals |
-| Juan Cardenas | Home view, sports events/play view, competition statistics, team composition via isolate, score analytics, summary cards, progress history, cached performance views |
-| Manuel Santiago Prieto | All Flutter challenge views: challenge feed, progress, recommendations, group comparison, and challenge-focused UX |
-| Andres Charry | Kotlin-only contributor: Offline-First Challenge Tracking Queue, Vision AI Pose Analysis, and challenge feed caching |
-| Santiago Prieto | Home/notifications/connectivity polish and cross-screen UX support |
-| Julian Gonzalez | Kotlin-only contributor: challenge reviews with stars, comments, image, and voice input |
-| Juan Hernandez | Kotlin-only contributor: channels chat offline support and pending review sync |
+| Sebastian Rodriguez | Flutter coach stack owner: Coach Comparison Lab, comparison caching, profile navigation, and social comparison signals |
+| Juan Cardenas | Flutter home/events/game owner: Home view, sport events/play view, competition statistics, team composition, score analytics, summary cards, progress history, cached performance views |
+| Manuel Santiago Prieto | Flutter challenge stack owner: challenge feed, progress, recommendations, group comparison, challenge UX, and offline-first challenge behavior |
+| Andres Charry | Kotlin challenge infrastructure owner: Offline-First Challenge Tracking Queue, Vision AI Pose Analysis, and challenge feed caching |
+| Santiago Prieto | Cross-stack support: notifications, connectivity polish, and shared UX consistency |
+| Julian Gonzalez | Kotlin review stack owner: challenge reviews with stars, comments, image, and voice input |
+| Juan Hernandez | Kotlin messaging stack owner: channels chat offline support and pending review sync |
 
 ---
 
