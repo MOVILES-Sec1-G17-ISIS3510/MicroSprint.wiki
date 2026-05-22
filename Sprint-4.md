@@ -398,8 +398,69 @@ GPU/raster thread frame time during scroll: _pendiente — valor medido._
 
 **After**
 - Metric: faster render of group progress summaries and less waiting on network.
-- Screenshot: _pending_
-**Analysis:** Local snapshots and async refresh improve perceived performance and preserve offline usability.
+
+### Micro-optimizations implemented for Challenges (Retos)
+
+The codebase includes several focused, low-risk optimizations implemented specifically for the Challenges ("Retos") feature. These are small, measurable changes that improve perceived performance, memory usage, and responsiveness when users browse, review, and sync challenges.
+
+- TTL image cache with LRU semantics ([lib/core/services/ttl_image_cache_service.dart](lib/core/services/ttl_image_cache_service.dart))
+  - Implementation: in-memory LinkedHashMap-based LRU cache plus per-URL TTL timers. Methods: `get`, `put`, `remove`, `clear`, `getStats`, `getCacheDetails`.
+  - Why it helps: review images are heavy; keeping a small, bounded memory cache (default 20 entries) avoids repeated network fetches, reduces jank when scrolling lists with images, and guarantees old entries expire automatically.
+  - Evidence: hit/miss and eviction counters are tracked and exposed via `getStats()` for runtime verification.
+
+- Local persistence and cache-first snapshots ([lib/core/local_storage/retos_local_storage_service.dart](lib/core/local_storage/retos_local_storage_service.dart))
+  - Implementation: challenge snapshots are stored in SQLite (`challenge_snapshots`) for list rendering and offline fallback; small favourites/bookmarks are stored in a Hive box; UI preferences use `SharedPreferences`.
+  - Why it helps: pre-caching Firestore documents into local relational storage allows the UI to present ordered results (`ORDER BY updated_at DESC`) instantly while remote revalidation happens in the background. Hive bookmarks provide O(1) key lookups for user-saved items.
+  - Notable code patterns: `insert(..., conflictAlgorithm: ConflictAlgorithm.replace)` is used to avoid duplicate rows when refreshing cached data.
+
+- Database-level support for bulk operations and indexes ([lib/core/local_storage/database_helper.dart](lib/core/local_storage/database_helper.dart))
+  - Implementation: `DatabaseHelper` exposes `batchInsert()` and `transaction()` helpers and creates an index (`idx_coaches_cache_coach_of_month`) to avoid full-table scans for the "coach of the month" query.
+  - Why it helps: batch inserts and transactions reduce I/O overhead when caching many documents (e.g., caching challenge catalog from Firestore). Indexes reduce query time for frequent filters.
+
+- Async patterns and isolate-based scoring ([lib/core/services/async_patterns_service.dart](lib/core/services/async_patterns_service.dart))
+  - Implementation: heavy scoring and recommendation computations are executed with `compute()` (isolates) in `_scoreComputationIsolate`. Streams are bounded (`limit(20)`) and ordered at the source to avoid large snapshots. `runTransaction` is used for atomic updates when syncing progress to Firestore. Retry with exponential backoff is implemented for transient errors.
+  - Why it helps: offloading CPU-heavy ranking to an isolate prevents frame jank. Limiting streams and ordering reduces memory and network usage when listening to real-time updates. Transactions guarantee atomic updates and avoid partial writes.
+
+- Practical optimizations used in the Challenges flow
+  - Cache-first UI: the app reads local snapshots first (SQLite/Hive) and then revalidates with Firestore, which avoids empty states and reduces perceived latency. See `cacheChallengeCatalogFromFirestore()` and `loadCachedChallengeCatalog()` in `retos_local_storage_service.dart`.
+  - Deterministic conflict handling: using SQLite `ConflictAlgorithm.replace` ensures idempotent cache refreshes from Firestore.
+  - Small export helper for debugging: `exportChallengeStateToFile()` writes the current Retos state to a temporary JSON file (useful when reproducing bugs or attaching artefacts to issues).
+
+These micro-optimizations are intentionally low-level and low-risk: they improve responsiveness and robustness of the Challenges screens without changing public APIs or user-visible behaviour other than performance. The source files cited above can be opened directly to copy snippets or justify the modifications in the Sprint submission.
+
+---
+
+## Sprint 3 — Response to Review Feedback
+
+Repository activity and evidence
+
+- Pull requests: multiple PRs related to connectivity and feature work were opened and merged in the Flutter repository during the Sprint 3 timeframe. Relevant PRs appear in the `#28`–`#54` range in the Pull Requests tab (merged/closed). These merges represent the recent work on connectivity-related features and optimizations.
+- Team alias mapping (as used in the repo):
+  - `Juanxprogramador` = Juan Cardenas
+  - `Sebasrs23` / `Sebas` = Sebastian Rodriguez
+  - `Santi9490` = Manuel Santiago Prieto
+- APK distributed for the previous sprint: https://appdistribution.firebase.google.com/testerapps/1:830196826026:android:b5aad788e6621f149bf5d3/releases/6nb9ufbu00r00?utm_source=firebase-console
+
+Reviewer comments referenced
+
+The reviewers highlighted gaps that we reproduced in the documentation: missing sprint milestone linkage (Sprint 3), lack of an explicit contributions matrix, limited documented eventual-connectivity strategies tied to evidence, and absence of a formal bug list with reproduction steps and owners. The items below address those review points by listing the reported issues and their current status in the repository documentation.
+
+Reported bugs — triage table
+
+| ID | Bug | Reproduction steps | Expected behaviour | Actual behaviour | Owner | Status | Evidence |
+|---|---|---|---|---|---|---|---|
+| B-S3-01 | Notification button (Notifications view) does not open | 1) Install the latest build (APK). 2) Sign in as a valid user. 3) Tap the notifications bell icon in the app header or open the Notifications screen and tap the bell. | Notifications panel opens and displays unread notifications or an empty state. | No panel opens; tapping the bell produces no visible response. No error message or UI feedback recorded in-app. | Sebastian Rodriguez | Open — not reproduced in repo | No logs/screenshots attached in PRs or issues. |
+| B-S3-02 | HH:MM field in Create Match enforces empty value / rejects input | 1) Open Play / Events → Create casual match. 2) Enter a valid time in HH:MM format (e.g., 14:30). 3) Save the event. | Time is accepted and displayed; event saves with provided time. Input validation enforces a correct time format with clear error messages when invalid. | The form requires the field to be empty for the save to succeed (users cannot persist a valid time). | Juan Cardenas | Open — not reproduced in repo | No repro steps captured in issues; no screenshots attached. |
+| B-S3-03 | Semester/profile field accepts invalid numeric values | 1) Open Register / Profile editing screen. 2) Enter an out-of-range semester value (e.g., 20000000). 3) Save profile. | Validation enforces a realistic semester range; invalid values are rejected with a message. | Form accepts the invalid value and saves it to the profile. | Manuel Santiago Prieto | Open — not reproduced in repo | No test logs or screenshots available. |
+| B-S3-04 | Available timeslots feature returns no results / does not show available slots | 1) Open an event creation or booking flow where "available timeslots" are expected. 2) Select sport and date. 3) Inspect the available timeslots list. | The system returns available timeslots and allows selection. | The list is empty or an error state is displayed; no timeslots are returned under normal inputs. | Juan Cardenas | Open — not reproduced in repo | No automated tests or screenshots attached in repository. |
+
+Hardcoded data audit
+
+At the time of this delivery there is no documented evidence in the WIKI or in open PRs showing hardcoded production data (example accounts, API keys, or fixed user identifiers). A code-level audit is still recommended to ensure no sensitive or hardcoded test data remains in the codebase; the WIKI records this as an open verification item.
+
+Notes for the submission
+
+All items above are presented as canonical documentation entries for Sprint 3 deliverables: repository evidence references, team alias mapping, APK link, a completed bug triage table (with clear reproduction steps and owners), and a brief hardcoded-data statement suitable for inclusion in the final WIKI submission. The bug statuses indicate the current documentation state: issues exist conceptually but lack logs/screenshots or in-repo reproductions; each entry is flagged as Open and assigned to the indicated owner for follow-up verification.
 
 ---
 
