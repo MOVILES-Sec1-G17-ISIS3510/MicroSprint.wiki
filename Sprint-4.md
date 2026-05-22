@@ -314,27 +314,60 @@ _Resources cached, location (memory/disk), and invalidation policy._
 
 _For each optimization: code and profiler results before, the implementation snippet, and profiler results after._
 
-### Optimization #1 — Coach comparison cache warm-up
-
-**Profiling tool:** Flutter DevTools · Device: mid-range Android device
-
+### Optimization #1 — Remove redundant overdraw in CoachCard
+ 
+**Target:** existing Coaches view (`lib/features/coach/widgets/coach_card.dart`)
+**Profiling tool:** Android GPU Overdraw debugger + Flutter DevTools (GPU/raster thread)
+**Device:** Samsung [_modelo_] (R5CX801WRPP), profile mode
+**Type:** Overdraw reduction — statement level, no architecture/design change
+ 
+**Problem.** The outer `Container` of each `CoachCard` paints `colorScheme.surface` in its `BoxDecoration`. The `ProfesPage` `Scaffold` already paints that same color across the whole screen by default (Material 3 uses `colorScheme.surface` when `Scaffold.backgroundColor` is not set). Every pixel under a card is therefore painted twice: once by the Scaffold, once by the card. Across the list area this is sustained 2x overdraw over most of the viewport.
+ 
 **Before**
-- Metric: coach comparison opened with repeated network fetches; perceived load was high and UI showed blank state while waiting.
-- Screenshot: _pending_
-
+ 
+Code (`coach_card.dart`, lines ~19-25):
 ```dart
-// before: direct fetch on every open
+return Container(
+  padding: const EdgeInsets.all(16),
+  decoration: BoxDecoration(
+    color: colorScheme.surface,                  // redundant with Scaffold
+    borderRadius: BorderRadius.circular(12),
+    border: Border.all(color: colorScheme.outlineVariant),
+  ),
+  child: Column(
+    crossAxisAlignment: CrossAxisAlignment.start,
+    children: [ /* ... */ ],
+  ),
+);
 ```
-
+ 
+Profiler result: _pendiente — screenshot del GPU Overdraw overlay (área de los cards en verde = 2x)._
+GPU/raster thread frame time during scroll: _pendiente — valor medido._
+ 
 **Optimization**
+ 
+Remove the redundant `color` property. The `border` and `borderRadius` stay, so the card looks identical (the parent already provides the same color underneath).
 ```dart
-// cache-first read with TTL + LRU snapshot reuse
+return Container(
+  padding: const EdgeInsets.all(16),
+  decoration: BoxDecoration(
+    // color removed: the Scaffold already paints colorScheme.surface
+    borderRadius: BorderRadius.circular(12),
+    border: Border.all(color: colorScheme.outlineVariant),
+  ),
+  child: Column(
+    crossAxisAlignment: CrossAxisAlignment.start,
+    children: [ /* ... */ ],
+  ),
+);
 ```
-
+ 
 **After**
-- Metric: instant first paint from cache, lower network calls, fewer blank states.
-- Screenshot: _pending_
-**Analysis:** The snapshot is reused when the same coaches are compared again, and LRU keeps the most recent comparisons in memory.
+ 
+Profiler result: _pendiente — screenshot del GPU Overdraw overlay (área de los cards sin color / azul = 1x)._
+GPU/raster thread frame time during scroll: _pendiente — valor medido._
+ 
+**Analysis.** _pendiente — delta cuantitativo real (ej: "overdraw bajó de 2x a 1x en el área de la lista; el GPU thread frame time durante scroll bajó de X ms a Y ms")._ The fix removes one paint pass per card. It is a single-statement change, the visual output is identical, and it scales with the number of cards on screen, which matches the course definition of a micro-optimization (statement-level, no design/architecture change).
 
 ### Optimization #2 — Team composition scoring off the main thread
 
