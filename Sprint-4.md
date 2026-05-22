@@ -67,6 +67,20 @@ To keep the documentation aligned with the real implementation ownership across 
 
 ---
 
+## 1.2 Current Flutter Code Scope
+
+The current Flutter repository backs the following views and behaviors:
+
+| View / Area | What is actually implemented in code |
+|---|---|
+| Home | Recommended events with `FutureBuilder`, smart recommendations with `StreamBuilder`, profile access, and basic activity widgets |
+| Play / Events | Sport search, modality selection, create-casual-event flow, join-event flow, and scheduled events access |
+| Coaches | Cache-then-network loading, coach of the month computation, offline fallback, and pending review sync after reconnect |
+| Challenges / Retos | Firestore stream + local cache fallback, offline banners, challenge creation and reviews, step sensor sync, TTL image cache, and local export/persistence |
+| Social tab | Static sport/community presentation in the current repo; no backend-backed join/feed logic is exposed in this Flutter code |
+
+Rows in the next sections that mention broader Sprint 4 targets should be read together with this code scope note.
+
 ---
 
 ## 2. Delivered Functionalities
@@ -80,7 +94,7 @@ _List all features, differentiating Sprint 2, Sprint 3, and Sprint 4. Owner spec
 | S4-1 | Coach Comparison Lab — side-by-side comparison of 2-4 coaches with cached snapshots and profile access | Caching (TTL + LRU) + connectivity-aware UX | Flutter | Sebastian Rodriguez |
 | S4-2 | Competition Statistics Hub — statistics of competitions the user participated in, including progress, ranking, and performance trends | Local Storage + async querying + visual analytics | Flutter | Juan Cardenas |
 | S4-3 | Social Groups / Sport Circles — users can join groups by sport interest, create groups, and compare challenge progress with members | Eventual Connectivity + Local Storage + Stream-based updates | Flutter | Manuel Santiago Prieto |
-| S4-4 | Social Feed and Group Discovery — view of public groups, recommended groups, and member activity | Stream + cache-first fallback | Flutter | Manuel Santiago Prieto / Santiago Prieto |
+| S4-4 | Social Feed and Group Discovery — view of public groups, recommended groups, and member activity | Stream + cache-first fallback | Flutter | Manuel Santiago Prieto |
 | S4-5 | Challenge Comparison within Groups — compare progress among members of the same group or challenge | Local storage + async ranking | Flutter | Manuel Santiago Prieto |
 | S4-6 | Kotlin equivalent for coach insights / comparisons | Caching | Kotlin | _pending_ |
 | S4-7 | Kotlin equivalent for competition statistics | Local Storage + multi-threading | Kotlin | _pending_ |
@@ -102,6 +116,8 @@ _List all features, differentiating Sprint 2, Sprint 3, and Sprint 4. Owner spec
 | S4-18 | Challenge Feed RAM/Disk Caching | Caching | Kotlin | Andres Charry |
 | S4-19 | Competition participation summary cards — quick view of wins, losses, streaks, and personal averages | Local Storage + cached analytics | Flutter | Juan Cardenas |
 | S4-20 | Challenge progress by user view — detailed progress history and percent completion display | Local Storage + Stream updates | Flutter | Manuel Santiago Prieto |
+
+The Sprint 4 matrix above is intentionally broader than the current Flutter scope and keeps some cross-repo or still-pending items for historical continuity. For the code-backed status in this repository, use the section above as the source of truth.
 
 ### Sprint 3 — Carried-over Features
 
@@ -139,18 +155,16 @@ _BQs differentiated by sprint. Type per Sprint 1 taxonomy._
 
 ### Sprint 4
 
+For this sprint, each team member keeps only one implemented BQ, and the questions below are intentionally kept simple.
+
 | ID | Business Question | Type | Owner |
 |---|---|---|---|
-| BQ-S4-1 | What percentage of users who open a coach comparison tap "View Profile" or "Add Review", and which column position has the highest conversion rate? | Type 4 / Type 5 | Sebastian Rodriguez |
-| BQ-S4-2 | What is the average balance score of auto-composed teams, and how does it compare to manual first-come composition? | Type 2 / Type 4 | Juan Cardenas |
-| BQ-S4-3 | What percentage of journal entries or group posts created offline sync successfully within X seconds after reconnection? | Type 2 | Manuel Santiago Prieto |
-| BQ-S4-4 | How many users join a social sport group after viewing a group recommendation, and which group attributes drive the highest join rate? | Type 1 / Type 2 | Manuel Santiago Prieto |
-| BQ-S4-5 | Which challenge-progress comparison cards produce the most interactions within social groups? | Type 1 / Type 4 | Manuel Santiago Prieto |
-| BQ-S4-6 | Which coach profile fields correlate with the highest comparison-to-booking conversion? | Type 4 | Sebastian Rodriguez |
-| BQ-S4-7 | How much do competition statistics influence challenge continuation after 7 days, and which metric best predicts retention? | Type 5 | Juan Cardenas |
-| BQ-S4-8 | Which groups generate the most repeated participation and challenge re-entry? | Type 4 / Type 5 | Manuel Santiago Prieto |
-| BQ-S4-9 | Which coach comparison layout produces the highest time-on-screen and the most profile opens? | Type 4 / Type 5 | Sebastian Rodriguez |
-| BQ-S4-10 | Which competition summary cards are opened most often and which ones trigger deeper exploration? | Type 1 / Type 4 | Juan Cardenas |
+| BQ-S4-1 | What percentage of users who open a coach comparison tap "View Profile"? | Type 4 | Sebastian Rodriguez |
+| BQ-S4-2 | How many users open recommended events from Home and join one? | Type 1 / Type 2 | Juan Cardenas |
+| BQ-S4-3 | What percentage of pending offline challenge actions sync successfully after reconnect? | Type 2 | Manuel Santiago Prieto |
+| BQ-S4-4 | How many challenge reviews are submitted with stars and comments each week? | Type 1 | Julian Gonzalez |
+| BQ-S4-5 | What percentage of chat sessions recover after reconnect without losing the pending message queue? | Type 2 / Type 4 | Juan Hernandez |
+| BQ-S4-6 | What percentage of offline challenge tracking actions are replayed successfully on reconnect? | Type 2 | Andres Charry |
 
 ### Sprint 3 (reference)
 
