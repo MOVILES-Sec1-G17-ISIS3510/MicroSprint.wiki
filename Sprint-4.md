@@ -508,12 +508,34 @@ _Screenshots of the Kanban board, milestones, issues, merge requests, and branch
 ### Flutter
 _Screenshots of the Kanban board, milestones, issues, merge requests, and branches used throughout the sprint._
 
-- Milestone "Sprint 4": _screenshot_
-- Kanban board: _screenshot_
-- Issues: _screenshot_
-- Pull requests: _screenshot_
-- Merge history + branch policy: _screenshot_
-- Commits: _screenshot_
+- Milestone "Sprint 4": 
+
+![Flutter Milestone](https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint4/FlutterMilestone.png)
+
+- Kanban board: 
+
+![Flutter Kanban](https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint4/FlutterKanbanBoard.png)
+
+- Issues: 
+
+![Flutter Issues1](https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint4/FlutterIssues1.png)
+![Flutter Issues2](https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint4/FlutterIssues2.png)
+
+- Pull requests: 
+
+![Flutter Pull1](https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint4/FlutterPullRequest1.png)
+![Flutter Pull2](https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint4/FlutterPullRequest2.png)
+
+- Merge history + branch policy: 
+
+![Flutter Branches1](https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint4/FlutterBranches.png)
+![Flutter Branches2](https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint4/FlutterBranches2.png)
+![Flutter Branches3](https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint4/FlutterBranches3.png)
+
+- Commits:
+
+![Flutter Commit1](https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint4/FlutterCommits.png)
+![Flutter Commit2](https://github.com/MOVILES-Sec1-G17-ISIS3510/MicroSprint/blob/main/images/Sprint4/FlutterCommits3.png)
 
 ---
 
