@@ -494,7 +494,18 @@ All items above are presented as canonical documentation entries for Sprint 3 de
 ---
 
 ## 10. Git Flow Evidence
+### Kodlin
+_Screenshots of the Kanban board, milestones, issues, merge requests, and branches used throughout the sprint._
 
+- Milestone "Sprint 4": _screenshot_
+- Kanban board: _screenshot_
+- Issues: _screenshot_
+- Pull requests: _screenshot_
+- Merge history + branch policy: _screenshot_
+- Commits: _screenshot_
+
+
+### Flutter
 _Screenshots of the Kanban board, milestones, issues, merge requests, and branches used throughout the sprint._
 
 - Milestone "Sprint 4": _screenshot_
