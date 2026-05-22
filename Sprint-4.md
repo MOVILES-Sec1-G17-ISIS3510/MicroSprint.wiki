@@ -403,21 +403,21 @@ GPU/raster thread frame time during scroll: _pendiente — valor medido._
 
 The codebase includes several focused, low-risk optimizations implemented specifically for the Challenges ("Retos") feature. These are small, measurable changes that improve perceived performance, memory usage, and responsiveness when users browse, review, and sync challenges.
 
-- TTL image cache with LRU semantics ([lib/core/services/ttl_image_cache_service.dart](lib/core/services/ttl_image_cache_service.dart))
+- TTL image cache with LRU semantics ([lib/core/services/ttl_image_cache_service.dart](https://github.com/MOVILES-Sec1-G17-ISIS3510/UniandesSport-Flutter/blob/development/lib/core/services/ttl_image_cache_service.dart))
   - Implementation: in-memory LinkedHashMap-based LRU cache plus per-URL TTL timers. Methods: `get`, `put`, `remove`, `clear`, `getStats`, `getCacheDetails`.
   - Why it helps: review images are heavy; keeping a small, bounded memory cache (default 20 entries) avoids repeated network fetches, reduces jank when scrolling lists with images, and guarantees old entries expire automatically.
   - Evidence: hit/miss and eviction counters are tracked and exposed via `getStats()` for runtime verification.
 
-- Local persistence and cache-first snapshots ([lib/core/local_storage/retos_local_storage_service.dart](lib/core/local_storage/retos_local_storage_service.dart))
+- Local persistence and cache-first snapshots ([lib/core/local_storage/retos_local_storage_service.dart](https://github.com/MOVILES-Sec1-G17-ISIS3510/UniandesSport-Flutter/blob/development/lib/core/local_storage/retos_local_storage_service.dart))
   - Implementation: challenge snapshots are stored in SQLite (`challenge_snapshots`) for list rendering and offline fallback; small favourites/bookmarks are stored in a Hive box; UI preferences use `SharedPreferences`.
   - Why it helps: pre-caching Firestore documents into local relational storage allows the UI to present ordered results (`ORDER BY updated_at DESC`) instantly while remote revalidation happens in the background. Hive bookmarks provide O(1) key lookups for user-saved items.
   - Notable code patterns: `insert(..., conflictAlgorithm: ConflictAlgorithm.replace)` is used to avoid duplicate rows when refreshing cached data.
 
-- Database-level support for bulk operations and indexes ([lib/core/local_storage/database_helper.dart](lib/core/local_storage/database_helper.dart))
+- Database-level support for bulk operations and indexes ([lib/core/local_storage/database_helper.dart](https://github.com/MOVILES-Sec1-G17-ISIS3510/UniandesSport-Flutter/blob/development/lib/core/local_storage/database_helper.dart))
   - Implementation: `DatabaseHelper` exposes `batchInsert()` and `transaction()` helpers and creates an index (`idx_coaches_cache_coach_of_month`) to avoid full-table scans for the "coach of the month" query.
   - Why it helps: batch inserts and transactions reduce I/O overhead when caching many documents (e.g., caching challenge catalog from Firestore). Indexes reduce query time for frequent filters.
 
-- Async patterns and isolate-based scoring ([lib/core/services/async_patterns_service.dart](lib/core/services/async_patterns_service.dart))
+- Async patterns and isolate-based scoring ([lib/core/services/async_patterns_service.dart](https://github.com/MOVILES-Sec1-G17-ISIS3510/UniandesSport-Flutter/blob/development/lib/core/services/async_patterns_service.dart))
   - Implementation: heavy scoring and recommendation computations are executed with `compute()` (isolates) in `_scoreComputationIsolate`. Streams are bounded (`limit(20)`) and ordered at the source to avoid large snapshots. `runTransaction` is used for atomic updates when syncing progress to Firestore. Retry with exponential backoff is implemented for transient errors.
   - Why it helps: offloading CPU-heavy ranking to an isolate prevents frame jank. Limiting streams and ordering reduces memory and network usage when listening to real-time updates. Transactions guarantee atomic updates and avoid partial writes.
 
