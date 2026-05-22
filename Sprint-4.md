@@ -185,7 +185,13 @@ _Describe each scenario where the app must operate without internet or under int
 | Scenario | Expected behavior | Strategy | Owner |
 |---|---|---|---|
 | Coach Comparison opened offline | Shows last cached snapshot with a "not up to date" banner | Cache-first / network falling back to cache | Sebastian Rodriguez |
+| Coach list loads on slow or unstable network | Shows cached coaches immediately, then revalidates with Firestore and keeps the latest ranking if the refresh fails | Cache then network + TTL refresh | Sebastian Rodriguez |
+| Coach of the month score must be recomputed | Loads coach reviews in parallel and computes the winner without blocking the UI | Parallel requests + compute isolate | Sebastian Rodriguez |
+| Coach filters are changed repeatedly | Reuses the last local snapshot and updates the visible list without showing an empty screen | Local cache + incremental refresh | Sebastian Rodriguez |
 | Competition statistics dashboard offline | Shows latest local summary and marks charts as pending refresh | Local snapshot + eventual refresh | Juan Cardenas |
+| Home opens with no connectivity | Shows the last known recommended events and personal shortcuts instead of a blank state | Cache-first + fallback UI | Juan Cardenas |
+| Event search or join happens with poor connectivity | Keeps the form usable, shows pending state, and retries the request once the connection is back | Optimistic UI + retry on reconnect | Juan Cardenas |
+| Sports feed refresh is triggered from Home | Uses the last cached feed first and refreshes the list in the background | Stale-while-revalidate | Juan Cardenas |
 | Social groups opened offline | Shows cached group cards, last known members, and pending join/create actions | Offline-first read + local queue | Manuel Santiago Prieto |
 | Create group while offline | Saves the new group locally and marks it as pending sync | Offline-first write + sync on reconnect | Manuel Santiago Prieto |
 | Compare challenge progress inside a group offline | Uses local cached challenge snapshots and locally stored progress deltas | Local storage + cache-first UI | Manuel Santiago Prieto |
@@ -196,6 +202,7 @@ _Describe each scenario where the app must operate without internet or under int
 | Decision | Rationale |
 |---|---|
 | Cache-first for read-heavy comparison and group discovery | Avoids empty screens and gives instant response; social and coach data tolerates being slightly stale |
+| Stale-while-revalidate for Home and Coaches | Juan and Sebastian can show cached content immediately and then silently refresh it in the background without interrupting navigation |
 | Local queue + sync on reconnect | Offline writes are stored immediately and replayed when network returns, minimizing friction and data loss |
 | Cache + pending-state banners | The user knows whether content is fresh, cached, or waiting for synchronization |
 | Stream-based refresh where possible | Keeps the UI reactive when the connection or data source changes |
@@ -209,7 +216,10 @@ _Data persisted locally, mechanism used, and justification._
 | Stored Data | Mechanism | Justification | Owner |
 |---|---|---|---|
 | Competition statistics snapshots | SQLite | Keeps analytical summaries available offline and avoids re-querying remote sources | Juan Cardenas |
+| Home recommendations and event feed snapshots | SQLite + SharedPreferences | Lets Home open instantly with the latest recommendations and small UI state, even before Firestore refresh completes | Juan Cardenas |
+| Play/event filters and last search state | SharedPreferences | Preserves the last selected sport and filter combination so the event view can reopen in the same context | Juan Cardenas |
 | Candidate comparisons for coaches | SQLite / cache snapshot | Allows comparison to load quickly and remain available offline | Sebastian Rodriguez |
+| Coach list snapshot and coach-of-the-month metadata | SQLite + Hive | Stores the current coach catalog and the latest highlighted coach so Sebastian's screen can render instantly on reopen | Sebastian Rodriguez |
 | Social groups and cached membership summaries | SQLite | Lets the group feed work without internet and preserves the last known state | Manuel Santiago Prieto |
 | Pending group actions (join/create/compare) | SQLite sync queue | Supports eventual consistency and guarantees that actions are not lost | Manuel Santiago Prieto |
 | Challenge journal entries / progress logs | SQLite / Drift | Keeps progress usable offline and preserves pending entries until sync | Manuel Santiago Prieto |
@@ -217,6 +227,7 @@ _Data persisted locally, mechanism used, and justification._
 | Lightweight preferences and filters | SharedPreferences | Fast storage for small settings such as last filter, offline mode, and user choices | Manuel Santiago Prieto / Sebastian Rodriguez |
 | Competition streak counters and completion percentages | SharedPreferences / SQLite | Lets Juan's views render fast summary chips without recomputing metrics each time | Juan Cardenas |
 | Coach comparison history and last-selected coach set | SQLite | Lets Sebastian reopen the latest comparison with no extra network cost | Sebastian Rodriguez |
+| Coach ranking inputs and review counters | SharedPreferences + SQLite | Saves the small metadata used by Sebastian's ranking and comparison UI so it can rebuild instantly after app restart | Sebastian Rodriguez |
 | Kotlin persisted data | _pending_ | _pending_ | _pending_ |
 
 ---
@@ -229,7 +240,10 @@ _Operations running off the main thread, mechanism used, and justification._
 |---|---|---|---|
 | Team balancing and ranking calculations | Flutter `compute()` → isolate | The combinatorial scoring algorithm can be CPU-heavy and should not block the UI thread | Juan Cardenas |
 | Comparison ranking for coaches | Flutter `compute()` / async scoring | Ranking multiple profiles and generating insights can be expensive if done synchronously | Sebastian Rodriguez |
+| Coach of the month and review aggregation | `Future.wait` + `compute()` | Sebastian needs parallel Firestore reads for reviews and an isolate for the final ranking so the screen stays responsive | Sebastian Rodriguez |
 | Competition summaries aggregation | Future + async/await + cached results | Juan's analytics screens can merge progress, history, and ranking without freezing the UI | Juan Cardenas |
+| Home recommendations refresh | Future + async/await + cached seed list | Juan can paint the home feed immediately and then update it without blocking the first frame | Juan Cardenas |
+| Event filters and joins | Future + async/await | Keeps the Play/Home workflow reactive while queries and transactions resolve from Firestore | Juan Cardenas |
 | Social group comparison summaries | Future + async/await | Keeps UI responsive while reading local snapshots and remote data | Manuel Santiago Prieto |
 | Sync pending actions on reconnect | `Future` + background processing | Prevents the app from freezing while replaying queues or uploading data | Manuel Santiago Prieto |
 | Kotlin heavy operation | Dispatchers.Default + withContext | _pending_ | _pending_ |
@@ -243,7 +257,9 @@ _Resources cached, location (memory/disk), and invalidation policy._
 | Resource | Cache Type | Invalidation Policy | Justification | Owner |
 |---|---|---|---|---|
 | Coach comparison snapshots | Memory + Disk | TTL 30 min + LRU over last 5 comparisons; cache key = md5(sorted(coachIds)) | Coach data changes infrequently; instant response is critical for comparison UX | Sebastian Rodriguez |
+| Coach list and coach-of-the-month snapshot | Memory + Disk | TTL-based refresh after Firestore read or manual pull-to-refresh | Lets Sebastian show a full coach screen immediately and avoids a blank state during ranking recomputation | Sebastian Rodriguez |
 | Competition statistics snapshots | Memory + Disk | TTL-based refresh on new activity or after session end | Stats are read frequently and should open instantly | Juan Cardenas |
+| Home recommendations and event cards | Memory + Disk | TTL 5-15 min + stale-while-revalidate on reopen | Juan's home feed must feel instant and still stay fresh when the network comes back | Juan Cardenas |
 | Social group feed summaries | Memory + Disk | TTL + refresh on membership changes | The feed needs to load fast and remain useful when the network is unstable | Manuel Santiago Prieto |
 | Challenge progress summaries | Memory + Disk | Refresh on progress update; keep last known snapshot for offline mode | Prevents lost content and supports offline progress comparison | Manuel Santiago Prieto |
 | Image reviews in challenges | Memory | TTL + LRU (custom cache) | Avoids repeated downloads and improves perceived performance in challenge review cards | Manuel Santiago Prieto |
