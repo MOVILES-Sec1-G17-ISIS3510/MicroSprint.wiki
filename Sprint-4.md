@@ -316,13 +316,13 @@ _For each optimization: code and profiler results before, the implementation sni
 
 ### Optimization #1 — Single-pass filtering in CoachesViewModel
  
-**File:** `lib/features/coach/viewmodels/coaches_view_model.dart` (`_applyFilters`)
+- **File:** lib/features/coach/viewmodels/coaches_view_model.dart (_applyFilters)
 
-**Tool:** Flutter DevTools (Performance), profile mode
+- **Tool:** Flutter DevTools (Performance), profile mode
 
-**Scenario:** Typing in the coach search slowly. Measured with N≈200 coaches.
+- **Scenario:** Typing in the coach search slowly. Measured with N≈200 coaches.
  
-**What was wrong.** `_applyFilters()` runs on every keystroke and every filter change. The old version did up to five chained `.where().toList()` passes over the full list (sport, name, rating, price, verified), creating a new intermediate list on each pass. It also built a `RegExp` and called `toLowerCase()` once per coach, inside the loop.
+**What was wrong:** _applyFilters() runs on every keystroke and every filter change. The old version did up to five chained .where().toList() passes over the full list (sport, name, rating, price, verified), creating a new intermediate list on each pass. It also built a RegExp and called toLowerCase() once per coach, inside the loop.
  
 **Before**
 ```dart
@@ -354,11 +354,12 @@ void _applyFilters() {
 ```
  
 Profiler before: 
+
 <img width="921" height="403" alt="image" src="https://github.com/user-attachments/assets/ff86b2f1-5823-43ed-a118-aa371c8b91ad" />
 
-DevTools showed **UI Jank Detected** on several frames. A janky frame measured **UI 11.2 ms** (Build 6.2 + Layout 5.0), Raster 1.6 ms. Several red (jank) frames during typing.
+DevTools showed UI Jank Detected on several frames. A janky frame measured UI 11.2 ms (Build 6.2 + Layout 5.0), Raster 1.6 ms. Several red (jank) frames during typing.
  
-**The change.** One `.where()` + one `.toList()` (one allocation instead of six). The `RegExp` is moved out as a class field so it is built once, not per coach. `toLowerCase()` and the filter flags are computed once before the loop.
+**The change:** One .where() plus one .toList() (one allocation instead of six). The RegExp is moved out as a class field so it is built once, not per coach. toLowerCase() and the filter flags are computed once before the loop.
  
 **After**
 ```dart
@@ -392,11 +393,9 @@ Profiler after:
 <img width="1048" height="480" alt="image" src="https://github.com/user-attachments/assets/5ad86f05-38ba-49b0-b337-3748bae3843a" />
 
 
-Same scenario. DevTools showed **no jank detected**. A frame measured **UI 7.7 ms** (Build 4.1 + Layout 1.7), Raster 3.7 ms. No red (jank) frames during typing.
+Same scenario. DevTools showed no jank detected. A frame measured **UI 7.7 ms** (Build 4.1 + Layout 1.7), Raster 3.7 ms. No red (jank) frames during typing.
  
-**Result.** The filtering stopped causing jank: DevTools went from "UI Jank Detected" on several frames to no jank, and the filtering frame dropped from about UI 11.2 ms to 7.7 ms. The change is statement-level, the filtered output is the same, and it does not change the design or architecture. The effect depends on the data size (measured with N≈200).
- 
-_The before/after frames are representative single frames, the main evidence is the pattern jank frames before and none after._
+**Result:** The filtering stopped causing jank: DevTools went from "UI Jank Detected" on several frames to no jank, and the filtering frame dropped from about UI 11.2 ms to 7.7 ms. The change is statement-level, the filtered output is the same, and it does not change the design or architecture. The effect depends on the data size (measured with N≈200). The before/after frames are representative single frames, the main evidence is the pattern jank frames before and none after.
 
 ### Optimization #2 — Team composition scoring off the main thread
 
