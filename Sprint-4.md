@@ -314,60 +314,89 @@ _Resources cached, location (memory/disk), and invalidation policy._
 
 _For each optimization: code and profiler results before, the implementation snippet, and profiler results after._
 
-### Optimization #1 — Remove redundant overdraw in CoachCard
+### Optimization #1 — Single-pass filtering in CoachesViewModel
  
-**Target:** existing Coaches view (`lib/features/coach/widgets/coach_card.dart`)
-**Profiling tool:** Android GPU Overdraw debugger + Flutter DevTools (GPU/raster thread)
-**Device:** Samsung [_modelo_] (R5CX801WRPP), profile mode
-**Type:** Overdraw reduction — statement level, no architecture/design change
+**File:** `lib/features/coach/viewmodels/coaches_view_model.dart` (`_applyFilters`)
+
+**Tool:** Flutter DevTools (Performance), profile mode
+
+**Scenario:** Typing in the coach search slowly. Measured with N≈200 coaches.
  
-**Problem.** The outer `Container` of each `CoachCard` paints `colorScheme.surface` in its `BoxDecoration`. The `ProfesPage` `Scaffold` already paints that same color across the whole screen by default (Material 3 uses `colorScheme.surface` when `Scaffold.backgroundColor` is not set). Every pixel under a card is therefore painted twice: once by the Scaffold, once by the card. Across the list area this is sustained 2x overdraw over most of the viewport.
+**What was wrong.** `_applyFilters()` runs on every keystroke and every filter change. The old version did up to five chained `.where().toList()` passes over the full list (sport, name, rating, price, verified), creating a new intermediate list on each pass. It also built a `RegExp` and called `toLowerCase()` once per coach, inside the loop.
  
 **Before**
- 
-Code (`coach_card.dart`, lines ~19-25):
 ```dart
-return Container(
-  padding: const EdgeInsets.all(16),
-  decoration: BoxDecoration(
-    color: colorScheme.surface,                  // redundant with Scaffold
-    borderRadius: BorderRadius.circular(12),
-    border: Border.all(color: colorScheme.outlineVariant),
-  ),
-  child: Column(
-    crossAxisAlignment: CrossAxisAlignment.start,
-    children: [ /* ... */ ],
-  ),
-);
+void _applyFilters() {
+  List<Coach> filtered = List.from(_allCoaches);              // alloc 1
+  if (_selectedSport != "All Coaches") {
+    filtered = filtered.where((c) => c.deporte == _selectedSport).toList();   // alloc 2
+  }
+  if (_searchQuery.isNotEmpty) {
+    filtered = filtered.where((c) =>
+        c.nombre?.toLowerCase().contains(_searchQuery.toLowerCase()) ?? false) // toLowerCase per coach
+      .toList();                                                               // alloc 3
+  }
+  filtered = filtered.where((c) {                              // alloc 4
+    final reviews = c.totalReviews ?? 0;
+    if (reviews == 0) return true;
+    return (c.rating ?? 0) >= _minRating;
+  }).toList();
+  filtered = filtered.where((c) {                              // alloc 5
+    final p = double.tryParse((c.precio ?? '').replaceAll(RegExp(r'[^\d.]'), '')) ?? 0; // RegExp per coach
+    return p <= _maxPrice;
+  }).toList();
+  if (_onlyVerified) {
+    filtered = filtered.where((c) => c.verified == true).toList();   // alloc 6
+  }
+  _filteredCoaches = filtered;
+  notifyListeners();
+}
 ```
  
-Profiler result: _pendiente — screenshot del GPU Overdraw overlay (área de los cards en verde = 2x)._
-GPU/raster thread frame time during scroll: _pendiente — valor medido._
+Profiler before: 
+<img width="921" height="403" alt="image" src="https://github.com/user-attachments/assets/ff86b2f1-5823-43ed-a118-aa371c8b91ad" />
+
+DevTools showed **UI Jank Detected** on several frames. A janky frame measured **UI 11.2 ms** (Build 6.2 + Layout 5.0), Raster 1.6 ms. Several red (jank) frames during typing.
  
-**Optimization**
- 
-Remove the redundant `color` property. The `border` and `borderRadius` stay, so the card looks identical (the parent already provides the same color underneath).
-```dart
-return Container(
-  padding: const EdgeInsets.all(16),
-  decoration: BoxDecoration(
-    // color removed: the Scaffold already paints colorScheme.surface
-    borderRadius: BorderRadius.circular(12),
-    border: Border.all(color: colorScheme.outlineVariant),
-  ),
-  child: Column(
-    crossAxisAlignment: CrossAxisAlignment.start,
-    children: [ /* ... */ ],
-  ),
-);
-```
+**The change.** One `.where()` + one `.toList()` (one allocation instead of six). The `RegExp` is moved out as a class field so it is built once, not per coach. `toLowerCase()` and the filter flags are computed once before the loop.
  
 **After**
+```dart
+static final RegExp _priceRegex = RegExp(r'[^\d.]');   // built once, not per coach
  
-Profiler result: _pendiente — screenshot del GPU Overdraw overlay (área de los cards sin color / azul = 1x)._
-GPU/raster thread frame time during scroll: _pendiente — valor medido._
+void _applyFilters() {
+  final lowerQuery = _searchQuery.toLowerCase();        // once, not per coach
+  final hasSportFilter = _selectedSport != "All Coaches";
+  final hasSearchFilter = _searchQuery.isNotEmpty;
  
-**Analysis.** _pendiente — delta cuantitativo real (ej: "overdraw bajó de 2x a 1x en el área de la lista; el GPU thread frame time durante scroll bajó de X ms a Y ms")._ The fix removes one paint pass per card. It is a single-statement change, the visual output is identical, and it scales with the number of cards on screen, which matches the course definition of a micro-optimization (statement-level, no design/architecture change).
+  _filteredCoaches = _allCoaches.where((c) {            // one pass, one allocation
+    if (hasSportFilter && c.deporte != _selectedSport) return false;
+    if (hasSearchFilter) {
+      final name = c.nombre?.toLowerCase() ?? '';
+      if (!name.contains(lowerQuery)) return false;
+    }
+    final reviews = c.totalReviews ?? 0;
+    if (reviews > 0 && (c.rating ?? 0) < _minRating) return false;
+    final p = double.tryParse((c.precio ?? '').replaceAll(_priceRegex, '')) ?? 0;
+    if (p > _maxPrice) return false;
+    if (_onlyVerified && c.verified != true) return false;
+    return true;
+  }).toList();
+ 
+  notifyListeners();
+}
+```
+ 
+Profiler after:
+
+<img width="1048" height="480" alt="image" src="https://github.com/user-attachments/assets/5ad86f05-38ba-49b0-b337-3748bae3843a" />
+
+
+Same scenario. DevTools showed **no jank detected**. A frame measured **UI 7.7 ms** (Build 4.1 + Layout 1.7), Raster 3.7 ms. No red (jank) frames during typing.
+ 
+**Result.** The filtering stopped causing jank: DevTools went from "UI Jank Detected" on several frames to no jank, and the filtering frame dropped from about UI 11.2 ms to 7.7 ms. The change is statement-level, the filtered output is the same, and it does not change the design or architecture. The effect depends on the data size (measured with N≈200).
+ 
+_The before/after frames are representative single frames, the main evidence is the pattern jank frames before and none after._
 
 ### Optimization #2 — Team composition scoring off the main thread
 
