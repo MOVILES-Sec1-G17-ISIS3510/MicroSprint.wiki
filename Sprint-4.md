@@ -138,8 +138,36 @@ _Resources cached, location (memory/disk), and invalidation policy._
 |---|---|---|---|---|
 | Coach comparison snapshots | Memory + Disk | TTL 30 min + LRU over last 5 comparisons; cache key = md5(sorted(coachIds)) | Coach data changes infrequently; instant response is critical for comparison UX | Sebastian Rodriguez |
 | _Kotlin cached resource_ | _pendiente_ | _pendiente_ | _pendiente_ | _pendiente_ |
+
+## 8. Implemented Views
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h2>8. Implemented Views</h2>
+View / Screen | Description | Main Features | Platform | Owner
+-- | -- | -- | -- | --
+Login View | User authentication and session start screen | Email/password login, Firebase Authentication, validation handling | Flutter / Kotlin | pendiente
+Register View | User account creation screen | Profile creation, preference selection, Firebase integration | Flutter / Kotlin | pendiente
+Home View | Main dashboard displaying personalized sports content | Recommended events, personalized feed, navigation shortcuts | Flutter | Santiago Prieto
+Events View | Displays available sport events from Firestore | Event listing, filtering, participation flow | Flutter | Juan Cardenas
+Communities View | Community discovery and interaction screen | Community browsing, subscriptions, offline persistence | Kotlin | pendiente
+Channels Chat View | Real-time messaging interface | Offline chat support, synchronization on reconnect, FCM notifications | Flutter | Juan Hernandez
+Coaches View | Coach exploration and profile visualization | Coach cards, ratings, recommendations | Flutter / Kotlin | pendiente
+Coach Comparison Lab View | Side-by-side comparison interface for coaches | Cached comparison snapshots, profile access, review shortcuts | Flutter | Sebastian Rodriguez
+Challenges Feed View | Displays active and recommended challenges | Smart recommendations, caching, offline queue support | Flutter | Sebastian Rodriguez / Andres Charry
+Challenge Progress View | Tracks challenge completion step-by-step | Progress tracking, synchronization, connectivity-aware UX | Flutter | Juan Cardenas
+Challenge Journal View | Offline-first personal journal for challenges | Local persistence, pending sync queue, optional media attachment | Flutter | Manuel
+Team Auto-Composer View | Automatic balanced team creation interface | Team balancing algorithm, isolate processing, cached candidates | Flutter | Juan Cardenas
+Reviews View | Allows users to submit and visualize challenge reviews | Star ratings, comments, image upload, voice input | Flutter | Julian Gonzalez
+Notifications View | Displays smart challenge and app notifications | Real-time updates, reconnect-aware notifications | Flutter | Santiago Prieto
+Connectivity Status Components | Connectivity-aware UI feedback across the app | Offline banners, retry actions, sync indicators | Flutter | Santiago Prieto
+AI Pose Analysis View | Visual analysis for sports posture/challenges | Asynchronous Vision AI processing, result visualization | Flutter | Andres Charry
+
+</body></html><!--EndFragment-->
+</body>
+</html>
  
-## 8. Micro-optimization
+## 9. Micro-optimization
  
 _For each optimization: code and profiler results before, the implementation snippet, and profiler results after._
  
@@ -172,7 +200,7 @@ _Before / Optimization / After / Analysis_
  
 _Before / Optimization / After / Analysis_
  
-## 9. Git Flow Evidence
+## 10. Git Flow Evidence
  
 _Screenshots of the Kanban board, milestones, issues, merge requests, and branches used throughout the sprint._
  
@@ -182,11 +210,11 @@ _Screenshots of the Kanban board, milestones, issues, merge requests, and branch
 - Pull requests: _screenshot_
 - Merge history + branch policy: _screenshot_
 - Commits: _screenshot_
-## 10. Ethics Video
+## 11. Ethics Video
  
 _pendiente_ — Sprint 4 Ethics Reflection
  
-## 11. Team Member Contributions
+## 12. Team Member Contributions
  
 | Member | Sprint 4 Contribution |
 |---|---|
