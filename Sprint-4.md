@@ -294,7 +294,7 @@ _Resources cached, location (memory/disk), and invalidation policy._
 | Communities View | Community discovery and interaction screen | Community browsing, subscriptions, offline persistence | Kotlin / Flutter social evolution | _pending_ |
 | Channels Chat View | Real-time messaging interface | Offline chat support, synchronization on reconnect, FCM notifications | Kotlin | Juan Hernandez |
 | Coaches View | Coach exploration and profile visualization | Coach cards, ratings, recommendations | Flutter / Kotlin | Sebastian Rodriguez |
-| Coach Comparison Lab View | Side-by-side comparison interface for coaches | Cached comparison snapshots, profile access, review shortcuts | Flutter | Sebastian Rodriguez |
+| Coach Comparison View | Side by side matrix comparison of 2-4 selected coaches | Coach multi selection, columnar comparison grid with "best in X" highlights, cached snapshots (TTL + LRU), quick profile navigation, review shortcut | Flutter | Sebastian Rodriguez |
 | Challenge Feed View | Displays active and recommended challenges | Smart recommendations, caching, offline queue support | Flutter | Manuel Santiago Prieto |
 | Challenge Progress View | Tracks challenge completion step-by-step | Progress tracking, synchronization, connectivity-aware UX | Flutter | Manuel Santiago Prieto |
 | Challenge Progress Summary View | Shows personal totals, streaks, and completion ratios across competitions | Summary cards, cached metrics, history over time | Flutter | Manuel Santiago Prieto |
@@ -304,7 +304,6 @@ _Resources cached, location (memory/disk), and invalidation policy._
 | Notifications View | Displays smart challenge and app notifications | Real-time updates, reconnect-aware notifications | Flutter | Santiago Prieto |
 | Connectivity Status Components | Connectivity-aware UI feedback across the app | Offline banners, retry actions, sync indicators | Flutter | Santiago Prieto |
 | AI Pose Analysis View | Visual analysis for sports posture/challenges | Asynchronous Vision AI processing, result visualization | Kotlin | Andres Charry |
-| Coach Comparison View | Full comparison page with selected coaches, cached metrics, and profile navigation | Comparison history, cached snapshots, quick profile jump | Flutter | Sebastian Rodriguez |
 | Social Groups View | Discover, join, and create groups by sport affinity | Group cards, recommendations, group membership, challenge comparison | Flutter | Manuel Santiago Prieto |
 | Group Comparison View | Compare challenge progress among group members | Progress charts, member ranking, cached snapshots | Flutter | Manuel Santiago Prieto |
 | Competition Statistics View | User competition analytics and trends | Participations summary, ranking trends, performance metrics | Flutter | Juan Cardenas |
