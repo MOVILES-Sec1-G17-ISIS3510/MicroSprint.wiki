@@ -581,7 +581,7 @@ _Screenshots of the Kanban board, milestones, issues, merge requests, and branch
 
 ## 11. Ethics Video
 
-_pendiente_ — Sprint 4 Ethics Reflection
+**Ethics video:** [_Sprint 4 Ethics Video_](https://uniandes-my.sharepoint.com/:v:/g/personal/jd_gonzalez2_uniandes_edu_co/IQAC5UVLNx3SSYO8ZU3f6XHcAcigEPMEehS0inTx5b_FLyo?e=4Ncs71)
 
 ---
 
