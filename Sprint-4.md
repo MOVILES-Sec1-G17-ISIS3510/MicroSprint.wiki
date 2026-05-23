@@ -121,21 +121,28 @@ The Sprint 4 matrix above is intentionally broader than the current Flutter scop
 
 ### Sprint 3 — Carried-over Features
 
+### Flutter Team
+
+| # | Functionality | Owner |
+|---|---|---|
+| 1 | Automatic synchronization on reconnect | Juan Cardenas |
+| 2 | Local persistence of community topic subscriptions for FCM | Sebastian Rodriguez |
+| 3 | Step-based challenge progress | Juan Cardenas |
+| 4 | Smart challenge recommendation engine | Manuel Santiago Prieto |
+| 5 | Offline-First Challenge Tracking Queue | Manuel Santiago Prieto |
+| 6 | Smart real-time challenge notification | Manuel Santiago Prieto |
+| 7 | FCM token lifecycle sync to user profile | Sebastian Rodriguez |
+| 8 | Connectivity-aware UX in coaches/challenges | Manuel Santiago Prieto |
+| 9 | Challenge Feed RAM/Disk Caching | Manuel Santiago Prieto |
+
+### Kotlin Team
+
 | # | Functionality | Owner |
 |---|---|---|
 | 1 | Channel chat with offline support | Juan Hernandez |
-| 2 | Automatic synchronization on reconnect | Juan Cardenas |
-| 3 | Local persistence of community topic subscriptions for FCM | Sebastian Rodriguez |
-| 4 | Step-based challenge progress | Juan Cardenas |
-| 5 | Smart challenge recommendation engine | Manuel Santiago Prieto |
-| 6 | Offline-First Challenge Tracking Queue | Manuel Santiago Prieto |
-| 7 | Challenge reviews with stars, comments, image, and voice input | Julian Gonzalez |
-| 8 | Smart real-time challenge notification | Manuel Santiago Prieto |
-| 9 | FCM token lifecycle sync to user profile | Sebastian Rodriguez |
-| 10 | Asynchronous Vision AI Pose Analysis | Andres Charry |
-| 11 | Pending reviews local queue with sync on reconnect | Juan Hernandez |
-| 12 | Connectivity-aware UX in coaches/challenges | Manuel Santiago Prieto |
-| 13 | Challenge Feed RAM/Disk Caching | Manuel Santiago Prieto |
+| 2 | Challenge reviews with stars, comments, image, and voice input | Julian Gonzalez |
+| 3 | Asynchronous Vision AI Pose Analysis | Andres Charry |
+| 4 | Pending reviews local queue with sync on reconnect | Juan Hernandez |
 
 ### Sprint 2 — Carried-over Features
 
