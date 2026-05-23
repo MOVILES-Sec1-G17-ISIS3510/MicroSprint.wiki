@@ -210,7 +210,6 @@ For this sprint, each team member keeps only one implemented BQ, and the questio
 | BQ-S3-1 | What percentage of pending offline actions sync successfully within 60 seconds after reconnection? | Type 2 | Sebastian Rodriguez |
 | BQ-S3-2 | What loading-time difference do users perceive when opening cached coaches/challenges versus remote-only load? | Type 4 / Type 5 | Santiago Prieto |
 | BQ-S3-3 | What is the conversion rate of unstructured user tracks into successful challenge progress updates via the AI Review Strategy? | Type 4 / Type 5 | Andres Charry |
-| BQ-S3-4 | What percentage of users keep push notifications enabled 14 days after first grant? | Type 1 / Type 4 | Juan Cardenas |
 | BQ-S3-5 | Which sports or physical activities are being searched for by users that the platform currently lacks? | Type 3 | Julian Gonzalez |
 | BQ-S3-6 | Which sync failures most affect trust and should be prioritized first? | Type 4 / Type 5 | Juan Hernandez |
 
@@ -222,8 +221,6 @@ For this sprint, each team member keeps only one implemented BQ, and the questio
 | BQ2 | What is the daily count of successful event registrations across all sport categories? | Type 1 | Andres Charry |
 | BQ3 | What is the most frequently scheduled sport by the user in their training and coaching history? | Type 2 | Sebastian Rodriguez |
 | BQ4 | What is the conversion percentage of automated notifications into effective tournament registrations? | Type 2 | Sebastian Rodriguez |
-| BQ5 | How much time has elapsed since the last coaching or tutoring session for users with an upcoming tournament or challenge? | Type 2 | Juan Cardenas |
-| BQ6 | What is the available capacity of upcoming tournaments within the sports categories the user interacts with most? | Type 2 | Juan Cardenas |
 
 ---
 
