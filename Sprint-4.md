@@ -98,9 +98,9 @@ _List all features, differentiating Sprint 2, Sprint 3, and Sprint 4. Owner spec
 | S4-5 | Social Groups / Sport Circles — users can join groups by sport interest, create groups, and compare challenge progress with members | Eventual Connectivity + Local Storage + Stream-based updates | Flutter | Manuel Santiago Prieto |
 | S4-6 | Social Feed and Group Discovery — view of public groups, recommended groups, and member activity | Stream + cache-first fallback | Flutter | Manuel Santiago Prieto |
 | S4-7 | Challenge Comparison within Groups — compare progress among members of the same group or challenge | Local storage + async ranking | Flutter | Manuel Santiago Prieto |
-| S4-8 | Kotlin equivalent for coach insights / comparisons | Caching | Kotlin | _pending_ |
-| S4-9 | Kotlin equivalent for competition statistics | Local Storage + multi-threading | Kotlin | _pending_ |
-| S4-10 | Kotlin equivalent for social groups | Eventual Connectivity + Local Storage | Kotlin | _pending_ |
+| S4-8 | Kotlin equivalent for coach insights / comparisons | Caching | Kotlin | Julian Gonzalez|
+| S4-9 | Kotlin equivalent for competition statistics | Local Storage + multi-threading | Kotlin | Andrés Charry|
+| S4-10 | Kotlin equivalent for social groups | Eventual Connectivity + Local Storage | Kotlin | Juan Hernández|
 
 ### Sprint 4 — Existing Features Kept From Previous Sprints
 
