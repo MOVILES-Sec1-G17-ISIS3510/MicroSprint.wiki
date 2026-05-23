@@ -317,14 +317,18 @@ _Resources cached, location (memory/disk), and invalidation policy._
 
 ---
 
-## 8. Implemented Views
+## 8. Views
+
+### Implemented Views
 
 | View / Screen | Description | Main Features | Platform | Owner |
 |---|---|---|---|---|
-| Login View | User authentication and session start screen | Email/password login, Firebase Authentication, validation handling | Flutter / Kotlin | Manuel Prieto - Juan Carcenas /|
-| Register View | User account creation screen | Profile creation, preference selection, Firebase integration | Flutter / Kotlin | Manuel Prieto - Juan Carcenas / |
+| Login View | User authentication and session start screen | Email/password login, Firebase Authentication, validation handling | Flutter / Kotlin | Manuel Prieto /|
+| Register View | User account creation screen | Profile creation, preference selection, Firebase integration | Flutter / Kotlin | Manuel Prieto / |
 | Home View | Main dashboard displaying personalized sports content | Recommended events, personalized feed, navigation shortcuts | Flutter | Juan Cardenas |
-| Events View | Displays available sport events from Firestore | Event listing, filtering, participation flow | Flutter | Juan Cardenas |
+| Schedule View | User scheduled events with cards for viewing the detail and leaving matches. Protected with Hive with Optimistic UI approach | View personal scheduled events | Flutter | Juan Cardenas |
+| Events View | Displays available sport events from Firestore and allows creation | Event listing, filtering, participation flow | Flutter | Juan Cardenas |
+| AI Calisthenic analysis view | Analysis and recommendations with commentaries and uploaded picture | Online AI analyisis with Gemini | Flutter | Juan Cardenas |
 | Communities View | Community discovery and interaction screen | Community browsing, subscriptions, offline persistence | Kotlin / Flutter social evolution | Manuel Prieto |
 | Channels Chat View | Real-time messaging interface | Offline chat support, synchronization on reconnect, FCM notifications | Kotlin | Juan Hernandez |
 | Coaches View | Coach exploration and profile visualization | Coach cards, ratings, recommendations | Flutter / Kotlin | Sebastian Rodriguez |
@@ -333,15 +337,18 @@ _Resources cached, location (memory/disk), and invalidation policy._
 | Challenge Progress View | Tracks challenge completion step-by-step | Progress tracking, synchronization, connectivity-aware UX | Flutter | Manuel Santiago Prieto |
 | Challenge Progress Summary View | Shows personal totals, streaks, and completion ratios across competitions | Summary cards, cached metrics, history over time | Flutter | Manuel Santiago Prieto |
 | Challenge Journal View | Offline-first personal journal for challenges | Local persistence, pending sync queue, optional media attachment | Flutter | Manuel Santiago Prieto |
-| Team Auto-Composer View | Automatic balanced team creation interface | Team balancing algorithm, isolate processing, cached candidates | Flutter | Juan Cardenas |
 | Reviews View | Allows users to submit and visualize challenge reviews | Star ratings, comments, image upload, voice input | Kotlin | Julian Gonzalez |
 | Notifications View | Displays smart challenge and app notifications | Real-time updates, reconnect-aware notifications | Flutter | Santiago Prieto |
 | Connectivity Status Components | Connectivity-aware UI feedback across the app | Offline banners, retry actions, sync indicators | Flutter | Santiago Prieto |
 | AI Pose Analysis View | Visual analysis for sports posture/challenges | Asynchronous Vision AI processing, result visualization | Kotlin | Andres Charry |
 | Social Groups View | Discover, join, and create groups by sport affinity | Group cards, recommendations, group membership, challenge comparison | Flutter | Manuel Santiago Prieto |
 | Group Comparison View | Compare challenge progress among group members | Progress charts, member ranking, cached snapshots | Flutter | Manuel Santiago Prieto |
-| Competition Statistics View | User competition analytics and trends | Participations summary, ranking trends, performance metrics | Flutter | Juan Cardenas |
 
+## New Views
+
+| View / Screen | Description | Main Features | Platform | Owner |
+|---|---|---|---|---|
+| Analysis tools | This new view contains analysis tools for sports organized in a grid view with different cards | Calisthenics AI assistant, Diet Recommendations | Flutter | Juan Cardenas
 ---
 
 ## 9. Micro-optimization
