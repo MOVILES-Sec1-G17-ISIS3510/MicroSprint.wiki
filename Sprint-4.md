@@ -125,15 +125,26 @@ The Sprint 4 matrix above is intentionally broader than the current Flutter scop
 
 | # | Functionality | Owner |
 |---|---|---|
-| 1 | Automatic synchronization on reconnect | Juan Cardenas |
-| 2 | Local persistence of community topic subscriptions for FCM | Sebastian Rodriguez |
-| 3 | Step-based challenge progress | Juan Cardenas |
-| 4 | Smart challenge recommendation engine | Manuel Santiago Prieto |
-| 5 | Offline-First Challenge Tracking Queue | Manuel Santiago Prieto |
-| 6 | Smart real-time challenge notification | Manuel Santiago Prieto |
-| 7 | FCM token lifecycle sync to user profile | Sebastian Rodriguez |
-| 8 | Connectivity-aware UX in coaches/challenges | Manuel Santiago Prieto |
-| 9 | Challenge Feed RAM/Disk Caching | Manuel Santiago Prieto |
+| 1 | Compression of image for calisthenic analysis (Isolate) | Juan Cardenas |
+| 2 | Connectivity status stream in sync engine | Juan Cardenas |
+| 3 | Synchronization of local changes with firebase (Future) | Juan Cardenas |
+| 4 | SQLite for events in sync engine | Juan Cardenas |
+| 5 | Hive for saving timeslots and scheduled events | Juan Cardenas |
+| 6 | Color theme with sharedPreferences | Juan Cardenas |
+| 7 | Local files + Hive for saving response from calisthenics AI assistant | Juan Cardenas |
+| 8 | Protected offline app launch | Juan Cardenas |
+| 9 | Protected offline sport event creation | Juan Cardenas |
+| 10 | Protected connection lost during AI calisthenic analysis | Juan Cardenas |
+| 11 | Flutter Cache Image for profile picture | Juan Cardenas |
+| 12 | LRUCache for sport event details | Juan Cardenas |
+| 13 | Local persistence of community topic subscriptions for FCM | Sebastian Rodriguez |
+| 14 | Step-based challenge progress | Juan Cardenas |
+| 15 | Smart challenge recommendation engine | Manuel Santiago Prieto |
+| 16 | Offline-First Challenge Tracking Queue | Manuel Santiago Prieto |
+| 17 | Smart real-time challenge notification | Manuel Santiago Prieto |
+| 18 | FCM token lifecycle sync to user profile | Sebastian Rodriguez |
+| 19 | Connectivity-aware UX in coaches/challenges | Manuel Santiago Prieto |
+| 20 | Challenge Feed RAM/Disk Caching | Manuel Santiago Prieto |
 
 ### Kotlin Team
 
