@@ -813,12 +813,12 @@ All items above are presented as canonical documentation entries for Sprint 3 de
 ### Kodlin
 _Screenshots of the Kanban board, milestones, issues, merge requests, and branches used throughout the sprint._
 
-- Milestone "Sprint 4": _screenshot_
-- Kanban board: _screenshot_
-- Issues: _screenshot_
-- Pull requests: _screenshot_
-- Merge history + branch policy: _screenshot_
-- Commits: _screenshot_
+- Milestone "Sprint 4": <img width="1247" height="170" alt="image" src="https://github.com/user-attachments/assets/395936a9-b68d-421e-87ad-1aff77a489bf" />
+- Kanban board: <img width="1452" height="914" alt="image" src="https://github.com/user-attachments/assets/311a1153-3737-48aa-b446-b8b1a688f34c" />
+- Issues: <img width="1254" height="859" alt="image" src="https://github.com/user-attachments/assets/b16fa1fa-5b35-4713-8c62-93245c7eb3cd" />
+- Pull requests: <img width="1266" height="665" alt="image" src="https://github.com/user-attachments/assets/a2b47281-62a9-4410-8ecc-a70842277f50" />
+- Merge history + branch policy: <img width="922" height="852" alt="image" src="https://github.com/user-attachments/assets/7e86631c-89c8-4c32-8b7d-8a690f3a0c24" />
+- Commits: <img width="1375" height="808" alt="image" src="https://github.com/user-attachments/assets/714d9664-e9d9-4c30-a2ac-c492d5c9c64a" />
 
 
 ### Flutter
