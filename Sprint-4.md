@@ -784,7 +784,7 @@ Profiler after: _screenshot_
 
 ### Optimization #7 — Replace map() spread with an indexed loop for event cards (Juan Cardenas)
 
-- **File:** C:\Users\USUARIO\Documents\Andes\Octavo\Moviles\UniandesSport-Flutter\lib\features\play\views\play_page.dart
+- **File:** lib\features\play\views\play_page.dart
 
 - **Scenario:** Rebuilding the Play screen when search results are displayed.
 
