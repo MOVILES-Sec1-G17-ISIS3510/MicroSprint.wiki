@@ -154,7 +154,17 @@ The Sprint 4 matrix above is intentionally broader than the current Flutter scop
 | 2 | Sport Events in Play View with Firebase integration (External Service) | Juan Cardenas |
 | 3 | Recommended sport events based on the users preferences (BQ Type 2) | Juan Cardenas |
 | 4 | Free timeslots extraction from voice (sensor) | Juan Cardenas |
-| 5 | Communities / Channels / Challenges / Coaches / Wall (Kotlin) | _pending_ |
+| 5 | Challenge filter by sport, goal, and status | Manuel Santiago Prieto |
+| 6 | Challenges list and challenge browsing view | Manuel Santiago Prieto |
+| 7 | Challenge creation flow | Manuel Santiago Prieto |
+| 8 | Step sensor integration for challenge progress | Manuel Santiago Prieto |
+| 9 | Challenge reviews and feedback in retos | Manuel Santiago Prieto |
+| 10 | Challenge recommendation based on user affinity | Manuel Santiago Prieto |
+| 11 | Coach search and filtering | Sebastian Rodriguez |
+| 12 | Coach reviews with audio sensor support | Sebastian Rodriguez |
+| 13 | Coaches map view | Sebastian Rodriguez |
+| 14 | Coach profile view | Sebastian Rodriguez |
+| 15 | Coach call integration by phone number | Sebastian Rodriguez |
 
 ### Kotlin Team
 
