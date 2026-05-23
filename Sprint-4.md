@@ -218,7 +218,7 @@ For this sprint, each team member keeps only one implemented BQ, and the questio
 
 | ID | Business Question | Type | Owner |
 |---|---|---|---|
-| BQ1 | What is the daily count of unique users interacting with each specific sport category? | Type 1 | Andres Charry |
+| BQ1 | What is the daily count of unique users interacting with each specific sport category? | Type 1 | Juan Cardenas |
 | BQ2 | What is the daily count of successful event registrations across all sport categories? | Type 1 | Andres Charry |
 | BQ3 | What is the most frequently scheduled sport by the user in their training and coaching history? | Type 2 | Sebastian Rodriguez |
 | BQ4 | What is the conversion percentage of automated notifications into effective tournament registrations? | Type 2 | Sebastian Rodriguez |
