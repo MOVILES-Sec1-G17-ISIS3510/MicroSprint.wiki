@@ -296,11 +296,11 @@ _Resources cached, location (memory/disk), and invalidation policy._
 
 | View / Screen | Description | Main Features | Platform | Owner |
 |---|---|---|---|---|
-| Login View | User authentication and session start screen | Email/password login, Firebase Authentication, validation handling | Flutter / Kotlin | _pending_ |
-| Register View | User account creation screen | Profile creation, preference selection, Firebase integration | Flutter / Kotlin | _pending_ |
+| Login View | User authentication and session start screen | Email/password login, Firebase Authentication, validation handling | Flutter / Kotlin | Manuel Prieto - Juan Carcenas /|
+| Register View | User account creation screen | Profile creation, preference selection, Firebase integration | Flutter / Kotlin | Manuel Prieto - Juan Carcenas / |
 | Home View | Main dashboard displaying personalized sports content | Recommended events, personalized feed, navigation shortcuts | Flutter | Juan Cardenas |
 | Events View | Displays available sport events from Firestore | Event listing, filtering, participation flow | Flutter | Juan Cardenas |
-| Communities View | Community discovery and interaction screen | Community browsing, subscriptions, offline persistence | Kotlin / Flutter social evolution | _pending_ |
+| Communities View | Community discovery and interaction screen | Community browsing, subscriptions, offline persistence | Kotlin / Flutter social evolution | Manuel Prieto |
 | Channels Chat View | Real-time messaging interface | Offline chat support, synchronization on reconnect, FCM notifications | Kotlin | Juan Hernandez |
 | Coaches View | Coach exploration and profile visualization | Coach cards, ratings, recommendations | Flutter / Kotlin | Sebastian Rodriguez |
 | Coach Comparison View | Side by side matrix comparison of 2-4 selected coaches | Coach multi selection, columnar comparison grid with "best in X" highlights, cached snapshots (TTL + LRU), quick profile navigation, review shortcut | Flutter | Sebastian Rodriguez |
