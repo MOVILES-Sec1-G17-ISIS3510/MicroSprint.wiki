@@ -139,13 +139,22 @@ The Sprint 4 matrix above is intentionally broader than the current Flutter scop
 
 ### Sprint 2 — Carried-over Features
 
+### Flutter Team
+
 | # | Functionality | Owner |
 |---|---|---|
-| 1 | Firebase Authentication — Email/Password + Profile Creation | _pending_ |
-| 2 | Sport Events — Play View (Firestore) | Juan Cardenas |
-| 3 | Recommended Events — Home View | Juan Cardenas |
-| 4 | Cloud Functions for Preference Inference | _pending_ |
+| 1 | Calisthenics analysis and recommendations with Gemini (Smart feature) | Juan Cardenas |
+| 2 | Sport Events in Play View with Firebase integration (External Service) | Juan Cardenas |
+| 3 | Recommended sport events based on the users preferences (BQ Type 2) | Juan Cardenas |
+| 4 | Free timeslots extraction from voice (sensor) | Juan Cardenas |
 | 5 | Communities / Channels / Challenges / Coaches / Wall (Kotlin) | _pending_ |
+
+### Kotlin Team
+
+| # | Functionality | Owner |
+|---|---|---|
+| 1 | a | a |
+| 2 | a | a |
 
 ---
 
