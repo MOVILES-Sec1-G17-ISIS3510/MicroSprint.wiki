@@ -14,7 +14,7 @@
 
 **Milestone:** Sprint 4
 
-**Ethics video:** [_Video_](https://uniandes-my.sharepoint.com/:v:/g/personal/jd_gonzalez2_uniandes_edu_co/IQAC5UVLNx3SSYO8ZU3f6XHcAcigEPMEehS0inTx5b_FLyo?e=4Ncs71)
+**Ethics video:** [_Sprint 4 Ethics Video_](https://uniandes-my.sharepoint.com/:v:/g/personal/jd_gonzalez2_uniandes_edu_co/IQAC5UVLNx3SSYO8ZU3f6XHcAcigEPMEehS0inTx5b_FLyo?e=4Ncs71)
 
 **Deadline:** May 23rd, 2026
 
