@@ -782,6 +782,84 @@ Profiler after: _screenshot_
 
 **Result:** Under normal conditions (< 60% heap usage), behavior is identical to the fixed version (10 suggestions). Under high pressure, the cache automatically reduces to 4 or 2 suggestions, reducing allocation and avoiding contribution to GC pauses. The LRU eviction at 24 entries bounds maximum cache memory. Cache hit/miss counters are tracked for runtime monitoring.
 
+### Optimization #7 — Replace map() spread with an indexed loop for event cards (Juan Cardenas)
+
+- **File:** C:\Users\USUARIO\Documents\Andes\Octavo\Moviles\UniandesSport-Flutter\lib\features\play\views\play_page.dart
+
+- **Scenario:** Rebuilding the Play screen when search results are displayed.
+
+**What was wrong:** The event list was built with ...events.map(...) inside _EventList.build(). That creates an extra iterable and closure every time the widget rebuilds, which is unnecessary work for a UI path that can run often during state changes.
+
+**Before**
+```flutter
+return Column(
+  crossAxisAlignment: CrossAxisAlignment.start,
+  children: [
+    Text(
+      '${events.length} event${events.length != 1 ? 's' : ''} found',
+      style: Theme.of(context).textTheme.bodySmall,
+    ),
+    const SizedBox(height: 16),
+    ...events.map(
+      (event) => Padding(
+        padding: const EdgeInsets.only(bottom: 12),
+        child: EventCard(
+          title: event.title,
+          sport: event.sport,
+          modality: event.modality.label,
+          participants:
+              '${event.currentParticipants}/${event.maxParticipants}',
+          schedule: formatSchedule(event.scheduledAt),
+          location: event.location,
+          description: event.description,
+          isJoining: joiningEventId == event.id,
+          onJoinPressed: () => onJoin(event),
+        ),
+      ),
+    ),
+  ],
+);
+```
+
+This uses an iterator-based projection inside build(), which allocates more than a simple indexed loop.
+
+Fixed memory allocation for suggestions regardless of heap pressure.
+
+**The change:** Replace the spread map() with a classic indexed for loop and build the children list directly. This follows the “prefer indexed loops over iterators for heavy computations” principle and reduces per-rebuild allocations.
+
+**After**
+```flutter
+return Column(
+  crossAxisAlignment: CrossAxisAlignment.start,
+  children: [
+    Text(
+      '${events.length} event${events.length != 1 ? 's' : ''} found',
+      style: Theme.of(context).textTheme.bodySmall,
+    ),
+    const SizedBox(height: 16),
+    for (var i = 0; i < events.length; i++)
+      Padding(
+        padding: const EdgeInsets.only(bottom: 12),
+        child: EventCard(
+          title: events[i].title,
+          sport: events[i].sport,
+          modality: events[i].modality.label,
+          participants:
+              '${events[i].currentParticipants}/${events[i].maxParticipants}',
+          schedule: formatSchedule(events[i].scheduledAt),
+          location: events[i].location,
+          description: events[i].description,
+          isJoining: joiningEventId == events[i].id,
+          onJoinPressed: () => onJoin(events[i]),
+        ),
+      ),
+  ],
+);
+```
+
+**Result:** Fewer short-lived allocations during rebuilds, lower iterator/closure overhead, and a slightly smaller garbage-collection burden when the Play results list is shown or updated.
+
+
 ---
 
 ## Sprint 3 — Response to Review Feedback
