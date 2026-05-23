@@ -567,12 +567,3 @@ _pendiente_ — Sprint 4 Ethics Reflection
 
 ---
 
-## Appendix: Short speaking guide for presentation
-
-If you want a very short oral introduction for your part, you can say:
-
-> "For Sprint 4, my main contribution is the social layer of the app. Users will be able to join groups based on sport interests, create new groups, and compare challenge progress with other members. This feature is designed to increase engagement, retention, and community building."
-
-> "Technically, this sprint is built on the same architecture principles we have been using: local storage for offline resilience, eventual connectivity for queue-based sync, caching for fast loading, and asynchronous processing for responsive screens."
-
-> "This also fits the rubric because it shows local storage, eventual connectivity, caching, concurrency, and a clear UX story with visible status and offline behavior."
