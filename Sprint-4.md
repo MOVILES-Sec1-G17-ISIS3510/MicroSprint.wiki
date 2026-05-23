@@ -397,7 +397,7 @@ _Resources cached, location (memory/disk), and invalidation policy._
 
 | View / Screen | Description | Main Features | Platform | Owner |
 |---|---|---|---|---|
-| Analysis tools | This new view contains analysis tools for sports organized in a grid view with different cards | Calisthenics AI assistant, Diet Recommendations | Flutter | Juan Cardenas |
+| Sport tools view | This new view contains analysis tools for sports organized in a grid view with different cards | Calisthenics AI assistant, Diet Recommendations | Flutter | Juan Cardenas |
 | Profesores View | Offline-first coach discovery with search, sport filters, rating filters, smart insights carousel, and coach registration dialog (Builder pattern) | Three-tier cache fallback, OfflineConnectivityBanner, pull-to-refresh, pending booking/review sync, DataStore preferences | Kotlin | Julian Gonzalez |
 | Home Dashboard | Personalized dashboard with smart match ranking, activity streak, upcoming matches, active challenges, coach insights, and weather-aware recommendations | OpenMatchRanker scoring, pull-to-refresh with offline guard, memoized streak calculation, sensor-based theme switching | Kotlin | Julian Gonzalez |
 | Live Run Session View | Real-time running tracker with GPS map, distance, pace, elevation gain, cadence, and AI performance analysis at session end | GPS + barometer + pedometer sensors via StateFlow, GlobalScope save, offline AI queue with worker retry | Kotlin | Julian Gonzalez |
